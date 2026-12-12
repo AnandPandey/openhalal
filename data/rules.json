@@ -195,6 +195,11 @@
       "why": "Negations and sugar alcohols (polyols such as maltitol) are not alcoholic drinks."
     },
     {
+      "id": "soft-drink-beer",
+      "pattern": "(?<!alcoholic )(?<!hard )(?<!brewed )(?<!fermented )\\b(root|birch|ginger) beer\\b",
+      "why": "Root beer, birch beer and ginger beer are normally soft drinks, not beer. A label that says alcoholic, hard, brewed or fermented in front is still checked."
+    },
+    {
       "id": "plant-butter",
       "pattern": "\\b(coconut|kokos|cocoa|cacao|kakao|shea|peanut|nut|vegetable|plant|soy|soja) (butter|cream|milk|fat)\\b",
       "why": "Plant fats are not animal fat."
