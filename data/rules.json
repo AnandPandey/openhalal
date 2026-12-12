@@ -29,7 +29,7 @@
     {
       "id": "pork",
       "level": "haram",
-      "pattern": "\\b(porc|porcine?s?|cochon|pork|pig|pigs|swine|lard|saindoux|jambon|bacon|lardons?|chorizo|salami|pancetta|coppa|mortadelle|mortadella|ham|gammon|prosciutto|speck|guanciale|pepperoni|schwein\\w*|schinken|varken\\w*|spek|domuz\\w*|cerdo|jamon|maiale|suino|suina|strutto|doofaar\\w*|doonfaar\\w*|khaansiir\\w*)\\b",
+      "pattern": "\\b(porc|porcine?s?|cochon|pork|pig|pigs|swine|lard|saindoux|jambon|bacon|lardons?|chorizo|salami|pancetta|coppa|mortadelle|mortadella|ham|gammon|prosciutto|speck|guanciale|pepperoni|schwein\\w*|\\w*schinken|varken\\w*|spek|domuz\\w*|cerdo|jamon|maiale|suino|suina|strutto|doofaar\\w*|doonfaar\\w*|khaansiir\\w*)\\b",
       "explanation": {
         "en": "Pork meat or fat.",
         "fr": "Viande ou graisse de porc.",
@@ -60,7 +60,7 @@
     {
       "id": "alcoholic-drink",
       "level": "haram",
-      "pattern": "\\b(vin|wine|wein|wijn|sarap|vino|biere|beer|bier|bira|cerveza|birra|rhum|rum|whisky|whiskey|vodka|cognac|armagnac|calvados|kirsch|liqueur|likor|likeur|licor|liquore|brandy|weinbrand|branntwein|jenever|porto|marsala|sherry|sake|champagne|sekt|cidre|hard cider|spiritueux|grand marnier|amaretto|eau-de-vie|raki|khamr[io]\\w*)\\b",
+      "pattern": "\\b(\\w+(?<!sch)wein|\\w{3,}(?<!bar)bier|vin|wine|wein|wijn|sarap|vino|biere|beer|bier|bira|cerveza|birra|rhum|rum|whisky|whiskey|vodka|cognac|armagnac|calvados|kirsch|liqueur|likor|likeur|licor|liquore|brandy|weinbrand|branntwein|jenever|porto|marsala|sherry|sake|champagne|sekt|cidre|hard cider|spiritueux|grand marnier|amaretto|eau-de-vie|raki|khamr[io]\\w*)\\b",
       "explanation": {
         "en": "Contains an alcoholic drink (wine, beer, spirits…) used as an ingredient: forbidden by consensus.",
         "fr": "Contient une boisson alcoolisée (vin, bière, alcool fort…) utilisée comme ingrédient : interdit par consensus.",
@@ -206,7 +206,7 @@
     },
     {
       "id": "negation-word",
-      "pattern": "\\b(?:no|without|sans|ohne|zonder|geen|sin|senza)\\s+(?:added\\s+)?(?:pork|pig|lard|alcohol|alcool|alkohol|gelatine?|gelatina|porc|schwein\\w*|varken\\w*|animal fat|meat|viande|fleisch|carne)\\b|\\b(?:pork|pig|alcohol|alkohol|gelatine?|meat|lard)[- ](?:free|frei\\w*)\\b",
+      "pattern": "\\b(?:no|without|sans|ohne|kein|keine|keinen|keinem|keiner|zonder|geen|sin|senza)\\s+(?:added\\s+)?(?:pork|pig|lard|alcohol|alcool|alkohol|gelatine?|gelatina|porc|schwein\\w*|varken\\w*|animal fat|meat|viande|fleisch|carne)\\b|\\b(?:pork|pig|alcohol|alkohol|gelatine?|meat|lard)[- ](?:free|frei\\w*)\\b",
       "why": "\"no pork\", \"sans viande\", \"alcohol-free\"…"
     },
     {

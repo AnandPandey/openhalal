@@ -416,5 +416,72 @@
   "name": "PS without pork (oblique)",
   "ingredients": "اجزاوې: اوړه، مالګه. له خوګه پرته",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Rotwein compound",
+  "ingredients": "Zucker, Rotwein, Salz",
+  "expect": "haram",
+  "reasons": 1
+ },
+ {
+  "name": "DE Weisswein compound",
+  "ingredients": "Weißwein, Wasser",
+  "expect": "haram",
+  "reasons": 1
+ },
+ {
+  "name": "DE Gluehwein compound",
+  "ingredients": "Glühwein",
+  "expect": "haram",
+  "reasons": 1
+ },
+ {
+  "name": "DE Weizenbier compound",
+  "ingredients": "Weizenbier, Hefe",
+  "expect": "haram",
+  "reasons": 1
+ },
+ {
+  "name": "DE Kochschinken compound",
+  "ingredients": "Kochschinken, Salz",
+  "expect": "haram",
+  "reasons": 1
+ },
+ {
+  "name": "DE Rohschinken compound",
+  "ingredients": "Rohschinken",
+  "expect": "haram",
+  "reasons": 1
+ },
+ {
+  "name": "DE Rotweinessig stays clean",
+  "ingredients": "Wasser, Rotweinessig, Salz",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Weissweinessig stays clean",
+  "ingredients": "Weißweinessig",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Schwein is one reason not two",
+  "ingredients": "Schwein",
+  "expect": "haram",
+  "reasons": 1
+ },
+ {
+  "name": "DE kein Schweinefleisch",
+  "ingredients": "Zutaten: Weizenmehl, kein Schweinefleisch",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE keine Gelatine",
+  "ingredients": "Zucker, keine Gelatine",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Barbier is not beer",
+  "ingredients": "Barbier",
+  "expect": "no_forbidden"
  }
 ]

@@ -7,6 +7,8 @@
 - Somali words: *doofaar*, *doonfaar* and *khaansiir* (pig), *hilib* / *baruur* *doofaarka* (pork and lard), *jelatiin* / *jalatiin* (gelatin), *khamri* / *khamro* (wine, alcohol) and *aalkolo* (alcohol), with Somali explanations and tests, thanks to @flaviomartil (#37).
 - data/rules.schema.json and scripts/validate_rules.py: the rules file is validated against a JSON schema in CI, with clear error paths, thanks to @bugs0000 (#12).
 
+- German compounds ending in wein, bier or schinken (Rotwein, Weizenbier, Kochschinken...) are now found, and kein/keine/keinen count as a negation like ohne (issue #61).
+
 ## 0.3.2
 
 - The npm package now includes the README, so the npm page shows the documentation.
