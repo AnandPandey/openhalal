@@ -240,6 +240,11 @@
       "why": "Plant fats and milk fat are not animal fat of unknown origin."
     },
     {
+      "id": "non-animal-rennet",
+      "pattern": "\\b(?:microbial|vegetable|vegetarian|non[- ]animal) rennet\\b|\\bpresure (?:microbienne|vegetale|non animale)\\b|\\bmikrobielles lab\\b|\\bmicrobieel stremsel\\b|\\bcuajo (?:microbiano|vegetal)\\b|\\bcaglio (?:microbico|vegetale)\\b|\\bmikrobiyal peynir mayasi\\b",
+      "why": "Microbial and plant rennet are not from an animal."
+    },
+    {
       "id": "plant-gelatin",
       "pattern": "\\b(?:gelatine?|gelatina)s? (?:a base d'algues|vegetales?|from seaweed|vegan\\w*)|\\bvegan\\w* gelatine?|\\bgelatine?[- ]?(?:free|frei|fri)\\b|gelatinfri|gelatinefrei",
       "why": "Plant \"gelatins\" and gelatin-free statements."

@@ -416,5 +416,75 @@
   "name": "PS without pork (oblique)",
   "ingredients": "اجزاوې: اوړه، مالګه. له خوګه پرته",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "microbial rennet",
+  "ingredients": "milk, salt, microbial rennet",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "vegetable rennet",
+  "ingredients": "milk, vegetable rennet, salt",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR présure microbienne",
+  "ingredients": "lait, présure microbienne, sel",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE mikrobielles Lab",
+  "ingredients": "Milch, mikrobielles Lab, Salz",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "rennet, origin unstated",
+  "ingredients": "milk, salt, rennet",
+  "expect": "doubtful"
+ },
+ {
+  "name": "animal rennet",
+  "ingredients": "milk, animal rennet, salt",
+  "expect": "doubtful"
+ },
+ {
+  "name": "microbial and animal rennet",
+  "ingredients": "microbial rennet, animal rennet",
+  "expect": "doubtful"
+ },
+ {
+  "name": "vegetarian rennet",
+  "ingredients": "milk, vegetarian rennet, salt",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "non-animal rennet",
+  "ingredients": "milk, non-animal rennet, salt",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL microbieel stremsel",
+  "ingredients": "melk, microbieel stremsel, zout",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ES cuajo microbiano",
+  "ingredients": "leche, cuajo microbiano, sal",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "IT caglio microbico",
+  "ingredients": "latte, caglio microbico, sale",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "TR mikrobiyal peynir mayası",
+  "ingredients": "süt, mikrobiyal peynir mayası, tuz",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "Mini Babybel Original 03073781106336",
+  "ingredients": "Pasteurisierte MILCH, Speisesalz, Milchsäurebakterien (enthält MILCH), mikrobielles Lab",
+  "expect": "no_forbidden"
  }
 ]
