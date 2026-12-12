@@ -64,7 +64,7 @@
     {
       "id": "alcoholic-drink",
       "level": "haram",
-      "pattern": "\\b(vin|wine|wein|wijn|sarap|vino|biere|beer|bier|bira|cerveza|birra|rhum|rum|whisky|whiskey|vodka|cognac|armagnac|calvados|kirsch|liqueur|likor|likeur|licor|liquore|brandy|weinbrand|branntwein|jenever|porto|marsala|sherry|sake|champagne|sekt|cidre|hard cider|spiritueux|grand marnier|amaretto|eau-de-vie|raki|khamr[io]\\w*)\\b|شراب|شاراب",
+      "pattern": "\\b(vin|wine|wein|wijn|sarap|vino|biere|beer|bier|bira|cerveza|birra|rhum|rum|whisky|whiskey|vodka|cognac|armagnac|calvados|kirsch|liqueur|likor|likeur|licor|liquore|brandy|weinbrand|branntwein|jenever|porto|marsala|sherry|sake|champagne|sekt|cidre|hard cider|spiritueux|grand marnier|amaretto|eau-de-vie|raki|khamr[io]\\w*)\\b",
       "explanation": {
         "en": "Contains an alcoholic drink (wine, beer, spirits…) used as an ingredient: forbidden by consensus.",
         "fr": "Contient une boisson alcoolisée (vin, bière, alcool fort…) utilisée comme ingrédient : interdit par consensus.",
@@ -108,7 +108,7 @@
     {
       "id": "gelatin",
       "level": "doubtful",
-      "pattern": "\\bgelatine\\b|\\bgelatin\\b|\\bjelatin\\b|\\bj[ae]latiin\\b|\\bgelatina\\b|\\be ?441\\b|جيلاتين|جیالتین|جیلاتین|گیلاسین",
+      "pattern": "\\bgelatine\\b|\\bgelatin\\b|\\bjelatin\\b|\\bj[ae]latiin\\b|\\bgelatina\\b|\\be ?441\\b|جيلاتين|جیالتین|جیلاتین",
       "explanation": {
         "en": "Gelatin of unstated origin: often pork in Europe, unless it says halal beef or fish.",
         "fr": "Gélatine d’origine non précisée : souvent de porc en Europe, sauf mention bœuf halal ou poisson.",
