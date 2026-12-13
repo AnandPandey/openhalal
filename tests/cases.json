@@ -514,6 +514,11 @@
   "expect": "no_forbidden"
  },
  {
+  "name": "JA freeze-dried pork (豚肉フリーズドライ) is not a 'pork-free' claim",
+  "ingredients": "具（豚肉フリーズドライ、ねぎ）",
+  "expect": "haram"
+ },
+ {
   "name": "PS pork meat",
   "ingredients": "اجزاوې: اوړه، د خوګ غوښه، مالګه",
   "expect": "haram"

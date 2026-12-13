@@ -9,6 +9,7 @@
 - Root beer, birch beer and ginger beer are no longer flagged as beer, unless the label says alcoholic, hard, brewed or fermented first, thanks to @allbelab (#62).
 - Separator matching is bounded so long or repeated separators can no longer make a rule slow, and scripts/audit_patterns.py times every rule in Python and JavaScript in CI, thanks to @bugs0000 (#43).
 - Pashto alcohol terms (*sharab*, *alkol*) and Pashto "alcohol-free" exceptions, with an exception so Arabic syrups (*sharab al-glucose*, corn, fructose, sugar, maple and rice syrup) are not read as wine, thanks to @Aziz0346 (#42).
+- Japanese words: pork (*豚*, *ポーク*, *ラード*), alcohol (*アルコール*), gelatin (*ゼラチン*), alcoholic drinks (*洋酒*, *みりん*, *料理酒*) and "not used / free" statements (*不使用*, *フリー*), with Japanese explanations and tests, thanks to @flaviomartil (#38).
 
 ## 0.3.2
 
