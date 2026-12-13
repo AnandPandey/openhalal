@@ -142,6 +142,7 @@ Thank you to everyone who improved OpenHalal:
 - [@Aziz0346](https://github.com/Aziz0346): Pashto pork terms and "contains no pork" exceptions, checked against [PushtoDictionary.com](https://pushtodictionary.com) (#41); Pashto alcohol terms (#42)
 - [@allbelab](https://github.com/allbelab): root beer, birch beer and ginger beer (#62); German compound words and kein negation (#63)
 - [@Furox-Art](https://github.com/Furox-Art): microbial and plant rennet exception (#59)
+- [@elsayedelmandoh](https://github.com/elsayedelmandoh): Arabic "contains no pork" and "alcohol-free" statements (#64)
 
 Your name goes here with your first merged pull request.
 
