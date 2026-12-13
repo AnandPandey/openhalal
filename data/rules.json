@@ -79,14 +79,32 @@
       }
     },
     {
+      "id": "alcohol-strength",
+      "level": "haram",
+      "pattern": "(?<![\\d.,])[1-9]\\d?(?:[.,]\\d+)? ?% ?(?:vol|v/v|abv|alc)\\b|(?<![\\d.,])[1-9]\\d?(?:[.,]\\d+)? ?(?:abv\\b|vol\\.? ?-? ?%)|(?<![\\d.,])[1-9]\\d?(?:[.,]\\d+)? ?(?:%|percent|per ?cent) (?:alc\\.?|alcohol) (?:by )?vol|\\b(?:alc|abv|alk)\\b\\.? ?(?:[:=] ?)?[1-9]\\d?(?:[.,]\\d+)? ?%|(?<!non )(?<!non-)(?<!not )(?<!no )\\balcoholic\\b(?! (?:extract|extraction|solution|content|strength|fermentation|tincture))|\\bhard seltzers?\\b|\\bboozy\\b|\\b(?:hard|spiked|boozy)(?: {1,3}[a-z]+){0,2} {1,3}(?:root|birch|ginger)_beer\\b",
+      "explanation": {
+        "en": "The label gives an alcoholic strength (% vol, ABV, alc.) or calls the product alcoholic: it is an alcoholic drink, forbidden by consensus.",
+        "fr": "L’étiquette indique un degré d’alcool (% vol, ABV, alc.) ou dit que le produit est alcoolisé : c’est une boisson alcoolisée, interdite par consensus."
+      }
+    },
+    {
       "id": "alcohol",
       "level": "doubtful",
-      "pattern": "\\b(?:alcool|alcohol|alkohol|alkol|alcol|ethanol|ethyl alcohol|alcool ethylique|aalkolo\\w*|alkolo\\w*)\\b|アルコール|알코올|알콜|주정",
+      "pattern": "\\balcoholic (?:extract|solution|tincture)\\b|\\b(?:alcool|alcohol|alkohol|alkol|alcol|ethanol|ethyl alcohol|alcool ethylique|aalkolo\\w*|alkolo\\w*)\\b|アルコール|알코올|알콜|주정",
       "explanation": {
         "en": "Contains alcohol (ethanol) of unstated origin. Alcohol from wine or dates is forbidden; for other ethanol in small, non-intoxicating amounts (as in flavourings), scholars differ (Hanafi school, MUI, MUIS allow it). Check the source.",
         "fr": "Contient de l’alcool (éthanol) d’origine non précisée. L’alcool de vin ou de datte est interdit ; pour un autre éthanol en petite quantité non enivrante (comme dans les arômes), les avis divergent (école hanafite, MUI, MUIS l’autorisent). Vérifiez l’origine.",
         "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Aalkolada laga sameeyay khamri ama timir waa xaaraan; ethanol kale oo yar oo aan sakhraamin (sida dhadhanka), culimadu way kala duwan yihiin (madh-habka Hanafi, MUI, MUIS way oggol yihiin). Hubi isha.",
         "ja": "由来が不明なアルコール（エタノール）を含みます。ワインやナツメ由来のアルコールは禁止です。少量で酔わせない程度のエタノール（香料など）については学者の見解が分かれます（ハナフィー学派、MUI、MUISは許容）。由来を確認してください。"
+      }
+    },
+    {
+      "id": "soft-drink-beer",
+      "level": "doubtful",
+      "pattern": "\\b(?:root|birch|ginger)_beer\\b",
+      "explanation": {
+        "en": "Root beer, birch beer or ginger beer: usually a soft drink, but some are brewed or sold as alcoholic drinks, and the label does not say non-alcoholic. Check the alcohol content.",
+        "fr": "Root beer, birch beer ou ginger beer : en général un soda, mais certaines sont fermentées ou vendues comme boissons alcoolisées, et l’étiquette ne dit pas sans alcool. Vérifiez le taux d’alcool."
       }
     },
     {
@@ -272,14 +290,14 @@
       "why": "Gelatin with a stated halal source."
     },
     {
+      "id": "soft-drink-beer-free",
+      "pattern": "\\b(?:non[- ]?alcoholic|alcohol[- ]free|0[.,]0 ?%(?: ?(?:vol|abv|alc)\\b\\.?)?)[ ,]+(?:(?!(?:alcoholic|hard|spiked|boozy|brewed|fermented)\\b)[a-z]+[ -]+){0,2}?(?:root|birch|ginger) beers?\\b|\\b(?:root|birch|ginger) beers?[ ,(\\[:-]+(?:non[- ]?alcoholic|alcohol[- ]free|0[.,]0 ?%(?: ?(?:vol|abv|alc)\\b\\.?)?)|\\b(?:root|birch|ginger) beer[ -](?:flavou?r(?:ed|ing|ings|s)?|aroma|taste)\\b",
+      "why": "Root beer, birch beer and ginger beer that the label itself calls non-alcoholic, alcohol-free or 0.0% are soft drinks, and a ginger beer flavour is a flavour, not a drink. An alcohol strength or the word alcoholic elsewhere in the list is still haram (rule alcohol-strength)."
+    },
+    {
       "id": "alcohol-free",
       "pattern": "sans (alcool|gelatine|porc)|alcohol[- ]free|non[- ]alcoholic|alkoholfrei|alcoholvrij|alkolsuz|sin alcohol|senza alcol|sugar alcohols?|zuckeralkohol|(?:不含有?|不添加|无|無|没有|沒有)(?:添加)?(?:猪肉|豬肉|猪油|豬油|酒精|明胶|明膠)|ノンアルコール|アルコールフリー|糖アルコール|당 ?알코올|당 ?알콜|무알코올|알코올 ?프리|알콜 ?프리|무알콜",
       "why": "Negations and sugar alcohols (polyols such as maltitol) are not alcoholic drinks."
-    },
-    {
-      "id": "soft-drink-beer",
-      "pattern": "(?<!alcoholic )(?<!hard )(?<!brewed )(?<!fermented )\\b(root|birch|ginger) beer\\b(?![ (\\[]*(?:\\d+(?:[.,]\\d+)? ?%? ?)?(?:abv|alc|vol|alcohol|alcoholic)\\b)",
-      "why": "Root beer, birch beer and ginger beer are normally soft drinks, not beer. A label that says alcoholic, hard, brewed or fermented in front, or gives an alcohol strength right after (5% ABV, 4% vol, alc.), is still checked. A plain percentage such as (12%) is the share of the ingredient, not its strength."
     },
     {
       "id": "alcohol-free-ps",
@@ -323,8 +341,8 @@
     },
     {
       "id": "negation-ar",
-      "pattern": "(?:^|[\\s(\u060c\u061b,;:.])\u0648?(?:\u0644\u0627\\s*(?:\u064a\u062d\u062a\u0648\u064a|\u062a\u062d\u062a\u0648\u064a|\u064a\u062d\u062a\u0648\u0649|\u062a\u062d\u062a\u0648\u0649)\\s*(?:\u0639\u0644\u0649|\u0639\u0644\u064a)|\u062e\u0627\u0644(?:\u064a(?:\u0629)?|\u0649|\u064d)?\\s*\u0645\u0646|\u0628\u062f\u0648\u0646|\u064a\u062e\u0644\u0648\\s*\u0645\u0646)[^\u060c\u061b.:,;)\\n]{0,60}",
-      "why": "Arabic \"contains no pork\", \"alcohol-free\", \"without\": the negation erases its own clause and starts at a word boundary and stops at the next \u060c \u061b , ; ) . : or line break, so it cannot hide the ingredient that follows."
+      "pattern": "(?:^|[\\s(\\[،؛,;:.\\-–—/|•·])(?:و?(?:لا\\s*(?:يحتوي|تحتوي|يحتوى|تحتوى)\\s*(?:على|علي)|خال(?:ي(?:ة)?|ى|ٍ)?\\s*من|بدون|يخلو\\s*من)|ولا(?=\\s))(?:(?!\\s(?:و|مع(?:\\s|$)|لكن|بل(?:\\s|$)|يحتوي|تحتوي|يحتوى|تحتوى|يضم|يتضمن|ثم(?:\\s|$)))[^،؛.:,;()\\[\\]{}/|&•·\\n\\r\\t\\v\\f٫۔\\-–—a-z]){0,60}",
+      "why": "Arabic \"contains no pork\", \"alcohol-free\", \"without\" (and \"nor\", ولا): the negation erases only its own item. It starts at a word boundary and stops at any list separator (، ؛ , ; : . brackets, slash, pipe, &, bullet, dash, ٫, line break, tab), at a Latin letter, and before a word that adds an ingredient: any word starting with و (and), مع (with), لكن (but), بل, ثم, يحتوي/تحتوي (contains), يضم/يتضمن (includes). So \"بدون مواد حافظة وجيلاتين خنزير\" still reports the pork gelatin."
     },
     {
       "id": "meat-free",
@@ -345,11 +363,6 @@
       "id": "plant-or-milk-fat",
       "pattern": "\\b(?:graisses?|matieres? grasses?)(?: \\w+)? (?:vegetales?|de (?:palme|palmiste|coco|noix de coco|colza|tournesol|karite|cacao|soja|lait|beurre)|du lait|laitieres?|lactiques?|butyriques?)\\b",
       "why": "Plant fats and milk fat are not animal fat of unknown origin."
-    },
-    {
-      "id": "non-animal-rennet",
-      "pattern": "(?=[cmnpv])(?<!animal )(?<!animal/)(?<!animal and )(?<!animal or )(?<!animal & )(?<!animal and/or )(?<!calf and )(?<!calf or )(?<!calf/)(?<!tierisches und )(?<!tierisches oder )(?<!tierisches/)(?<!kalber- und )(?<!kaelber- und )(?<!dierlijk en )(?<!dierlijk of )(?<!hayvansal ve )(?<!hayvansal veya )(?:\\b(?:microbial|vegetable|vegetarian|non[- ]animal) rennet\\b|\\bpresure (?:microbienne|vegetale|non animale)\\b|\\bmikrobielles lab\\b|\\bmicrobieel stremsel\\b|\\bcuajo (?:microbiano|vegetal)\\b|\\bcaglio (?:microbico|vegetale)\\b|\\bmikrobiyal peynir mayasi\\b)",
-      "why": "Microbial and plant rennet are not from an animal. Not when animal or calf rennet is named in the same phrase (\"animal and microbial rennet\"), so the animal rennet is still reported."
     },
     {
       "id": "plant-gelatin",
@@ -443,9 +456,45 @@
     "ß": "ss",
     "œ": "oe",
     "æ": "ae",
-    "’": "'"
+    "’": "'",
+    "\u00a0": " ",
+    "\u1680": " ",
+    "\u2000": " ",
+    "\u2001": " ",
+    "\u2002": " ",
+    "\u2003": " ",
+    "\u2004": " ",
+    "\u2005": " ",
+    "\u2006": " ",
+    "\u2007": " ",
+    "\u2008": " ",
+    "\u2009": " ",
+    "\u200a": " ",
+    "\u202f": " ",
+    "\u205f": " ",
+    "\u3000": " ",
+    "\u0085": "\n",
+    "\u2028": "\n",
+    "\u2029": "\n",
+    "０": "0",
+    "１": "1",
+    "２": "2",
+    "３": "3",
+    "４": "4",
+    "５": "5",
+    "６": "6",
+    "７": "7",
+    "８": "8",
+    "９": "9",
+    "％": "%"
   },
   "rewrites": [
+    {
+      "id": "non-animal-rennet",
+      "keep": 1,
+      "pattern": "(?:^|(?<=[,;:(\\[\\n]))(?<!animal,)(?<!animal;)(?<!animale,)(?<!animale;)(?<!animales,)(?<!animales;)(?<!calf,)(?<!calf;)(?<!veal,)(?<!veal;)(?<!veau,)(?<!veau;)(?<!tierisches,)(?<!tierisches;)(?<!tierisch,)(?<!tierisch;)(?<!dierlijk,)(?<!dierlijk;)(?<!dierlijke,)(?<!dierlijke;)(?<!hayvansal,)(?<!hayvansal;)(?<!traditional,)(?<!traditional;)(?<!traditionnelle,)(?<!traditionnelle;)((?:(?!\\b(?:animal\\w*|animaux|calf|calves|veal|veau|vitello|ternera|ternero|kalb\\w*|kalf\\w*|kalber\\w*|kaelber\\w*|tierisch\\w*|dierlijke?|hayvansal\\w*|buzagi\\w*|traditional\\w*|traditionnel\\w*|traditionell\\w*|tradicional\\w*|tradizional\\w*|geleneksel|lamb|lambs|agneau|kid|goat|pig|pork|porc\\w*|swine|schwein\\w*|varken\\w*|domuz\\w*|cerdo|suin\\w*|maiale|bovin\\w*|beef)\\b)[^,;:()\\[\\]\\n])*?)(?:\\b(?:(?:microbial|vegetable|vegetarian|non[- ]animal|plant|fungal) rennets?|presure (?:microbienne|vegetale|non animale|d'origine (?:microbienne|vegetale|non animale))|mikrobielles lab|(?:pflanzliches|vegetarisches) lab|microbieel stremsel|(?:plantaardig|vegetarisch) stremsel|cuajo (?:microbiano|vegetal)|caglio (?:microbico|vegetale)|(?:mikrobiyal|bitkisel) peynir mayasi)\\b|\\brennets? \\((?:microbial|vegetable|vegetarian|non[- ]animal)\\))(?![^,;:)\\]\\n]*\\b(?:animal\\w*|animaux|calf|calves|veal|veau|vitello|ternera|ternero|kalb\\w*|kalf\\w*|kalber\\w*|kaelber\\w*|tierisch\\w*|dierlijke?|hayvansal\\w*|buzagi\\w*|traditional\\w*|traditionnel\\w*|traditionell\\w*|tradicional\\w*|tradizional\\w*|geleneksel|lamb|lambs|agneau|kid|goat|pig|pork|porc\\w*|swine|schwein\\w*|varken\\w*|domuz\\w*|cerdo|suin\\w*|maiale|bovin\\w*|beef)\\b)(?! ?[,;/&] ?(?:and |or )?\\b(?:animal\\w*|animaux|calf|calves|veal|veau|vitello|ternera|ternero|kalb\\w*|kalf\\w*|kalber\\w*|kaelber\\w*|tierisch\\w*|dierlijke?|hayvansal\\w*|buzagi\\w*|traditional\\w*|traditionnel\\w*|traditionell\\w*|tradicional\\w*|tradizional\\w*|geleneksel|lamb|lambs|agneau|kid|goat|pig|pork|porc\\w*|swine|schwein\\w*|varken\\w*|domuz\\w*|cerdo|suin\\w*|maiale|bovin\\w*|beef)\\b ?(?:[,;:)\\]\\n.]|$))",
+      "why": "Microbial and plant rennet are not from an animal, so the phrase is dropped. Only when nothing in the same list item names an animal source, before or after it, whatever joins them (animal/microbial, calf & microbial, animal and/or microbial, traditional and microbial, présure microbienne et animale, tierisches bzw. mikrobielles Lab, hayvansal ya da mikrobiyal), and the item next to it is not just \"animal\" (animal, microbial rennet). Otherwise the rennet stays doubtful."
+    },
     {
       "id": "non-pork-cut",
       "keep": 1,
@@ -463,6 +512,12 @@
       "replace": " arome_viande_{0} ",
       "pattern": "\\b(bacon|ham|chicken|beef|pork|meat|poulet|boeuf|viande|porc)[ -](?:flavou?r(?:ed|ing|ings)?|seasoning|aroma|taste)\\b|\\barome (?:de |d')?(bacon|jambon|poulet|boeuf|viande|porc)\\b",
       "why": "Meat flavourings are usually made without meat, but can contain some."
+    },
+    {
+      "id": "soft-drink-beer",
+      "replace": " {0}_beer ",
+      "pattern": "(?<!alcoholic )(?<!hard )(?<!hard craft )(?<!brewed )(?<!fermented )(?<!spiked )(?<!boozy )\\b(root|birch|ginger) beers?\\b(?![^,;\\n]{0,25}?(?:\\b(?:abv|alc|vol|v/v|proof|alcohol|alcoholic|spiked|boozy)\\b|[(\\[]hard\\b|\\d ?(?:°|percent alcohol|per cent alcohol)))",
+      "why": "Root beer, birch beer and ginger beer are usually soft drinks, but some are brewed or sold as alcoholic drinks, so they are doubtful, not haram. Not when the label says alcoholic, hard, spiked, boozy, brewed or fermented in front, or gives an alcohol strength right after (5% ABV, 4% vol, alc., 4°, v/v): then the beer is reported. A plain percentage such as (12%) is the share of the ingredient, not its strength. An alcohol strength or the word alcoholic anywhere in the list is haram on its own (rule alcohol-strength)."
     }
   ]
 }

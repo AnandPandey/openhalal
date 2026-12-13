@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Three exceptions can no longer hide pork or alcohol. The Arabic negation stops at any word starting with و (and), at مع, لكن, يحتوي, slashes, dashes, brackets, ٫ and Latin text, and ولا (nor) continues it. Ginger, root and birch beer are now doubtful (some are alcoholic) unless the label says non-alcoholic, alcohol-free or 0.0%; they are haram with "alcoholic", "hard", "spiked" or "boozy", or with an alcohol strength next to them (4% vol, ABV, alc., 4°, v/v), and a strength or the word "alcoholic" anywhere in the list is haram on its own (new rule `alcohol-strength`). Microbial and plant rennet is cleared only when nothing in the same item names an animal source, whatever joins them (animal / microbial, calf & microbial, animal, microbial, présure microbienne et animale, tierisches bzw. mikrobielles Lab…). No-break spaces and fullwidth digits are normalised.
 - Pashto pork terms (khug, khinzir with Farsi yeh) and Pashto "contains no pork" exceptions, thanks to @Aziz0346 (#41).
 
 - Somali words: *doofaar*, *doonfaar* and *khaansiir* (pig), *hilib* / *baruur* *doofaarka* (pork and lard), *jelatiin* / *jalatiin* (gelatin), *khamri* / *khamro* (wine, alcohol) and *aalkolo* (alcohol), with Somali explanations and tests, thanks to @flaviomartil (#37).

@@ -13,7 +13,7 @@
     const rules = RULES.rules.map((r) => ({ id: r.id, level: r.level, rx: new RegExp(r.pattern, 'gi'), explanation: r.explanation }));
     const exceptions = RULES.exceptions.map((e) => new RegExp(e.pattern, 'gi'));
     const rewrites = (RULES.rewrites || []).map((w) => ({ rx: new RegExp(w.pattern, 'gi'), keep: w.keep, replace: w.replace }));
-    const MARKERS = [[/^arome_(?:alcool|viande)_(\w+)$/, '$1 flavouring'], [/^levure_biere$/, "brewer's yeast"]];
+    const MARKERS = [[/^arome_(?:alcool|viande)_(\w+)$/, '$1 flavouring'], [/^levure_biere$/, "brewer's yeast"], [/^(root|birch|ginger)_beer$/, '$1 beer']];
     const flavours = RULES.flavourings.map((f) => ({ rx: new RegExp(f.pattern, 'g'), groups: [].concat(f.group) }));
     const labels = new Set(RULES.halal_labels);
 

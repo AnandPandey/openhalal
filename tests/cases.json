@@ -539,14 +539,14 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "EN root beer is a soft drink",
+  "name": "EN plain root beer is doubtful: some root beers are alcoholic",
   "ingredients": "carbonated water, sugar, caramel color, natural flavors, root beer",
-  "expect": "no_forbidden"
+  "expect": "doubtful"
  },
  {
-  "name": "EN ginger beer is a soft drink",
+  "name": "EN plain ginger beer is doubtful: some ginger beers are alcoholic",
   "ingredients": "carbonated water, sugar, ginger beer",
-  "expect": "no_forbidden"
+  "expect": "doubtful"
  },
  {
   "name": "EN alcoholic ginger beer is still checked",
@@ -574,9 +574,104 @@
   "expect": "doubtful"
  },
  {
-  "name": "EN ginger beer with an ingredient share is a soft drink",
+  "name": "EN ginger beer with an ingredient share is doubtful, not beer",
   "ingredients": "carbonated water, ginger beer (12%), sugar",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN non-alcoholic ginger beer is a soft drink",
+  "ingredients": "Non-alcoholic ginger beer (water, sugar, ginger)",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "EN ginger beer 0.0% is a soft drink",
+  "ingredients": "Ginger beer 0.0%",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN ginger beer with a fullwidth strength",
+  "ingredients": "ginger beer ５% vol",
+  "expect": "haram"
+ },
+ {
+  "name": "EN ginger beer, comma, then alc./vol.",
+  "ingredients": "Ginger beer, 4% alc./vol.",
+  "expect": "haram"
+ },
+ {
+  "name": "EN ginger beer, dash, then ABV",
+  "ingredients": "Ginger Beer - 4.0% ABV",
+  "expect": "haram"
+ },
+ {
+  "name": "EN ginger beer, colon, then % vol",
+  "ingredients": "Ginger beer: 4% vol",
+  "expect": "haram"
+ },
+ {
+  "name": "EN ginger beer v/v",
+  "ingredients": "Ginger beer 4% v/v",
+  "expect": "haram"
+ },
+ {
+  "name": "EN ginger beer in degrees",
+  "ingredients": "Ginger beer 4°",
+  "expect": "haram"
+ },
+ {
+  "name": "EN ginger beer, ABV written first",
+  "ingredients": "Ginger beer, ABV 4%",
+  "expect": "haram"
+ },
+ {
+  "name": "EN ginger beer, ABV without a percent sign",
+  "ingredients": "Ginger beer, 4.0 ABV",
+  "expect": "haram"
+ },
+ {
+  "name": "EN ginger beer, percent alcohol in words",
+  "ingredients": "Ginger beer 4 percent alcohol",
+  "expect": "haram"
+ },
+ {
+  "name": "EN alcoholic with a word before ginger beer",
+  "ingredients": "Alcoholic sparkling ginger beer",
+  "expect": "haram"
+ },
+ {
+  "name": "EN alcoholic after a comma",
+  "ingredients": "Alcoholic, ginger beer",
+  "expect": "haram"
+ },
+ {
+  "name": "EN alcoholic after a dash",
+  "ingredients": "Ginger beer – alcoholic",
+  "expect": "haram"
+ },
+ {
+  "name": "EN hard craft root beer",
+  "ingredients": "Hard craft root beer",
+  "expect": "haram"
+ },
+ {
+  "name": "EN spiked root beer",
+  "ingredients": "Spiked root beer",
+  "expect": "haram"
+ },
+ {
+  "name": "EN boozy ginger beer",
+  "ingredients": "Boozy ginger beer",
+  "expect": "haram"
+ },
+ {
+  "name": "EN root beer (hard)",
+  "ingredients": "Root beer (hard), 5% ABV",
+  "expect": "haram"
+ },
+ {
+  "name": "EN alcohol strength in a separate sentence",
+  "ingredients": "Ginger beer. Alc. 4% vol.",
+  "expect": "haram"
  },
  {
   "name": "EN vegan compound with two meat words stays an imitation",
@@ -764,6 +859,86 @@
   "expect": "doubtful"
  },
  {
+  "name": "animal / microbial rennet",
+  "ingredients": "Parmesan (milk, salt, animal / microbial rennet)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "calf & microbial rennet",
+  "ingredients": "Cheese (milk, salt, calf & microbial rennet)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "animal, microbial rennet (animal as its own item)",
+  "ingredients": "Cheese (milk, salt, animal, microbial rennet)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "animal and microbial rennet with a no-break space",
+  "ingredients": "Cheese (milk, salt, animal and microbial rennet)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "animal- and microbial rennet",
+  "ingredients": "Cheese (milk, salt, animal- and microbial rennet)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "calf and/or microbial rennet",
+  "ingredients": "Cheese (milk, salt, calf and/or microbial rennet)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "traditional and microbial rennet",
+  "ingredients": "Cheese (milk, salt, traditional and microbial rennet)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "microbial rennet with the animal source in brackets",
+  "ingredients": "milk, salt, microbial rennet (calf)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR présure microbienne et animale",
+  "ingredients": "Emmental (lait, sel, ferments lactiques, présure microbienne et animale)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ES cuajo microbiano y animal",
+  "ingredients": "Queso (leche, sal, cuajo microbiano y animal)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "IT caglio microbico o animale",
+  "ingredients": "Formaggio (latte, sale, caglio microbico o animale)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE tierisches bzw. mikrobielles Lab",
+  "ingredients": "Käse (Milch, Speisesalz, tierisches bzw. mikrobielles Lab)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL dierlijk/microbieel stremsel",
+  "ingredients": "Kaas (melk, zout, zuursel, dierlijk/microbieel stremsel)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "TR hayvansal ya da mikrobiyal peynir mayası",
+  "ingredients": "Peynir (inek sütü, tuz, hayvansal ya da mikrobiyal peynir mayası)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "microbial rennet after and in the same item",
+  "ingredients": "milk, salt and microbial rennet",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "rennet (microbial)",
+  "ingredients": "Cheese (milk, salt, cultures, rennet (microbial))",
+  "expect": "no_forbidden"
+ },
+ {
   "name": "DE Rotwein compound",
   "ingredients": "Zucker, Rotwein, Salz",
   "expect": "haram",
@@ -908,6 +1083,61 @@
  {
   "name": "AR alcohol-free spelled with alef maqsura (خالى من)",
   "ingredients": "مشروب خالى من الكحول",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR negation stops before a word starting with wa (and)",
+  "ingredients": "المكونات: ماء، سكر، بدون مواد حافظة وجيلاتين خنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR negation stops before \"and contains\"",
+  "ingredients": "بدون ألوان صناعية ويحتوي على جيلاتين خنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR negation stops before \"but\"",
+  "ingredients": "لا تحتوي على مواد حافظة ولكن تحتوي على كحول",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR negation stops before a separate wa",
+  "ingredients": "مكونات: دقيق القمح، زبدة، بدون بيض و لحم خنزير مقدد",
+  "expect": "haram"
+ },
+ {
+  "name": "AR negation stops before \"with\"",
+  "ingredients": "خالي من الغلوتين مع لحم الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR negation stops at a slash",
+  "ingredients": "خالي من الكحول / لحم خنزير، ملح",
+  "expect": "haram"
+ },
+ {
+  "name": "AR negation stops at a dash",
+  "ingredients": "بدون سكر مضاف - دهن خنزير، ملح",
+  "expect": "haram"
+ },
+ {
+  "name": "AR negation stops at an opening bracket",
+  "ingredients": "لا يحتوي على الغلوتين (لحم خنزير 80%، ملح)",
+  "expect": "haram"
+ },
+ {
+  "name": "AR negation stops at the Arabic decimal separator",
+  "ingredients": "سكر، بدون مواد حافظة ٫ نبيذ أحمر",
+  "expect": "haram"
+ },
+ {
+  "name": "AR negation stops at Latin text",
+  "ingredients": "Sugar, بدون مواد حافظة pork gelatin",
+  "expect": "haram"
+ },
+ {
+  "name": "AR wa-la (nor) continues the negation",
+  "ingredients": "لا يحتوي على كحول ولا لحم خنزير",
   "expect": "no_forbidden"
  },
  {
