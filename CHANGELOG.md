@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.0
 
 - E-numbers written with the Arabic letter E (*إي 471*, *اي ١٢٠*) are recognised, thanks to @danlerr (#75).
 - Python CLI: `openhalal --csv products.csv` screens a whole catalogue offline and appends verdict, found and rules columns, thanks to @suirindo (#66).
