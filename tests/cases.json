@@ -644,6 +644,11 @@
   "expect": "no_forbidden"
  },
  {
+  "name": "KR wine vinegar with a space is fine (화이트와인 식초)",
+  "ingredients": "물, 화이트와인 식초, 설탕",
+  "expect": "no_forbidden"
+ },
+ {
   "name": "KR Jerusalem artichoke is fine (돼지감자)",
   "ingredients": "물, 돼지감자, 설탕",
   "expect": "no_forbidden"

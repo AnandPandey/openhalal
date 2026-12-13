@@ -227,7 +227,7 @@
   "exceptions": [
     {
       "id": "vinegar",
-      "pattern": "vinaigre (?:de vin|de cidre|balsamique)|(?:red wine|white wine|wine|cider) vinegar|weinessig|branntweinessig|wijnazijn|vinagre de vino|aceto (di vino|balsamico)|sarap sirkesi|uzum sirkesi|와인식초|포도식초",
+      "pattern": "vinaigre (?:de vin|de cidre|balsamique)|(?:red wine|white wine|wine|cider) vinegar|weinessig|branntweinessig|wijnazijn|vinagre de vino|aceto (di vino|balsamico)|sarap sirkesi|uzum sirkesi|와인 ?식초|포도 ?식초",
       "why": "Vinegar made from wine is permitted by most scholars once the alcohol has turned into acid."
     },
     {
