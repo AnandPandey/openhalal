@@ -2896,5 +2896,50 @@
   "name": "NL real product 20773007: Lidl broodzak (mono - en diglyceriden van plantaardige eiwitten, no origin of the emulsifier)",
   "ingredients": "mono - en diglyceriden van plantaardige eiwitten (erwt), meelverbeteraar: ascorbinezuur",
   "expect": "doubtful"
+ },
+ {
+  "name": "FR real product 3660603000165: Open Food Facts allergen markup _vin_ rouge",
+  "ingredients": "vinaigre d'_alcool_, eau, sel, jaunes d'_oeufs_, _vin_ rouge de Bourgogne (2%)",
+  "expect": "haram"
+ },
+ {
+  "name": "FR real product 3337650049569: allergen markup _bière_",
+  "ingredients": "_Lait_, sel, présure, ferments, _bière_ 0.5%",
+  "expect": "haram"
+ },
+ {
+  "name": "DE real product 4101540712982: allergen markup _Eierlikör_",
+  "ingredients": "Kakaomasse, _Butterreinfett_, _Eierlikör_, _Weizenstärke_",
+  "expect": "haram"
+ },
+ {
+  "name": "allergen markup _porc_",
+  "ingredients": "_porc_, sel",
+  "expect": "haram"
+ },
+ {
+  "name": "allergen markup _Schweinefleisch_",
+  "ingredients": "_Schweinefleisch_, Salz",
+  "expect": "haram"
+ },
+ {
+  "name": "allergen markup _pork_ gelatin",
+  "ingredients": "_pork_ gelatin",
+  "expect": "haram"
+ },
+ {
+  "name": "allergen markup _E471_",
+  "ingredients": "_E471_",
+  "expect": "doubtful"
+ },
+ {
+  "name": "allergen markup on vinegar and wheat stays clean",
+  "ingredients": "_vinaigre de vin_, _blé_, _lait_",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "an internal marker typed in the input is not trusted",
+  "ingredients": "arome_alcool_0",
+  "expect": "doubtful"
  }
 ]

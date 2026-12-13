@@ -19,7 +19,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 __all__ = ["check", "normalize", "Reason", "Result", "RULES", "VERDICTS"]
-__version__ = "0.4.0"
+__version__ = "0.4.1"
 
 VERDICTS = ("halal_certified", "no_forbidden", "doubtful", "haram", "unknown")
 
@@ -97,6 +97,9 @@ def normalize(text: str) -> str:
     text = "".join(_ACCENTS.get(c, c) for c in text)
     text = unicodedata.normalize("NFKC", text).replace("İ", "i").lower()
     text = "".join(_ACCENTS.get(c, c) for c in text)
+    # Open Food Facts marks allergens as _word_ ("_vin_ rouge", "_Schweinefleisch_"): an underscore is a space here,
+    # and the markers the engine makes later (arome_alcool_0, root_beer) cannot be forged from the input.
+    text = text.replace("_", " ")
     text = _ARABIC_E.sub("e", text)
     return _MIXED.sub(_unmix, text)
 

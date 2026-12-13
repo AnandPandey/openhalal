@@ -29,7 +29,9 @@
       for (const c of String(text).replace(ENTITY, entity)) pre += ACCENTS[c] ?? c;
       let out = '';
       for (const c of pre.normalize('NFKC').replace(/İ/g, 'i').toLowerCase()) out += ACCENTS[c] ?? c;
-      return out.replace(ARABIC_E, 'e').replace(MIXED, unmix);
+      // Open Food Facts marks allergens as _word_ ("_vin_ rouge", "_Schweinefleisch_"): an underscore is a space here,
+      // and the markers the engine makes later (arome_alcool_0, root_beer) cannot be forged from the input.
+      return out.replace(/_/g, ' ').replace(ARABIC_E, 'e').replace(MIXED, unmix);
     }
 
     // The letter E spelled in Arabic before an E-number ("إي 471", "اي ١٢٠") is written as a Latin e.

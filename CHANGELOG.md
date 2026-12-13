@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1
+
+- **Important fix.** Open Food Facts marks allergens with underscores (*_vin_ rouge*, *_Schweinefleisch_*, *_bière_*), and those words were not found at all: a sauce with red wine or a chocolate with egg liqueur came out without any warning. An underscore is now read as a space in both engines. Found by running 0.4.0 on about 12,000 real Open Food Facts products. Typing an internal marker such as *arome_alcool_0* in the input no longer reaches the engine either.
+
 ## 0.4.0
 
 - E-numbers written with the Arabic letter E (*إي 471*, *اي ١٢٠*) are recognised, thanks to @danlerr (#75).
