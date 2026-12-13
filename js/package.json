@@ -1,7 +1,7 @@
 {
   "name": "openhalal",
   "version": "0.3.2",
-  "description": "Explainable halal screening of food ingredient lists in 10 languages. Never says halal without a certification.",
+  "description": "Explainable halal screening of food ingredient lists in 9 languages. Never says halal without a certification.",
   "main": "index.js",
   "types": "index.d.ts",
   "files": [

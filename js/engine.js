@@ -6,7 +6,7 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
   const VERDICTS = ['halal_certified', 'no_forbidden', 'doubtful', 'haram', 'unknown'];
-  const GELATIN_WORD = /gelatin|j[ae]latii?n|جيلاتين|جیلاتین|جیالتین|گیلاسین/;
+  const GELATIN_WORD = /gelatin|j[ae]latii?n|جيلاتين|جیلاتین/;
 
   function createChecker(RULES) {
     const ACCENTS = RULES.accents;

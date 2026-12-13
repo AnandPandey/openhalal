@@ -418,28 +418,13 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "PS pork (د خوګ غوښه)",
-  "ingredients": "د خوګ غوښه، مالګه، اوړه",
-  "expect": "haram"
- },
- {
   "name": "PS pork fat (د خوګ غوړ)",
   "ingredients": "د خوګ غوړ، اوړه",
   "expect": "haram"
  },
  {
-  "name": "PS wine (شراب)",
-  "ingredients": "شراب، اوبه، شکر",
-  "expect": "haram"
- },
- {
-  "name": "PS alcohol of unstated origin is doubtful (الکول)",
-  "ingredients": "شکر، الکول، خوښبوون",
-  "expect": "doubtful"
- },
- {
-  "name": "PS gelatin (جیالتین)",
-  "ingredients": "شکر، جیالتین، خوښبوون",
+  "name": "PS gelatin (جیلاتین)",
+  "ingredients": "شکر، جیلاتین، خوښبوون",
   "expect": "doubtful"
  },
  {

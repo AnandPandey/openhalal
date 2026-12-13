@@ -2,7 +2,8 @@
 
 ## Unreleased
 
-- Pashto words: *خوګ* / *خوگ* / *خنځير* / *خنزیر* (pig), *د خوګ غوښه* / *د خوګ غوړ* (pork and lard), *جیلاتین* / *جیالتین* / *گیلاسین* (gelatin), *شراب* (wine, alcoholic drink) and *الکول* / *الکل* (alcohol), with Pashto explanations and tests (#28).
+- Pashto pork terms (khug, khinzir with Farsi yeh) and Pashto "contains no pork" exceptions, thanks to @Aziz0346 (#41).
+
 - Somali words: *doofaar*, *doonfaar* and *khaansiir* (pig), *hilib* / *baruur* *doofaarka* (pork and lard), *jelatiin* / *jalatiin* (gelatin), *khamri* / *khamro* (wine, alcohol) and *aalkolo* (alcohol), with Somali explanations and tests, thanks to @flaviomartil (#37).
 - data/rules.schema.json and scripts/validate_rules.py: the rules file is validated against a JSON schema in CI, with clear error paths, thanks to @bugs0000 (#12).
 
