@@ -2662,6 +2662,51 @@
   "expect": "doubtful"
  },
  {
+  "name": "AR real product 6194002410029: شراب الجليكوز",
+  "ingredients": "سكر، شراب الجليكوز، مسحوق الحليب",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR real product 8682354070902: شراب غليكوز",
+  "ingredients": "سكر، شراب غليكوز، ماء",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR real product 6101405300239: شراب الجلوکوز with Persian kaf",
+  "ingredients": "شراب الجلوکوز، سكر",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR hazelnut syrup (6253807843453)",
+  "ingredients": "سكر، شراب البندق، ماء",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR maltitol syrup",
+  "ingredients": "شراب المالتيتول، كاكاو",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR sorbitol syrup",
+  "ingredients": "شراب السوربيتول، ماء",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR fermented drink stays haram",
+  "ingredients": "شراب مخمر، سكر",
+  "expect": "haram"
+ },
+ {
+  "name": "AR spirit drink stays haram",
+  "ingredients": "مشروب روحي، سكر",
+  "expect": "haram"
+ },
+ {
+  "name": "AR fermented glucose drink stays haram",
+  "ingredients": "شراب الجليكوز المخمر، سكر",
+  "expect": "haram"
+ },
+ {
   "name": "No false hit on a longer number",
   "ingredients": "lot L47123, E1471, E 4711",
   "expect": "no_forbidden"

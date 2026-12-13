@@ -343,8 +343,8 @@
     },
     {
       "id": "arabic-syrup",
-      "pattern": "شراب\\s+(?!\\S+\\s+(?:ال)?مت?خمر|\\S+\\s+(?:ال)?كحولي)(?:ال)?(?:ذر[ةه]|[جغكق]لو?كوز|فرا?كتوز|سكر|قيقب|[أا]رز|تمر|رمان|فراول[ةه]|برتقال|ليمون|تفاح|مانجو|توت|شوكولا(?:ت[ةه]?)?|كاكاو|مابل|[إا]نفرت|شعير|كراميل|فانيليا|نعناع|ورد)",
-      "why": "In Arabic شراب also means syrup or drink: glucose, corn, fructose, sugar, maple, rice, date, pomegranate, fruit, chocolate, invert and barley (malt drink) syrups are not alcoholic."
+      "pattern": "شراب\\s+(?!\\S+\\s+(?:ال)?مت?خمر|\\S+\\s+(?:ال)?كحولي)(?:ال)?(?:ذر[ةه]|[جغكقک]لي?و?[كک]وز|مالتيتول|سوربيتول|بندق|فرا?كتوز|سكر|قيقب|[أا]رز|تمر|رمان|فراول[ةه]|برتقال|ليمون|تفاح|مانجو|توت|شوكولا(?:ت[ةه]?)?|كاكاو|مابل|[إا]نفرت|شعير|كراميل|فانيليا|نعناع|ورد)",
+      "why": "In Arabic شراب also means syrup or drink: glucose, corn, fructose, sugar, maple, rice, date, pomegranate, fruit, chocolate, hazelnut, maltitol, sorbitol, invert and barley (malt drink) syrups are not alcoholic. Glucose is also written جليكوز, غليكوز or with the Persian kaf (جلوکوز)."
     },
     {
       "id": "plant-butter",
