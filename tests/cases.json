@@ -535,7 +535,7 @@
  },
  {
   "name": "PS without pork (oblique)",
-  "ingredients": "اجزاوې: اوړه، مالګه. له خوګه پرته",
+  "ingredients": "اجزاوې: اوړه، maalga. له خوګه پرته",
   "expect": "no_forbidden"
  },
  {
@@ -909,5 +909,25 @@
   "name": "AR alcohol-free spelled with alef maqsura (خالى من)",
   "ingredients": "مشروب خالى من الكحول",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "CN pork in ingredients",
+  "ingredients": "水, 猪肉",
+  "expect": "haram"
+ },
+ {
+  "name": "CN alcohol in ingredients",
+  "ingredients": "酒精, 水",
+  "expect": "doubtful"
+ },
+ {
+  "name": "CN gelatin in ingredients",
+  "ingredients": "明胶, 水",
+  "expect": "doubtful"
+ },
+ {
+  "name": "CN wine in ingredients",
+  "ingredients": "葡萄酒, 水",
+  "expect": "haram"
  }
 ]

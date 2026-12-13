@@ -222,6 +222,42 @@
         "fr": "Arôme de viande : en général sans viande, mais il peut en contenir.",
         "so": "Dhadhan hilib: inta badan waa hilib la'aan, laakiin waxaa laga yaabaa inuu wax hilib ah ku jiro."
       }
+    },
+    {
+      "id": "pork-zh",
+      "level": "haram",
+      "pattern": "猪肉|豬肉|猪油|豬油",
+      "explanation": {
+        "en": "Pork or lard of Chinese origin.",
+        "zh": "猪肉或猪油的中文来源。"
+      }
+    },
+    {
+      "id": "alcohol-zh",
+      "level": "doubtful",
+      "pattern": "酒精",
+      "explanation": {
+        "en": "Alcohol (ethanol) of unstated origin.",
+        "zh": "未注明来源的酒精（乙醇）。"
+      }
+    },
+    {
+      "id": "gelatin-zh",
+      "level": "doubtful",
+      "pattern": "明胆|明膠|明胶",
+      "explanation": {
+        "en": "Gelatin of unstated origin.",
+        "zh": "未注明来源的胶原蛋白。"
+      }
+    },
+    {
+      "id": "alcoholic-drink-zh",
+      "level": "haram",
+      "pattern": "葡萄酒|啤酒|料酒",
+      "explanation": {
+        "en": "Contains an alcoholic drink (Chinese: wine, beer, cooking wine).",
+        "zh": "含有酒精饮料（中文：葡萄酒、啤酒、料酒）。"
+      }
     }
   ],
   "exceptions": [
