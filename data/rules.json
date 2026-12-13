@@ -88,6 +88,17 @@
       }
     },
     {
+      "id": "alcoholic-drink-ps",
+      "level": "haram",
+      "pattern": "شراب",
+      "explanation": {
+        "en": "Contains an alcoholic drink (wine, beer, spirits…) used as an ingredient: forbidden by consensus.",
+        "fr": "Contient une boisson alcoolisée (vin, bière, alcool fort…) utilisée comme ingrédient : interdit par consensus.",
+        "so": "Waxaa ku jira cabitaan khamri ah (khamri, biir, aalkolo adag…) oo loo isticmaalay maaddo: waa xaaraan iyadoo la isku raacsan yahay.",
+        "ps": "شراب (نشه لرونکی څښاک)."
+      }
+    },
+    {
       "id": "alcohol-ar",
       "level": "doubtful",
       "pattern": "كحول",
@@ -95,6 +106,17 @@
         "en": "Contains alcohol (ethanol) of unstated origin. Alcohol from wine or dates is forbidden; for other ethanol in small, non-intoxicating amounts (as in flavourings), scholars differ (Hanafi school, MUI, MUIS allow it). Check the source.",
         "fr": "Contient de l’alcool (éthanol) d’origine non précisée. L’alcool de vin ou de datte est interdit ; pour un autre éthanol en petite quantité non enivrante (comme dans les arômes), les avis divergent (école hanafite, MUI, MUIS l’autorisent). Vérifiez l’origine.",
         "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Aalkolada laga sameeyay khamri ama timir waa xaaraan; ethanol kale oo yar oo aan sakhraamin (sida dhadhanka), culimadu way kala duwan yihiin (madh-habka Hanafi, MUI, MUIS way oggol yihiin). Hubi isha."
+      }
+    },
+    {
+      "id": "alcohol-ps",
+      "level": "doubtful",
+      "pattern": "الکول",
+      "explanation": {
+        "en": "Contains alcohol (ethanol) of unstated origin. Alcohol from wine or dates is forbidden; for other ethanol in small, non-intoxicating amounts (as in flavourings), scholars differ (Hanafi school, MUI, MUIS allow it). Check the source.",
+        "fr": "Contient de l’alcool (éthanol) d’origine non précisée. L’alcool de vin ou de datte est interdit ; pour un autre éthanol en petite quantité non enivrante (comme dans les arômes), les avis divergent (école hanafite, MUI, MUIS l’autorisent). Vérifiez l’origine.",
+        "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Aalkolada laga sameeyay khamri ama timir waa xaaraan; ethanol kale oo yar oo aan sakhraamin (sida dhadhanka), culimadu way kala duwan yihiin (madh-habka Hanafi, MUI, MUIS way oggol yihiin). Hubi isha.",
+        "ps": "الکول."
       }
     },
     {
@@ -200,6 +222,11 @@
       "why": "Root beer, birch beer and ginger beer are normally soft drinks, not beer. A label that says alcoholic, hard, brewed or fermented in front, or gives an alcohol strength right after (5% ABV, 4% vol, alc.), is still checked. A plain percentage such as (12%) is the share of the ingredient, not its strength."
     },
     {
+      "id": "alcohol-free-ps",
+      "pattern": "بې\\s+(?:الکول|شراب)ه?",
+      "why": "Pashto \"alcohol-free\" (bē, without)."
+    },
+    {
       "id": "plant-butter",
       "pattern": "\\b(coconut|kokos|cocoa|cacao|kakao|shea|peanut|nut|vegetable|plant|soy|soja) (butter|cream|milk|fat)\\b",
       "why": "Plant fats are not animal fat."
@@ -221,8 +248,8 @@
     },
     {
       "id": "negation-ps",
-      "pattern": "(?:خوګه?|خنزیره?|خنځیره?)(?:\\s+\\S+){0,3}\\s+(?:نه لري|نشته|پرته)",
-      "why": "Pashto \"contains no pork\" (negation follows the noun phrase, as in Turkish)."
+      "pattern": "(?:خوګه?|خنزیره?|خنځیره?|الکول|شراب)(?:\\s+\\S+){0,3}\\s+(?:نه لري|نشته|پرته)",
+      "why": "Pashto \"contains no pork/alcohol\" (negation follows the noun phrase, as in Turkish)."
     },
     {
       "id": "meat-free",
