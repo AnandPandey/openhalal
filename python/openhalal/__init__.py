@@ -97,8 +97,12 @@ def normalize(text: str) -> str:
     text = "".join(_ACCENTS.get(c, c) for c in text)
     text = unicodedata.normalize("NFKC", text).replace("İ", "i").lower()
     text = "".join(_ACCENTS.get(c, c) for c in text)
+    text = _ARABIC_E.sub("e", text)
     return _MIXED.sub(_unmix, text)
 
+
+# The letter E spelled in Arabic before an E-number ("إي 471", "اي ١٢٠") is written as a Latin e.
+_ARABIC_E = re.compile(r"(?<![^\W_])[إا]ي[ .\-–]{0,2}(?=[0-9])")
 
 # A word that mixes Latin and Cyrillic look-alikes ("pоrk" with a Cyrillic о) is written in the script of
 # most of its letters. Words in one script are left alone.

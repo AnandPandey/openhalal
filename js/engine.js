@@ -29,9 +29,12 @@
       for (const c of String(text).replace(ENTITY, entity)) pre += ACCENTS[c] ?? c;
       let out = '';
       for (const c of pre.normalize('NFKC').replace(/İ/g, 'i').toLowerCase()) out += ACCENTS[c] ?? c;
-      return out.replace(MIXED, unmix);
+      return out.replace(ARABIC_E, 'e').replace(MIXED, unmix);
     }
 
+    // The letter E spelled in Arabic before an E-number ("إي 471", "اي ١٢٠") is written as a Latin e.
+    const ARABIC_E = /(?<![\p{L}\p{N}])[إا]ي[ .\-–]{0,2}(?=[0-9])/gu;
+    
     // A word that mixes Latin and Cyrillic look-alikes ("pоrk" with a Cyrillic о) is written in the script of
     // most of its letters. Words in one script are left alone.
     const MIXED = /[a-zа-яёіјѕ]+/g;

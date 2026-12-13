@@ -2635,5 +2635,35 @@
   "name": "KR brewer's yeast is fine (맥주효모)",
   "ingredients": "밀가루, 맥주효모, 소금",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "E-number with dot",
+  "ingredients": "emulsifiant : E.471",
+  "expect": "doubtful"
+ },
+ {
+  "name": "E-number in Arabic-Indic digits",
+  "ingredients": "مستحلب (E٤٧١)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "E-number in Persian digits",
+  "ingredients": "امولسیفایر E۴۷۱",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR E-number with إي prefix",
+  "ingredients": "مستحلب (إي 471)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR E-number with اي prefix and Arabic-Indic digits",
+  "ingredients": "ملون (اي ١٢٠)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "No false hit on a longer number",
+  "ingredients": "lot L47123, E1471, E 4711",
+  "expect": "no_forbidden"
  }
 ]
