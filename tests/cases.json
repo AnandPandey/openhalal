@@ -447,9 +447,39 @@
   "ingredients": "په دې محصول کې د خوګ غوښه نشته",
   "expect": "no_forbidden"
  },
- {
-  "name": "PS without pork (oblique)",
-  "ingredients": "اجزاوې: اوړه، مالګه. له خوګه پرته",
-  "expect": "no_forbidden"
- }
+  {
+   "name": "PS without pork (oblique)",
+   "ingredients": "اجزاوې: اوړه، مالګه. له خوګه پرته",
+   "expect": "no_forbidden"
+  },
+  {
+   "name": "KR Jerusalem artichoke is fine (돼지감자)",
+   "ingredients": "물, 돼지감자, 설탕",
+   "expect": "no_forbidden"
+  },
+  {
+   "name": "KR collard greens is fine (콜라드)",
+   "ingredients": "콜라드, 소금",
+   "expect": "no_forbidden"
+  },
+  {
+   "name": "KR sugar alcohol is fine (당알코올)",
+   "ingredients": "당알코올, 코코아버터",
+   "expect": "no_forbidden"
+  },
+  {
+   "name": "KR sugar alcohol is fine (당 알콜)",
+   "ingredients": "당 알콜, 설탕",
+   "expect": "no_forbidden"
+  },
+  {
+   "name": "KR alcohol (알콜) is doubtful",
+   "ingredients": "소스, 알콜, 설탕",
+   "expect": "doubtful"
+  },
+  {
+   "name": "KR pork-skin gelatin is haram (돈피 젤라틴)",
+   "ingredients": "설탕, 돈피 젤라틴",
+   "expect": "haram"
+  }
 ]

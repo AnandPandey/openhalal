@@ -9,7 +9,7 @@
     {
       "id": "pork-gelatin",
       "level": "haram",
-      "pattern": "gelatine (de )?porc|gelatine porcine|pork gelatine?|schweinegelatine|gelatine vom schwein|varkensgelatine|domuz jelatini|gelatina de cerdo|gelatina (di maiale|suina)|j[ae]latii?n(?:ka)? (?:ka )?doofaar(?:ka)?|돼지고기 ?젤라틴|돼지 ?젤라틴|돈지 ?젤라틴",
+      "pattern": "gelatine (de )?porc|gelatine porcine|pork gelatine?|schweinegelatine|gelatine vom schwein|varkensgelatine|domuz jelatini|gelatina de cerdo|gelatina (di maiale|suina)|j[ae]latii?n(?:ka)? (?:ka )?doofaar(?:ka)?|돼지고기 ?젤라틴|돼지 ?젤라틴|돈피 ?젤라틴",
       "explanation": {
         "en": "Pork gelatin: forbidden for the large majority of scholars and halal certifiers (a minority, e.g. the 1995 IOMS seminar, accepted it on the basis of chemical transformation).",
         "fr": "Gélatine de porc : interdite pour la grande majorité des savants et des certificateurs halal (une minorité, comme le séminaire de l’IOMS en 1995, l’a acceptée au nom de la transformation chimique).",
@@ -29,7 +29,7 @@
     {
       "id": "pork",
       "level": "haram",
-      "pattern": "\\b(porc|porcine?s?|cochon|pork|pig|pigs|swine|lard|saindoux|jambon|bacon|lardons?|chorizo|salami|pancetta|coppa|mortadelle|mortadella|ham|gammon|prosciutto|speck|guanciale|pepperoni|schwein\\w*|schinken|varken\\w*|spek|domuz\\w*|cerdo|jamon|maiale|suino|suina|strutto|doofaar\\w*|doonfaar\\w*|khaansiir\\w*)\\b|돼지고기|돼지|돈지|라드",
+      "pattern": "\\b(porc|porcine?s?|cochon|pork|pig|pigs|swine|lard|saindoux|jambon|bacon|lardons?|chorizo|salami|pancetta|coppa|mortadelle|mortadella|ham|gammon|prosciutto|speck|guanciale|pepperoni|schwein\\w*|schinken|varken\\w*|spek|domuz\\w*|cerdo|jamon|maiale|suino|suina|strutto|doofaar\\w*|doonfaar\\w*|khaansiir\\w*)\\b|돼지고기|돼지|돈지|(?<![가-힣])라드(?![가-힣])",
       "explanation": {
         "en": "Pork meat or fat.",
         "fr": "Viande ou graisse de porc.",
@@ -70,7 +70,7 @@
     {
       "id": "alcohol",
       "level": "doubtful",
-      "pattern": "\\b(?:alcool|alcohol|alkohol|alkol|alcol|ethanol|ethyl alcohol|alcool ethylique|aalkolo\\w*|alkolo\\w*)\\b|알코올|주정",
+      "pattern": "\\b(?:alcool|alcohol|alkohol|alkol|alcol|ethanol|ethyl alcohol|alcool ethylique|aalkolo\\w*|alkolo\\w*)\\b|알코올|알콜|주정",
       "explanation": {
         "en": "Contains alcohol (ethanol) of unstated origin. Alcohol from wine or dates is forbidden; for other ethanol in small, non-intoxicating amounts (as in flavourings), scholars differ (Hanafi school, MUI, MUIS allow it). Check the source.",
         "fr": "Contient de l’alcool (éthanol) d’origine non précisée. L’alcool de vin ou de datte est interdit ; pour un autre éthanol en petite quantité non enivrante (comme dans les arômes), les avis divergent (école hanafite, MUI, MUIS l’autorisent). Vérifiez l’origine.",
@@ -191,12 +191,12 @@
     },
     {
       "id": "alcohol-free",
-      "pattern": "sans (alcool|gelatine|porc)|alcohol[- ]free|non[- ]alcoholic|alkoholfrei|alcoholvrij|alkolsuz|sin alcohol|senza alcol|sugar alcohols?|zuckeralkohol|무알코올|알코올 ?프리|알콜 ?프리|무알콜",
+      "pattern": "sans (alcool|gelatine|porc)|alcohol[- ]free|non[- ]alcoholic|alkoholfrei|alcoholvrij|alkolsuz|sin alcohol|senza alcol|sugar alcohols?|zuckeralkohol|당 ?알코올|당 ?알콜|무알코올|알코올 ?프리|알콜 ?프리|무알콜",
       "why": "Negations and sugar alcohols (polyols such as maltitol) are not alcoholic drinks."
     },
     {
       "id": "plant-butter",
-      "pattern": "\\b(coconut|kokos|cocoa|cacao|kakao|shea|peanut|nut|vegetable|plant|soy|soja) (butter|cream|milk|fat)\\b",
+      "pattern": "\\b(coconut|kokos|cocoa|cacao|kakao|shea|peanut|nut|vegetable|plant|soy|soja) (butter|cream|milk|fat)\\b|돼지감자",
       "why": "Plant fats are not animal fat."
     },
     {
