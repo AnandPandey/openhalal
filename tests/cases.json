@@ -2159,5 +2159,420 @@
   "name": "KR no added cooking wine",
   "ingredients": "맛술 무첨가, 간장, 설탕",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "EN 'contains no meat other than pork' is not a negation of pork",
+  "ingredients": "Contains no meat other than pork",
+  "expect": "haram"
+ },
+ {
+  "name": "EN 'contains no animal products besides pork gelatine'",
+  "ingredients": "Contains no animal products besides pork gelatine",
+  "expect": "haram"
+ },
+ {
+  "name": "EN 'free from alcohol apart from wine in the sauce'",
+  "ingredients": "Free from alcohol apart from wine in the sauce",
+  "expect": "haram"
+ },
+ {
+  "name": "EN 'free from preservatives' followed by pork without a separator",
+  "ingredients": "Free from preservatives pork",
+  "expect": "haram"
+ },
+ {
+  "name": "EN 'Free From' range name before pork sausages",
+  "ingredients": "Tesco Free From 6 Pork Sausages",
+  "expect": "haram"
+ },
+ {
+  "name": "EN 'Free From' range name: ham & cheese sandwich",
+  "ingredients": "Free From Ham & Cheese Sandwich",
+  "expect": "haram"
+ },
+ {
+  "name": "EN 'free from gluten & pork' keeps the pork",
+  "ingredients": "Free from gluten & pork",
+  "expect": "haram"
+ },
+ {
+  "name": "EN 'not guaranteed free from' is not a negation",
+  "ingredients": "Not guaranteed free from pork gelatine",
+  "expect": "haram"
+ },
+ {
+  "name": "EN 'cannot guarantee the product does not contain' is not a negation",
+  "ingredients": "We cannot guarantee the product does not contain pork gelatine",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation ends at a katakana middle dot, the pork after it counts",
+  "ingredients": "Free from gluten・Pork 90%・Salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation ends at a check mark",
+  "ingredients": "Contains no preservatives ✓ pork 90%",
+  "expect": "haram"
+ },
+ {
+  "name": "EN emoji between the negation and pork (same verdict in both engines)",
+  "ingredients": "Contains no 😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀 pork",
+  "expect": "haram"
+ },
+ {
+  "name": "EN capitalised ingredient line after a negation",
+  "ingredients": "Contains no gluten BACON 90% WATER SALT",
+  "expect": "haram"
+ },
+ {
+  "name": "EN 'contains no pork gelatine or other animal products' is a negation",
+  "ingredients": "Sugar, pectin. Contains no pork gelatine or other animal products",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN 'pork free-roaming' is not pork-free",
+  "ingredients": "Pork free-roaming 90%, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN 'pork free-range' with a non-breaking hyphen",
+  "ingredients": "Pork free‑range 90%, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "FR 'ne contient pas d'autre viande que du porc'",
+  "ingredients": "Ne contient pas d'autre viande que du porc",
+  "expect": "haram"
+ },
+ {
+  "name": "ES 'no contiene otra carne que cerdo'",
+  "ingredients": "No contiene otra carne que cerdo",
+  "expect": "haram"
+ },
+ {
+  "name": "DE 'enthält kein anderes Fleisch als Schweinefleisch'",
+  "ingredients": "Enthält kein anderes Fleisch als Schweinefleisch",
+  "expect": "haram"
+ },
+ {
+  "name": "DE 'frei von Gluten' followed by ham without a separator",
+  "ingredients": "Frei von Gluten Kochschinken",
+  "expect": "haram"
+ },
+ {
+  "name": "IT 'non contiene carne suina' is a negation",
+  "ingredients": "Zucchero, pectina. Non contiene carne suina.",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR 'no meat other than pork' (سوى)",
+  "ingredients": "لا يحتوي على لحوم سوى لحم الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR 'no alcohol except wine' (باستثناء)",
+  "ingredients": "لا يحتوي على كحول باستثناء النبيذ الأحمر",
+  "expect": "haram"
+ },
+ {
+  "name": "AR negation ends at a check mark",
+  "ingredients": "بدون مواد حافظة ✓ لحم خنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR 'without added alcohol' is a negation",
+  "ingredients": "بدون إضافة كحول",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS 'contains pork but no alcohol'",
+  "ingredients": "خوګ لري خو الکول نه لري",
+  "expect": "haram"
+ },
+ {
+  "name": "JA additive-free black pork is pork",
+  "ingredients": "鹿児島県産黒豚・無添加",
+  "expect": "haram"
+ },
+ {
+  "name": "JA long pork list stays fast and is pork",
+  "ingredients": "豚肉豚肉豚肉豚肉豚肉豚肉豚肉豚肉豚肉豚肉豚肉豚肉豚肉豚肉豚肉豚肉豚肉豚肉豚肉豚肉豚肉豚肉、食塩",
+  "expect": "haram"
+ },
+ {
+  "name": "KO domestic pork, no additives",
+  "ingredients": "국산 돼지 무첨가 소시지",
+  "expect": "haram"
+ },
+ {
+  "name": "ZH 'no meat other than pork' (以外)",
+  "ingredients": "不含猪肉以外的其他肉类",
+  "expect": "haram"
+ },
+ {
+  "name": "EN alcoholic strength statement",
+  "ingredients": "Sparkling tea. Alcoholic strength by volume: 5%",
+  "expect": "haram"
+ },
+ {
+  "name": "EN strength written as A.B.V.",
+  "ingredients": "Kombucha 4.5% A.B.V.",
+  "expect": "haram"
+ },
+ {
+  "name": "EN strength written alc/vol before the number",
+  "ingredients": "Spiced cider, alc/vol 4.5%",
+  "expect": "haram"
+ },
+ {
+  "name": "DE 'Getränk, alkoholisch'",
+  "ingredients": "Getränk, alkoholisch: Wasser, Zucker",
+  "expect": "haram"
+ },
+ {
+  "name": "DE flavouring carried in ethyl alcohol",
+  "ingredients": "Aroma (Trägerstoff: Ethylalkohol)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR fruit spirit (alcool de poire)",
+  "ingredients": "Chocolats à l'alcool de poire (2 %)",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Champagner",
+  "ingredients": "Champagner-Trüffel: Zucker, Kakaobutter, Champagner (5%)",
+  "expect": "haram"
+ },
+ {
+  "name": "EN bourbon with a share in brackets",
+  "ingredients": "Bourbon (3%), brown sugar, butter",
+  "expect": "haram"
+ },
+ {
+  "name": "EN Mead Johnson is a brand, not mead",
+  "ingredients": "Mead Johnson infant formula: milk",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN cider is doubtful",
+  "ingredients": "Cider (8%), sugar, apples",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN hard ginger beer",
+  "ingredients": "Ginger beer, hard (5%)",
+  "expect": "haram"
+ },
+ {
+  "name": "EN ginger beer next to a real beer",
+  "ingredients": "Shandy: 0.0% lager and ginger beer",
+  "expect": "haram"
+ },
+ {
+  "name": "EN non-alcoholic written with a non-breaking hyphen",
+  "ingredients": "Non‑alcoholic ginger beer: water, sugar, ginger",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "RU cognac",
+  "ingredients": "Сахар, коньяк 3%, какао",
+  "expect": "haram"
+ },
+ {
+  "name": "AR liqueur",
+  "ingredients": "ليكور البرتقال، سكر",
+  "expect": "haram"
+ },
+ {
+  "name": "AR fermented barley drink is not a syrup",
+  "ingredients": "شراب الشعير المتخمر",
+  "expect": "haram"
+ },
+ {
+  "name": "FA beer (آبجو)",
+  "ingredients": "آبجو، مالت",
+  "expect": "haram"
+ },
+ {
+  "name": "JA stand-alone sake (酒)",
+  "ingredients": "しょうゆ、砂糖、酒、しょうが",
+  "expect": "haram"
+ },
+ {
+  "name": "JA half-width wine (NFKC)",
+  "ingredients": "ﾜｲﾝ、砂糖",
+  "expect": "haram"
+ },
+ {
+  "name": "ZH Shaoxing wine (加饭酒)",
+  "ingredients": "加饭酒、酱油、白砂糖",
+  "expect": "haram"
+ },
+ {
+  "name": "ZH sake lees",
+  "ingredients": "酒粕、食塩",
+  "expect": "doubtful"
+ },
+ {
+  "name": "KO cooking rice wine",
+  "ingredients": "요리용청주, 간장",
+  "expect": "haram"
+ },
+ {
+  "name": "EN vegetarian-fed pork",
+  "ingredients": "Vegetarian-fed pork sausages",
+  "expect": "haram"
+ },
+ {
+  "name": "EN vegan & pork chorizo",
+  "ingredients": "Vegan & pork chorizo",
+  "expect": "haram"
+ },
+ {
+  "name": "ES puerco",
+  "ingredients": "Carne de puerco, sal, chile",
+  "expect": "haram"
+ },
+ {
+  "name": "ES plural cerdos",
+  "ingredients": "Carne de cerdos ibéricos de bellota, sal",
+  "expect": "haram"
+ },
+ {
+  "name": "EN pigskin gelatin",
+  "ingredients": "Gelatin (pigskin), sugar",
+  "expect": "haram"
+ },
+ {
+  "name": "EN pork glued to its percentage",
+  "ingredients": "Pork87%,water,salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN porkbelly in one word",
+  "ingredients": "Porkbelly, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "SV pork (fläskkött)",
+  "ingredients": "Fläskkött 70%, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "RU ham in capitals",
+  "ingredients": "ВЕТЧИНА, СОЛЬ",
+  "expect": "haram"
+ },
+ {
+  "name": "EN blood",
+  "ingredients": "Black pudding: blood, oatmeal, suet, onion, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "FR boudin noir",
+  "ingredients": "Boudin noir (sang, oignons)",
+  "expect": "haram"
+ },
+ {
+  "name": "EN blood orange is fine",
+  "ingredients": "Blood orange juice, sugar",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN suet is doubtful",
+  "ingredients": "Suet, flour, water",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA animal fat (動物性油脂)",
+  "ingredients": "小麦粉、動物性油脂、食塩",
+  "expect": "doubtful"
+ },
+ {
+  "name": "RU emulsifier with a Cyrillic E",
+  "ingredients": "Эмульгатор Е471, соль",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN emulsifier code without the E",
+  "ingredients": "Emulsifier: 471, salt",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN US cheese enzymes",
+  "ingredients": "Cheddar cheese (pasteurized milk, cheese culture, salt, enzymes)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR microbial coagulant is fine",
+  "ingredients": "Fromage (lait, sel, coagulant microbien)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN microbial rennet next to ovine",
+  "ingredients": "Cheese (milk, salt, microbial rennet / ovine)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE word split by a soft hyphen at a line break",
+  "ingredients": "Schwei\u00ad\nnefleisch, Salz",
+  "expect": "haram"
+ },
+ {
+  "name": "DE word split across a blank line",
+  "ingredients": "Schwei-\n\nnefleisch",
+  "expect": "haram"
+ },
+ {
+  "name": "EN direction mark inside pork",
+  "ingredients": "P\u200eork, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN HTML entity inside pork",
+  "ingredients": "P&#111;rk, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN Cyrillic o inside pork",
+  "ingredients": "pоrk, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "JA half-width bacon (NFKC)",
+  "ingredients": "ﾍﾞｰｺﾝ、食塩",
+  "expect": "haram"
+ },
+ {
+  "name": "AR combining mark inside pork",
+  "ingredients": "خنز\u0653ير، ملح",
+  "expect": "haram"
+ },
+ {
+  "name": "RU U+1C80 before salo (same verdict in both engines)",
+  "ingredients": "ᲀсало, соль",
+  "expect": "haram"
+ },
+ {
+  "name": "Only a byte order mark is empty",
+  "ingredients": "\ufeff",
+  "expect": "unknown"
+ },
+ {
+  "name": "Only control separators are empty",
+  "ingredients": "\u001c\u001f",
+  "expect": "unknown"
+ },
+ {
+  "name": "Only a next-line character is empty",
+  "ingredients": "\u0085",
+  "expect": "unknown"
+ },
+ {
+  "name": "Only a zero-width space is empty",
+  "ingredients": "\u200b",
+  "expect": "unknown"
  }
 ]

@@ -5,6 +5,7 @@ OpenHalal reports facts found on the label and classifies them the way most scho
 | Rule | Verdict | Basis |
 |---|---|---|
 | `pork`, `pork-ar` | haram | Qur'an 2:173, 5:3, 6:145, 16:115. No disagreement. |
+| `blood` (black pudding, blood sausage, blood tofu…) | haram | "Blood poured forth": Qur'an 2:173, 5:3, 6:145. No disagreement. Blood orange is not blood. |
 | `pork-gelatin` | haram | Rejected by the large majority of scholars and certifiers. A minority accepted it on the basis of chemical transformation (*istihāla*): the 1995 IOMS seminar in Kuwait, reaffirmed in 1997, and later endorsed by the International Islamic Fiqh Academy; the 3rd Fiqh conference in Makkah ruled the opposite. Sources: [Qscience proceedings](https://www.qscience.com/doi/full/10.5339/qproc.2012.bioethics.5.4), [IIFA](https://iifa-aifi.org/en/33099.html). |
 | `alcoholic-drink` | haram | Wine, beer and spirits are *khamr*: Qur'an 5:90–91; "every intoxicant is khamr" (Muslim). No disagreement about using them as an ingredient. |
 | `alcohol` (ethanol of unstated origin) | doubtful | Alcohol from grapes or dates is forbidden. For other ethanol in small, non-intoxicating amounts (solvent in flavourings, fermentation), scholars differ: Abu Hanifa and Abu Yusuf allow it, as do [MUI (2018)](https://halalmui.org/en/understand-fatwa-mui-about-ethanol-levels-in-food-and-beverage-products/) and [MUIS](https://www.muis.gov.sg/officeofthemufti/Fatwa/English-Ethanol); others forbid any amount. |
