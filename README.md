@@ -82,6 +82,20 @@ check(p["ingredients_text"], labels=p["labels_tags"], additives=p["additives_tag
 
 Passing the Open Food Facts `ingredients_tags` lets OpenHalal understand lists written in languages it does not know yet.
 
+**Check a CSV file (Python CLI, offline)**
+
+```bash
+openhalal --csv products.csv --column ingredients --output results.csv
+```
+
+The default ingredient column is `ingredients`. Use `--labels-column` or
+`--additives-column` for optional columns with comma-separated tags such as
+`en:halal` or `en:e471`. The result keeps the original columns and appends
+`verdict`, `found` and `rules`. Omit `--output` to write to stdout instead.
+Use a different file for the results; the input is not overwritten.
+An existing results file is replaced. If a later row is malformed, output
+already written is retained and the command exits with an error.
+
 ## How it works
 
 1. The text is lower-cased and stripped of accents (`gélatine` → `gelatine`, `domuz yağı` → `domuz yagi`).
