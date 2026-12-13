@@ -492,5 +492,10 @@
   "name": "EN ginger beer with an ingredient share is a soft drink",
   "ingredients": "carbonated water, ginger beer (12%), sugar",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "EN vegan compound with two meat words stays an imitation",
+  "ingredients": "vegan soy-bacon-ham slices",
+  "expect": "no_forbidden"
  }
 ]

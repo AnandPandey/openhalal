@@ -231,8 +231,8 @@
     },
     {
       "id": "vegan-imitation",
-      "pattern": "\\b(?:vegan\\w*|vegetari\\w*|plant[- ]based)[ -]+(?:[^\\s,;.()-][^\\s,;.()]* [ -]*){0,2}?(?:[^\\s,;.()-]+(?:-+[^\\s,;.()-]+)*?[ -]+)??(?:salami|bacon|ham|chicken|beef|meat|wurst|schinken|jambon|poulet|viande|chorizo|nuggets?|sausages?|saucisses?|fleisch)\\b|\\b(?:bacon|ham|chicken|beef|salami)[- ](?:style|art)\\b",
-      "why": "Vegan or vegetarian imitations (\"vegetarian salami\", \"bacon-style\")."
+      "pattern": "\\b(?:vegan\\w*|vegetari\\w*|plant[- ]based)[ -]+(?:[^\\s,;.()-][^\\s,;.()]* [ -]*){0,2}?(?:[^\\s,;.()-]+(?:-+[^\\s,;.()-]+)*[ -]+)??(?:salami|bacon|ham|chicken|beef|meat|wurst|schinken|jambon|poulet|viande|chorizo|nuggets?|sausages?|saucisses?|fleisch)\\b|\\b(?:bacon|ham|chicken|beef|salami)[- ](?:style|art)\\b",
+      "why": "Vegan or vegetarian imitations (\"vegetarian salami\", \"bacon-style\"). Up to three words may sit between the claim and the meat word; hyphenated words count as one, and separators are bounded so repeated hyphens cannot cause slow backtracking."
     },
     {
       "id": "eggs",

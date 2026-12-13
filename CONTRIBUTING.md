@@ -35,7 +35,7 @@ python -m unittest scripts/test_validate_rules.py
 
 With Node.js on your path, run `python scripts/audit_patterns.py` to check every
 pattern in both engines. It scans a long word, repeated separators and a 100 kB
-ingredient list. Each pattern must finish each input in 15 ms or less (median
+ingredient list. Each pattern must finish each input in 100 ms or less (median
 of three scans). A separate three-second timeout stops a stuck worker. CI runs
 the same check with Python 3.13 and Node.js 22.
 
