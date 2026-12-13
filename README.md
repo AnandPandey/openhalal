@@ -108,17 +108,23 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), then pick an issue labelled **good firs
 [Urdu & Persian](https://github.com/sTUNTOW/openhalal/issues/2) ·
 [Portuguese](https://github.com/sTUNTOW/openhalal/issues/3) ·
 [Polish, Russian & Bosnian](https://github.com/sTUNTOW/openhalal/issues/4) ·
+[Hindi](https://github.com/sTUNTOW/openhalal/issues/44) ·
+[Thai](https://github.com/sTUNTOW/openhalal/issues/45) ·
 [Bengali](https://github.com/sTUNTOW/openhalal/issues/14) ·
 [Swahili](https://github.com/sTUNTOW/openhalal/issues/15) ·
 [Albanian](https://github.com/sTUNTOW/openhalal/issues/16) ·
 [Hausa](https://github.com/sTUNTOW/openhalal/issues/17) ·
 [Azerbaijani, Uzbek & Kazakh](https://github.com/sTUNTOW/openhalal/issues/18) ·
-[Pashto](https://github.com/sTUNTOW/openhalal/issues/28) ·
 [Kurdish](https://github.com/sTUNTOW/openhalal/issues/29) ·
 [Swedish, Danish & Norwegian](https://github.com/sTUNTOW/openhalal/issues/30) ·
-[Chinese](https://github.com/sTUNTOW/openhalal/issues/31) ·
-[Japanese](https://github.com/sTUNTOW/openhalal/issues/35) ·
-[Korean](https://github.com/sTUNTOW/openhalal/issues/36)
+[Tamil](https://github.com/sTUNTOW/openhalal/issues/67) ·
+[Malayalam](https://github.com/sTUNTOW/openhalal/issues/68) ·
+[Tagalog / Filipino](https://github.com/sTUNTOW/openhalal/issues/69) ·
+[Yoruba](https://github.com/sTUNTOW/openhalal/issues/70) ·
+[Amharic](https://github.com/sTUNTOW/openhalal/issues/71) ·
+[Vietnamese](https://github.com/sTUNTOW/openhalal/issues/72) ·
+[Romanian](https://github.com/sTUNTOW/openhalal/issues/73) ·
+[Greek](https://github.com/sTUNTOW/openhalal/issues/74)
 
 **Developer?** Bring the same rules and tests to another platform:
 [Kotlin / Java](https://github.com/sTUNTOW/openhalal/issues/22) ·
