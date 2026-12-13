@@ -13,7 +13,8 @@
       "explanation": {
         "en": "Pork gelatin: forbidden for the large majority of scholars and halal certifiers (a minority, e.g. the 1995 IOMS seminar, accepted it on the basis of chemical transformation).",
         "fr": "Gélatine de porc : interdite pour la grande majorité des savants et des certificateurs halal (une minorité, comme le séminaire de l’IOMS en 1995, l’a acceptée au nom de la transformation chimique).",
-        "so": "Jelatiinka doofaarka: waa xaaraan sida ugu badan culimada iyo hay'adaha shahaadada xalaalka (qayb yar, sida shirkii IOMS ee 1995, waxay aqbaleen iyagoo ku salaynaya isbeddelka kiimikaad)."
+        "so": "Jelatiinka doofaarka: waa xaaraan sida ugu badan culimada iyo hay'adaha shahaadada xalaalka (qayb yar, sida shirkii IOMS ee 1995, waxay aqbaleen iyagoo ku salaynaya isbeddelka kiimikaad).",
+        "ps": "د خوګ جیلاتین: د ډېرو پوهانو او حلال سندونو ورکوونکو له نظره حرام دی (لږ شمېر، لکه د 1995 IOMS سیمینار، د کیمیايي بدلون له امله یې منلی)."
       }
     },
     {
@@ -23,7 +24,8 @@
       "explanation": {
         "en": "Pork gelatin: forbidden for the large majority of scholars and halal certifiers (a minority, e.g. the 1995 IOMS seminar, accepted it on the basis of chemical transformation).",
         "fr": "Gélatine de porc : interdite pour la grande majorité des savants et des certificateurs halal (une minorité, comme le séminaire de l’IOMS en 1995, l’a acceptée au nom de la transformation chimique).",
-        "so": "Jelatiinka doofaarka: waa xaaraan sida ugu badan culimada iyo hay'adaha shahaadada xalaalka (qayb yar, sida shirkii IOMS ee 1995, waxay aqbaleen iyagoo ku salaynaya isbeddelka kiimikaad)."
+        "so": "Jelatiinka doofaarka: waa xaaraan sida ugu badan culimada iyo hay'adaha shahaadada xalaalka (qayb yar, sida shirkii IOMS ee 1995, waxay aqbaleen iyagoo ku salaynaya isbeddelka kiimikaad).",
+        "ps": "د خوګ جیلاتین: د ډېرو پوهانو او حلال سندونو ورکوونکو له نظره حرام دی (لږ شمېر، لکه د 1995 IOMS سیمینار، د کیمیايي بدلون له امله یې منلی)."
       }
     },
     {
@@ -33,7 +35,8 @@
       "explanation": {
         "en": "Pork meat or fat.",
         "fr": "Viande ou graisse de porc.",
-        "so": "Hilib ama baruur doofaar."
+        "so": "Hilib ama baruur doofaar.",
+        "ps": "د خوګ غوښه یا غوړ."
       }
     },
     {
@@ -43,7 +46,8 @@
       "explanation": {
         "en": "Pork meat or fat.",
         "fr": "Viande ou graisse de porc.",
-        "so": "Hilib ama baruur doofaar."
+        "so": "Hilib ama baruur doofaar.",
+        "ps": "د خوګ غوښه یا غوړ."
       }
     },
     {
@@ -69,6 +73,17 @@
       }
     },
     {
+      "id": "pork-gelatin-ps",
+      "level": "haram",
+      "pattern": "جیلاتین (?:د )?خوګ|(?:د )?خوګ (?:د )?جیلاتین",
+      "explanation": {
+        "en": "Pork gelatin: forbidden for the large majority of scholars and halal certifiers (a minority, e.g. the 1995 IOMS seminar, accepted it on the basis of chemical transformation).",
+        "fr": "Gélatine de porc : interdite pour la grande majorité des savants et des certificateurs halal (une minorité, comme le séminaire de l’IOMS en 1995, l’a acceptée au nom de la transformation chimique).",
+        "so": "Jelatiinka doofaarka: waa xaaraan sida ugu badan culimada iyo hay'adaha shahaadada xalaalka (qayb yar, sida shirkii IOMS ee 1995, waxay aqbaleen iyagoo ku salaynaya isbeddelka kiimikaad).",
+        "ps": "د خوګ جیلاتین: د ډېرو پوهانو او حلال سندونو ورکوونکو له نظره حرام دی (لږ شمېر، لکه د 1995 IOMS سیمینار، د کیمیايي بدلون له امله یې منلی)."
+      }
+    },
+    {
       "id": "blood",
       "level": "haram",
       "pattern": "\\b(?:blood|blut|sang(?! choy)|sangre(?! de drago)|sangue|bloed|krew)\\b(?! ?oranges?\\b| d'orange)|\\b(?:boudin noir|black pudding|blutwurst|morcilla|sanguinacci?o|bloedworst|kaszanka|blodpudding|blodkorv)\\b|(?:猪|豬|鸭|鴨|鸡|雞|牛|羊|鹅|鵝)血|血豆腐|血肠|血腸|선지|(?:^|(?<=[\\s(،,:]))دم(?=$|[\\s)،,.:])",
@@ -85,7 +100,8 @@
       "explanation": {
         "en": "Contains an alcoholic drink (wine, beer, spirits…) used as an ingredient: forbidden by consensus.",
         "fr": "Contient une boisson alcoolisée (vin, bière, alcool fort…) utilisée comme ingrédient : interdit par consensus.",
-        "so": "Waxaa ku jira cabitaan khamri ah (khamri, biir, aalkolo adag…) oo loo isticmaalay maaddo: waa xaaraan iyadoo la isku raacsan yahay."
+        "so": "Waxaa ku jira cabitaan khamri ah (khamri, biir, aalkolo adag…) oo loo isticmaalay maaddo: waa xaaraan iyadoo la isku raacsan yahay.",
+        "ps": "الکولي څښاک (شراب، بیر، قوي مشروبات...) د یوې مادې په توګه لري: د ټولو له نظره حرام دی."
       }
     },
     {
@@ -105,7 +121,8 @@
         "en": "Contains alcohol (ethanol) of unstated origin. Alcohol from wine or dates is forbidden; for other ethanol in small, non-intoxicating amounts (as in flavourings), scholars differ (Hanafi school, MUI, MUIS allow it). Check the source.",
         "fr": "Contient de l’alcool (éthanol) d’origine non précisée. L’alcool de vin ou de datte est interdit ; pour un autre éthanol en petite quantité non enivrante (comme dans les arômes), les avis divergent (école hanafite, MUI, MUIS l’autorisent). Vérifiez l’origine.",
         "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Aalkolada laga sameeyay khamri ama timir waa xaaraan; ethanol kale oo yar oo aan sakhraamin (sida dhadhanka), culimadu way kala duwan yihiin (madh-habka Hanafi, MUI, MUIS way oggol yihiin). Hubi isha.",
-        "ja": "由来が不明なアルコール（エタノール）を含みます。ワインやナツメ由来のアルコールは禁止です。少量で酔わせない程度のエタノール（香料など）については学者の見解が分かれます（ハナフィー学派、MUI、MUISは許容）。由来を確認してください。"
+        "ja": "由来が不明なアルコール（エタノール）を含みます。ワインやナツメ由来のアルコールは禁止です。少量で酔わせない程度のエタノール（香料など）については学者の見解が分かれます（ハナフィー学派、MUI、MUISは許容）。由来を確認してください。",
+        "ps": "الکول (ایتانول) لري چې سرچینه یې نه ده ښودل شوې. له شراب یا خرما څخه جوړ شوی الکول حرام دی؛ د نور ایتانول لپاره چې لږ او نه مست کوونکی وي (لکه په خوښبوون کې)، پوهان سره اختلاف لري (د حنفي مذهب، MUI، MUIS یې اجازه ورکوي). سرچینه یې وګورئ."
       }
     },
     {
@@ -124,7 +141,8 @@
       "explanation": {
         "en": "Contains an alcoholic drink (wine, beer, spirits…) used as an ingredient: forbidden by consensus.",
         "fr": "Contient une boisson alcoolisée (vin, bière, alcool fort…) utilisée comme ingrédient : interdit par consensus.",
-        "so": "Waxaa ku jira cabitaan khamri ah (khamri, biir, aalkolo adag…) oo loo isticmaalay maaddo: waa xaaraan iyadoo la isku raacsan yahay."
+        "so": "Waxaa ku jira cabitaan khamri ah (khamri, biir, aalkolo adag…) oo loo isticmaalay maaddo: waa xaaraan iyadoo la isku raacsan yahay.",
+        "ps": "الکولي څښاک (شراب، بیر، قوي مشروبات...) د یوې مادې په توګه لري: د ټولو له نظره حرام دی."
       }
     },
     {
@@ -145,7 +163,8 @@
       "explanation": {
         "en": "Contains alcohol (ethanol) of unstated origin. Alcohol from wine or dates is forbidden; for other ethanol in small, non-intoxicating amounts (as in flavourings), scholars differ (Hanafi school, MUI, MUIS allow it). Check the source.",
         "fr": "Contient de l’alcool (éthanol) d’origine non précisée. L’alcool de vin ou de datte est interdit ; pour un autre éthanol en petite quantité non enivrante (comme dans les arômes), les avis divergent (école hanafite, MUI, MUIS l’autorisent). Vérifiez l’origine.",
-        "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Aalkolada laga sameeyay khamri ama timir waa xaaraan; ethanol kale oo yar oo aan sakhraamin (sida dhadhanka), culimadu way kala duwan yihiin (madh-habka Hanafi, MUI, MUIS way oggol yihiin). Hubi isha."
+        "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Aalkolada laga sameeyay khamri ama timir waa xaaraan; ethanol kale oo yar oo aan sakhraamin (sida dhadhanka), culimadu way kala duwan yihiin (madh-habka Hanafi, MUI, MUIS way oggol yihiin). Hubi isha.",
+        "ps": "الکول (ایتانول) لري چې سرچینه یې نه ده ښودل شوې. له شراب یا خرما څخه جوړ شوی الکول حرام دی؛ د نور ایتانول لپاره چې لږ او نه مست کوونکی وي (لکه په خوښبوون کې)، پوهان سره اختلاف لري (د حنفي مذهب، MUI، MUIS یې اجازه ورکوي). سرچینه یې وګورئ."
       }
     },
     {
@@ -173,12 +192,13 @@
     {
       "id": "gelatin",
       "level": "doubtful",
-      "pattern": "gelatine[a-z]*|\\bgelatin[ae]?\\b|\\b(?:jelatin[a-z]*|j[ae]latiin|zelatyn[a-z]*|kollagen[a-z]*|collagen[a-z]*|colageno|kolajen[a-z]*|(?:e|ins(?: no\\.?)?)[ .\\-–]{0,2}441|gelling agents?\\s?:?\\s?441)\\b|(?<![a-zа-яё])е[ .\\-–]{0,2}441\\b|(?:(?<=\\()|(?<=, )|(?<=,))441(?=\\s*[,)])|جيلاتين|ژلاتین|ژلاتين|(?<![а-яё])желатин[а-яё]*|(?<![α-ω])ζελατιν[α-ω]*|ゼラチン|젤라틴",
+      "pattern": "gelatine[a-z]*|\\bgelatin[ae]?\\b|\\b(?:jelatin[a-z]*|j[ae]latiin|zelatyn[a-z]*|kollagen[a-z]*|collagen[a-z]*|colageno|kolajen[a-z]*|(?:e|ins(?: no\\.?)?)[ .\\-–]{0,2}441|gelling agents?\\s?:?\\s?441)\\b|(?<![a-zа-яё])е[ .\\-–]{0,2}441\\b|(?:(?<=\\()|(?<=, )|(?<=,))441(?=\\s*[,)])|جيلاتين|ژلاتین|ژلاتين|(?<![а-яё])желатин[а-яё]*|(?<![α-ω])ζελατιν[α-ω]*|ゼラチン|젤라틴|جیلاتین",
       "explanation": {
         "en": "Gelatin of unstated origin: often pork in Europe, unless it says halal beef or fish.",
         "fr": "Gélatine d’origine non précisée : souvent de porc en Europe, sauf mention bœuf halal ou poisson.",
         "so": "Jelatiin aan laga sheegin halka uu ka yimid: inta badan waa doofaar Yurub, haddii aan la sheegin lo' xalaal ama kalluun.",
-        "ja": "ゼラチンの由来が不明です：ハラールの牛または魚と書かれていない限り、ヨーロッパでは豚のことが多いです。"
+        "ja": "ゼラチンの由来が不明です：ハラールの牛または魚と書かれていない限り、ヨーロッパでは豚のことが多いです。",
+        "ps": "جیلاتین چې سرچینه یې نه ده ښودل شوې: په اروپا کې اکثراً د خوګ وي، پرته له دې چې حلال غوا یا کب ووایي."
       }
     },
     {
@@ -188,7 +208,8 @@
       "explanation": {
         "en": "Carmine (E120), a colouring made from insects: scholars disagree.",
         "fr": "Carmin (E120), colorant fait à partir d’insectes : avis divergents.",
-        "so": "Carmine (E120), midab laga sameeyay xasharaad: culimadu way kala duwan yihiin."
+        "so": "Carmine (E120), midab laga sameeyay xasharaad: culimadu way kala duwan yihiin.",
+        "ps": "کارمین (E120)، رنګ چې له حشراتو څخه جوړېږي: پوهان سره اختلاف لري."
       }
     },
     {
@@ -198,7 +219,8 @@
       "explanation": {
         "en": "Rennet: may come from an animal not slaughtered according to the rite.",
         "fr": "Présure : peut venir d’un animal non abattu selon le rite.",
-        "so": "Rennet: waxaa laga yaabaa inuu ka yimid xayawaan aan lagu gowracin sida shareecada."
+        "so": "Rennet: waxaa laga yaabaa inuu ka yimid xayawaan aan lagu gowracin sida shareecada.",
+        "ps": "رینټ (پنیر جوړولو ماده): ممکن له هغه حیوان څخه وي چې د شریعت سره سم نه وي حلال یوځای شوی."
       }
     },
     {
@@ -208,7 +230,8 @@
       "explanation": {
         "en": "Additive that may be of animal origin (possibly pork) when the manufacturer does not say.",
         "fr": "Additif qui peut être d’origine animale (porc possible) si le fabricant ne précise pas.",
-        "so": "Maaddo lagu daro oo laga yaabo inay xayawaan ka timiid (oo doofaar ku jiri karo) marka aan fabriku sheegin."
+        "so": "Maaddo lagu daro oo laga yaabo inay xayawaan ka timiid (oo doofaar ku jiri karo) marka aan fabriku sheegin.",
+        "ps": "داسې اضافه شوې ماده چې ممکن د حیواني اصل وي (خوګ هم امکان لري) کله چې جوړوونکی یې نه وایي."
       }
     },
     {
@@ -218,7 +241,8 @@
       "explanation": {
         "en": "Fat of unstated origin.",
         "fr": "Graisse dont l’origine n’est pas précisée.",
-        "so": "Baruur aan laga sheegin halka ay ka timid."
+        "so": "Baruur aan laga sheegin halka ay ka timid.",
+        "ps": "غوړ چې سرچینه یې نه ده ښودل شوې."
       }
     },
     {
@@ -228,7 +252,8 @@
       "explanation": {
         "en": "Contains meat: without halal certification, the slaughter is not guaranteed.",
         "fr": "Contient de la viande : sans certification halal, l’abattage n’est pas garanti.",
-        "so": "Waxaa ku jira hilib: la'aanta shahaadada xalaal, gowraca lama dammaanad qaadin."
+        "so": "Waxaa ku jira hilib: la'aanta shahaadada xalaal, gowraca lama dammaanad qaadin.",
+        "ps": "غوښه لري: پرته له حلال سند، ذبیحه یې تضمین نه ده."
       }
     },
     {
@@ -238,7 +263,8 @@
       "explanation": {
         "en": "Alcohol flavouring: may contain alcohol.",
         "fr": "Arôme d’alcool : peut contenir de l’alcool.",
-        "so": "Dhadhan khamri: waxaa laga yaabaa inuu aalkolo ku jiro."
+        "so": "Dhadhan khamri: waxaa laga yaabaa inuu aalkolo ku jiro.",
+        "ps": "الکولي خوښبوون: ممکن الکول ولري."
       }
     },
     {
@@ -248,7 +274,8 @@
       "explanation": {
         "en": "Meat flavouring: usually made without meat, but it can contain some.",
         "fr": "Arôme de viande : en général sans viande, mais il peut en contenir.",
-        "so": "Dhadhan hilib: inta badan waa hilib la'aan, laakiin waxaa laga yaabaa inuu wax hilib ah ku jiro."
+        "so": "Dhadhan hilib: inta badan waa hilib la'aan, laakiin waxaa laga yaabaa inuu wax hilib ah ku jiro.",
+        "ps": "د غوښې خوښبوون: معمولاً پرته له غوښې جوړېږي، مګر ممکن لږ غوښه ولري."
       }
     },
     {

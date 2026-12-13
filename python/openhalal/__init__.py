@@ -57,7 +57,7 @@ _BLANK = re.compile(r"[\s\x1c-\x1f\x85\u00ad\u180e\u200b-\u200f\u202a-\u202e\u20
 _MARKERS = [(re.compile(r"^arome_(?:alcool|viande)_(\w+)$"), r"\1 flavouring"), (re.compile(r"^levure_biere$"), "brewer's yeast"),
             (re.compile(r"^(root|birch|ginger)_beer$"), r"\1 beer"), (re.compile(r"^(malz|ingwer|gember)_bier$"), r"\1bier")]
 _LABELS = set(RULES["halal_labels"])
-_GELATIN_WORD = re.compile("gelatin|j[ae]latii?n|جيلاتين|젤라틴")
+_GELATIN_WORD = re.compile("gelatin|j[ae]latii?n|جيلاتين|젤라틴|جیلاتین")
 
 
 @dataclass(frozen=True)

@@ -1154,6 +1154,22 @@
   "expect": "no_forbidden"
  },
  {
+  "name": "PS pork fat (د خوګ غوړ)",
+  "ingredients": "د خوګ غوړ، اوړه",
+  "expect": "haram"
+ },
+ {
+  "name": "PS gelatin (جیلاتین)",
+  "ingredients": "شکر، جیلاتین، خوښبوون",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PS pork gelatin counted once (د خوګ جیلاتین)",
+  "ingredients": "شکر، د خوګ جیلاتین",
+  "expect": "haram",
+  "reasons": 1
+ },
+ {
   "name": "EN plain root beer is doubtful: some root beers are alcoholic",
   "ingredients": "carbonated water, sugar, caramel color, natural flavors, root beer",
   "expect": "doubtful"
