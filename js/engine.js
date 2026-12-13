@@ -6,30 +6,84 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
   const VERDICTS = ['halal_certified', 'no_forbidden', 'doubtful', 'haram', 'unknown'];
-  const GELATIN_WORD = /gelatin|j[ae]latii?n|جيلاتين|جیلاتین/;
+  const GELATIN_WORD = /gelatin|j[ae]latii?n|جيلاتين|젤라틴|جیلاتین/;
+  // An empty list is one made only of these characters: whitespace for Python str.strip() and for JavaScript
+  // trim() alike, plus the invisible characters below. The Python engine uses the same class.
+  const BLANK = /[\s\x1c-\x1f\x85\u00ad\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g;
 
   function createChecker(RULES) {
     const ACCENTS = RULES.accents;
-    const rules = RULES.rules.map((r) => ({ id: r.id, level: r.level, rx: new RegExp(r.pattern, 'gi'), explanation: r.explanation }));
-    const exceptions = RULES.exceptions.map((e) => new RegExp(e.pattern, 'gi'));
-    const rewrites = (RULES.rewrites || []).map((w) => ({ rx: new RegExp(w.pattern, 'gi'), keep: w.keep, replace: w.replace }));
-    const MARKERS = [[/^arome_(?:alcool|viande)_(\w+)$/, '$1 flavouring'], [/^levure_biere$/, "brewer's yeast"]];
+    // No "i" flag: the text is already lower-case, and case folding would let characters such as U+1C80
+    // (a variant of the Cyrillic в) into [а-яё] in JavaScript but not in Python.
+    const rules = RULES.rules.map((r) => ({ id: r.id, level: r.level, rx: new RegExp(r.pattern, 'g'), explanation: r.explanation }));
+    const exceptions = RULES.exceptions.map((e) => new RegExp(e.pattern, 'g'));
+    const rewrites = (RULES.rewrites || []).map((w) => ({ rx: new RegExp(w.pattern, 'g'), keep: w.keep, replace: w.replace }));
+    const MARKERS = [[/^arome_(?:alcool|viande)_(\w+)$/, '$1 flavouring'], [/^levure_biere$/, "brewer's yeast"], [/^(root|birch|ginger)_beer$/, '$1 beer'], [/^(malz|ingwer|gember)_bier$/, '$1bier']];
     const flavours = RULES.flavourings.map((f) => ({ rx: new RegExp(f.pattern, 'g'), groups: [].concat(f.group) }));
     const labels = new Set(RULES.halal_labels);
 
     function normalize(text) {
+      // HTML entities, then the accent map (footnote superscripts go before NFKC turns them into digits),
+      // then NFKC (half-width kana, NFD kana/Hangul, Arabic presentation forms, fullwidth punctuation).
+      let pre = '';
+      for (const c of String(text).replace(ENTITY, entity)) pre += ACCENTS[c] ?? c;
       let out = '';
-      for (const c of String(text).replace(/İ/g, 'i').toLowerCase()) out += ACCENTS[c] ?? c;
+      for (const c of pre.normalize('NFKC').replace(/İ/g, 'i').toLowerCase()) out += ACCENTS[c] ?? c;
+      return out.replace(MIXED, unmix);
+    }
+
+    // A word that mixes Latin and Cyrillic look-alikes ("pоrk" with a Cyrillic о) is written in the script of
+    // most of its letters. Words in one script are left alone.
+    const MIXED = /[a-zа-яёіјѕ]+/g;
+    const CYR = 'аеорсухіјѕ', LAT = 'aeopcyxijs';
+    function unmix(w) {
+      let lat = 0;
+      for (const c of w) if (c >= 'a' && c <= 'z') lat++;
+      if (lat === 0 || lat === w.length) return w;
+      const [from, to] = 2 * lat >= w.length ? [CYR, LAT] : [LAT, CYR];
+      let out = '';
+      for (const c of w) { const i = from.indexOf(c); out += i < 0 ? c : to[i]; }
       return out;
     }
 
+    const ENTITY = /&(?:#(\d{1,7})|#[xX]([0-9a-fA-F]{1,6})|([a-zA-Z]+));/g;
+    const NAMED = { shy: '\u00ad', nbsp: ' ', amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', szlig: 'ss', aelig: 'ae', oelig: 'oe' };
+    const NAMED_ACCENT = /^([a-zA-Z])(?:grave|acute|circ|uml|tilde|cedil|ring|slash|caron|breve|ogon|macr|dot|dblac)$/;
+    function entity(m, dec, hex, name) {
+      if (name) {
+        if (Object.prototype.hasOwnProperty.call(NAMED, name.toLowerCase())) return NAMED[name.toLowerCase()];
+        const a = NAMED_ACCENT.exec(name);
+        return a ? a[1] : m;
+      }
+      const cp = dec ? parseInt(dec, 10) : parseInt(hex, 16);
+      return cp > 0 && cp <= 0x10ffff && !(cp >= 0xd800 && cp <= 0xdfff) ? String.fromCodePoint(cp) : m;
+    }
+
+    // Invisible characters (soft hyphen, zero-width space/joiners, direction marks, word joiner, invisible
+    // operators, BOM) can sit inside a word ("r\u200bum") or between two words ("no\ufeffpork"), and a word
+    // can be split by a hyphen or a soft hyphen at a line break ("Kochschin-\nken", even across blank lines).
+    // Such a list is read twice, once with the word joined and once as printed, and every reason found in
+    // either reading is kept.
+    const INVISIBLE = /[\u00ad\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g;
+    const LINE_HYPHEN = /(?<=[a-z\u00df-\u024f\u0370-\u03ff\u0400-\u04ff])[-\u00ad][ \t]*(?:\r?\n[ \t]*)+(?=[a-z\u00df-\u024f\u0370-\u03ff\u0400-\u04ff])/g;
+
     function search(ingredients, additives) {
-      let text = normalize(ingredients);
+      const text = normalize(ingredients);
+      const joined = text.replace(LINE_HYPHEN, '').replace(INVISIBLE, '');
+      if (joined === text) return tidy(scan(text, additives));
+      const reasons = scan(joined, additives);
+      for (const r of scan(text.replace(INVISIBLE, '|'), additives)) {
+        if (!reasons.some((o) => o.level === r.level && o.found === r.found)) reasons.push(r);
+      }
+      return tidy(reasons);
+    }
+
+    function scan(text, additives) {
       for (const ex of exceptions) text = text.replace(ex, ' ');
       for (const w of rewrites) {
         text = text.replace(w.rx, (...m) => {
           const groups = m.slice(1, -2);
-          if (w.keep) return ' ' + groups[w.keep - 1] + ' ';
+          if (w.keep) return ' ' + (groups[w.keep - 1] ?? '') + ' ';
           return w.replace.replace('{0}', groups.find(Boolean) || '');
         });
       }
@@ -39,7 +93,7 @@
       const codes = additives.map((a) => a.replace('en:', '').replace('fr:', '')).join(' ');
       const target = `${text} ${normalize(codes)}`;
 
-      let reasons = [];
+      const reasons = [];
       const seen = new Set();
       for (const r of rules) {
         for (const m of target.matchAll(r.rx)) {
@@ -52,6 +106,10 @@
           }
         }
       }
+      return reasons;
+    }
+
+    function tidy(reasons) {
       // "pork gelatin" found as haram: drop the plain "gelatin" doubt.
       if (reasons.some((r) => r.level === 'haram' && GELATIN_WORD.test(r.found))) {
         reasons = reasons.filter((r) => !(r.level === 'doubtful' && r.rule === 'gelatin'));
@@ -69,7 +127,7 @@
         }
       }
       const certified = lbl.some((l) => labels.has(String(l).toLowerCase()));
-      const empty = !(ingredients || '').trim() && !additives.length && !tags.length;
+      const empty = !(ingredients || '').replace(BLANK, '') && !additives.length && !tags.length;
       const haram = reasons.filter((r) => r.level === 'haram');
       const doubtful = reasons.filter((r) => r.level === 'doubtful');
       if (haram.length) return { verdict: 'haram', certified, reasons: [...haram, ...doubtful] };

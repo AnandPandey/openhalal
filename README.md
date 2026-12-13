@@ -137,9 +137,12 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), then pick an issue labelled **good firs
 Thank you to everyone who improved OpenHalal:
 
 - [@trihatmojo](https://github.com/trihatmojo): halal certifier labels from the Open Food Facts taxonomy (#13)
-- [@bugs0000](https://github.com/bugs0000): JSON schema and validator for the rules file, run in CI (#12)
-- [@flaviomartil](https://github.com/flaviomartil): Somali words, explanations and tests (#37)
-- [@Aziz0346](https://github.com/Aziz0346): Pashto pork terms and "contains no pork" exceptions, checked against PushtoDictionary.com (#41)
+- [@bugs0000](https://github.com/bugs0000): JSON schema and validator for the rules file, run in CI (#12); rule performance audit in Python and JavaScript (#43)
+- [@flaviomartil](https://github.com/flaviomartil): Somali words, explanations and tests (#37); Japanese words (#38); Korean words (#39); Chinese words (#65)
+- [@Aziz0346](https://github.com/Aziz0346): Pashto pork terms and "contains no pork" exceptions, checked against [PushtoDictionary.com](https://pushtodictionary.com) (#41); Pashto alcohol terms (#42)
+- [@allbelab](https://github.com/allbelab): root beer, birch beer and ginger beer (#62); German compound words and kein negation (#63)
+- [@Furox-Art](https://github.com/Furox-Art): microbial and plant rennet exception (#59)
+- [@elsayedelmandoh](https://github.com/elsayedelmandoh): Arabic "contains no pork" and "alcohol-free" statements (#64)
 
 Your name goes here with your first merged pull request.
 
