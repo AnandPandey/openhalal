@@ -8,6 +8,7 @@
 - data/rules.schema.json and scripts/validate_rules.py: the rules file is validated against a JSON schema in CI, with clear error paths, thanks to @bugs0000 (#12).
 - Root beer, birch beer and ginger beer are no longer flagged as beer, unless the label says alcoholic, hard, brewed or fermented first, thanks to @allbelab (#62).
 - Separator matching is bounded so long or repeated separators can no longer make a rule slow, and scripts/audit_patterns.py times every rule in Python and JavaScript in CI, thanks to @bugs0000 (#43).
+- Pashto alcohol terms (*sharab*, *alkol*) and Pashto "alcohol-free" exceptions, with an exception so Arabic syrups (*sharab al-glucose*, corn, fructose, sugar, maple and rice syrup) are not read as wine, thanks to @Aziz0346 (#42).
 
 ## 0.3.2
 

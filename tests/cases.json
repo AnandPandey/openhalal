@@ -517,5 +517,10 @@
   "name": "PS contains no alcohol",
   "ingredients": "په دې محصول کې الکول نشته",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "AR glucose syrup is not wine",
+  "ingredients": "المكونات: سكر، شراب الجلوكوز، شراب الذرة، ماء",
+  "expect": "no_forbidden"
  }
 ]

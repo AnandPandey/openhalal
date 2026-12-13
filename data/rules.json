@@ -227,6 +227,11 @@
       "why": "Pashto \"alcohol-free\" (bē, without)."
     },
     {
+      "id": "arabic-syrup",
+      "pattern": "شراب\\s+(?:ال)?(?:ذر[ةه]|[جغ]لوكوز|فرا?كتوز|سكر|قيقب|[أا]رز)",
+      "why": "In Arabic شراب also means syrup or drink: glucose, corn, fructose, sugar, maple and rice syrups are not alcoholic."
+    },
+    {
       "id": "plant-butter",
       "pattern": "\\b(coconut|kokos|cocoa|cacao|kakao|shea|peanut|nut|vegetable|plant|soy|soja) (butter|cream|milk|fat)\\b",
       "why": "Plant fats are not animal fat."
