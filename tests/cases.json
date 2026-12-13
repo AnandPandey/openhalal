@@ -2574,5 +2574,30 @@
   "name": "Only a zero-width space is empty",
   "ingredients": "\u200b",
   "expect": "unknown"
+ },
+ {
+  "name": "DE beef ham (Schinken vom Rind) is meat, not pork",
+  "ingredients": "Schinken vom Rind, Salz",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL beef ham (ham van rund) is meat, not pork",
+  "ingredients": "ham van rund, zout",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR goose ham (jambon d'oie) is meat, not pork",
+  "ingredients": "jambon d'oie, sel",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Rindschinken is beef, still meat",
+  "ingredients": "Rindschinken, Salz",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR tuna rillettes stay fish",
+  "ingredients": "rillettes de thon, sel",
+  "expect": "no_forbidden"
  }
 ]

@@ -838,14 +838,20 @@
       "why": "\"Lardons sans porc\", \"jambon sans porc\": the label says there is no pork but not which meat it is, so it is meat of unstated origin (doubtful), neither pork nor clean."
     },
     {
-      "id": "non-pork-cut",
+      "id": "non-pork-cut-fish",
       "keep": 1,
-      "pattern": "\\b(?:jambon|bacon|salami|salame|chorizo|pepperoni|ham|lardons?|saucisson|salchichon|rillettes|tocino|mortadelle|mortadella|pastrami|schinken|speck|[a-z]*spek|jamon|prosciutto|fuet|lacon|mett|mettwurst|szynka|sunka|sonka|skinka|skinke|kinkku|pekoni|culatello|capocollo|soppressata|sobrasada)s? (?:(?:sec|seche|cuite?|fumee?|superieure?|cotto|crudo|cocido|curado|ahumado|affumicato|braise|roti|fume|\\(superieur\\))[ ,]+){0,2}(?:de |d'|di |del |de la |van |vom |of |du )(dinde|poulet|volaille|boeuf|veau|agneau|mouton|canard|oie|thon|saumon|maquereau|sardines?|truite|turkey|chicken|beef|veal|lamb|duck|goose|pavo|pollo|ternera|vacuno|pute|puten|truthahn|rind|rinder|huhn|hahnchen|gefluegel|hindi|tavuk|dana|sigir|kip|kalkoen|rund|rundvlees|tacchino|manzo)\\b",
+      "pattern": "\\b(?:jambon|bacon|salami|salame|chorizo|pepperoni|ham|lardons?|saucisson|salchichon|rillettes|tocino|mortadelle|mortadella|pastrami|schinken|speck|[a-z]*spek|jamon|prosciutto|fuet|lacon|mett|mettwurst|szynka|sunka|sonka|skinka|skinke|kinkku|pekoni|culatello|capocollo|soppressata|sobrasada)s? (?:(?:sec|seche|cuite?|fumee?|superieure?|cotto|crudo|cocido|curado|ahumado|affumicato|braise|roti|fume|\\(superieur\\))[ ,]+){0,2}(?:de |d'|di |del |de la |van |vom |von |of |du )(thon|saumon|maquereau|sardines?|truite|tonno|salmone|atun|salmon|tuna|mackerel|trout|sardinen?|lachs|thunfisch|forelle|zalm|tonijn)\\b",
+      "why": "\"rillettes de thon\", \"jambon de saumon\": a pork-style product made from fish is fish, not pork (no forbidden ingredient from that part)."
+    },
+    {
+      "id": "non-pork-cut",
+      "replace": " viande ",
+      "pattern": "\\b(?:jambon|bacon|salami|salame|chorizo|pepperoni|ham|lardons?|saucisson|salchichon|rillettes|tocino|mortadelle|mortadella|pastrami|schinken|speck|[a-z]*spek|jamon|prosciutto|fuet|lacon|mett|mettwurst|szynka|sunka|sonka|skinka|skinke|kinkku|pekoni|culatello|capocollo|soppressata|sobrasada)s? (?:(?:sec|seche|cuite?|fumee?|superieure?|cotto|crudo|cocido|curado|ahumado|affumicato|braise|roti|fume|\\(superieur\\))[ ,]+){0,2}(?:de |d'|di |del |de la |van |vom |von |of |du )(dinde|poulet|volaille|boeuf|veau|agneau|mouton|canard|oie|turkey|chicken|beef|veal|lamb|duck|goose|pavo|pollo|ternera|vacuno|pute|puten|truthahn|rind|rinder|huhn|hahnchen|gefluegel|hindi|tavuk|dana|sigir|kip|kalkoen|rund|rundvlees|tacchino|manzo)\\b",
       "why": "\"jambon de dinde\", \"chorizo de pavo\", \"prosciutto cotto di tacchino\", \"rillettes de thon\": a pork-style product made from another meat or fish. The meat stays (doubtful without certification); the pork word goes. The preposition is required, so \"bacon chicken wrap\" keeps its bacon."
     },
     {
       "id": "non-pork-cut-before",
-      "keep": 1,
+      "replace": " viande ",
       "pattern": "\\b(turkey|chicken|beef|veal|lamb|pute|puten|truthahn|rinder|rind|huhn|hahnchen|gefluegel|geflugel|kalbs?|lamm|hindi|tavuk|dana|sigir|kip|kalkoen|rund|rundvlees)(?:[ -]?(?:(?:snack|smoked|cooked|sliced|fumee?|cuite?|geraucherter?)[ -]+)?(?:jambon|bacon|rashers?|salami|chorizo|pepperoni|ham|lardons?|saucisson|mortadelle|mortadella|pastrami|schinken|speck|spek|jamon|prosciutto)|[ -]?(?!\\w*schwein)\\w*schinken\\w*|[ -]?(?!\\w*schwein)\\w*speck\\w*|spek\\w*)\\b",
       "why": "\"turkey ham\", \"beef pepperoni\", \"rinderschinken\", \"Putenschinkenwurst\", \"kalkoenspek\". French, Spanish and Italian put the meat after the cut (rewrite non-pork-cut), so \"poulet jambon\" is two ingredients."
     },
