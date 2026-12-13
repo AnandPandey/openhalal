@@ -49,7 +49,7 @@
     {
       "id": "pork-ja",
       "level": "haram",
-      "pattern": "豚肉|豚脂|豚皮|ポーク|ラード",
+      "pattern": "(?<![河海])豚|ポーク|ラード",
       "explanation": {
         "en": "Pork meat or fat.",
         "fr": "Viande ou graisse de porc.",
@@ -240,7 +240,7 @@
     },
     {
       "id": "negation-ja",
-      "pattern": "(?:豚肉|豚脂|豚皮|ポーク|ラード|ゼラチン|アルコール|洋酒|みりん|料理酒)(?:不使用|不含|フリー|なし)",
+      "pattern": "(?:(?:豚肉|豚脂|豚皮|豚|ポーク|ラード|ゼラチン|アルコール|洋酒|みりん|料理酒)・?)+(?:不使用|不含|フリー|なし)",
       "why": "Japanese \"contains no pork / alcohol\": 不使用 means \"not used\", 不含 \"not contained\", フリー \"free\"."
     },
     {
