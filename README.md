@@ -166,6 +166,8 @@ Thank you to everyone who improved OpenHalal:
 - [@hemanthexe](https://github.com/hemanthexe): plant-origin E471/E472 written without brackets (#76)
 - [@danlerr](https://github.com/danlerr): E-numbers written with the Arabic letter E (إي 471) (#75)
 - [@suirindo](https://github.com/suirindo): offline CSV catalogue screening in the Python CLI (#66)
+- [@5UM-4N](https://github.com/5UM-4N): Finnish gelatin, rennet, carmine and mono-/diglycerides (#98)
+- [@MentalOfCrow](https://github.com/MentalOfCrow): Arabic meat word boundary (#99); Arabic glucose, hazelnut, maltitol and sorbitol syrups (#100)
 
 Your name goes here with your first merged pull request.
 

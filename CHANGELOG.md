@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Finnish: *liivate* (gelatin), *juoksute* (rennet), *karmiini* (E120) and *mono- ja diglyseridit* are found; *mikrobiologinen juoksute* and plant (*kasviperäinen*) mono- and diglycerides stay clean (issue #97), thanks to @5UM-4N (#98).
+- Arabic: لحم (meat) only matches at the start of a word, so acidity regulators (منظم الحموضة) and chickpea flour (دقيق الحمص) are no longer doubtful (issue #90), thanks to @MentalOfCrow (#99). The prefixes ال، و، ب، ف، ك، ل (اللحم، بلحم، للحم، فاللحم…) still count as meat.
+- Arabic: glucose syrup spelled شراب الجليكوز، شراب غليكوز or with the Persian kaf, and hazelnut, maltitol and sorbitol syrups are no longer read as an alcoholic drink; a fermented one (المخمر) still is (issue #88), thanks to @MentalOfCrow (#100).
+
 ## 0.4.1
 
 - **Important fix.** Open Food Facts marks allergens with underscores (*_vin_ rouge*, *_Schweinefleisch_*, *_bière_*), and those words were not found at all: a sauce with red wine or a chocolate with egg liqueur came out without any warning. An underscore is now read as a space in both engines. Found by running 0.4.0 on about 12,000 real Open Food Facts products. Typing an internal marker such as *arome_alcool_0* in the input no longer reaches the engine either.
