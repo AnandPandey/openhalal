@@ -434,6 +434,86 @@
   "expect": "doubtful"
  },
  {
+  "name": "JA pork (豚肉)",
+  "ingredients": "豚肉、砂糖、醤油、食塩",
+  "expect": "haram"
+ },
+ {
+  "name": "JA pork gelatin (豚ゼラチン)",
+  "ingredients": "豚ゼラチン、砂糖",
+  "expect": "haram"
+ },
+ {
+  "name": "JA pork-derived gelatin (豚由来ゼラチン)",
+  "ingredients": "豚由来ゼラチン、砂糖",
+  "expect": "haram"
+ },
+ {
+  "name": "JA pork bone and extract (豚骨・豚エキス)",
+  "ingredients": "豚骨、豚エキス、食塩",
+  "expect": "haram"
+ },
+ {
+  "name": "JA pufferfish and dolphin are not pork (河豚・海豚)",
+  "ingredients": "河豚、海豚、砂糖",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA pork sausage (ポーク)",
+  "ingredients": "ポークソーセージ、食塩、香辛料",
+  "expect": "haram"
+ },
+ {
+  "name": "JA lard (ラード)",
+  "ingredients": "ラード、小麦粉、食塩",
+  "expect": "haram"
+ },
+ {
+  "name": "JA gelatin of unstated origin",
+  "ingredients": "砂糖、ゼラチン、香料",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA mirin and cooking sake",
+  "ingredients": "米、みりん、料理酒、食塩",
+  "expect": "haram"
+ },
+ {
+  "name": "JA mirin-style seasoning (みりん風調味料) is haram via みりん",
+  "ingredients": "みりん風調味料、砂糖、食塩",
+  "expect": "haram"
+ },
+ {
+  "name": "JA alcohol of unstated origin is doubtful",
+  "ingredients": "砂糖、アルコール、香料",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA non-alcohol drink is fine",
+  "ingredients": "ノンアルコール飲料、砂糖",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA sugar alcohol is fine",
+  "ingredients": "糖アルコール、還元水あめ",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA no pork statement",
+  "ingredients": "豚肉不使用、砂糖、食塩",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA no pork, no gelatin list (豚肉・ゼラチン不使用)",
+  "ingredients": "豚肉・ゼラチン不使用、砂糖",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA plant gelatin is fine",
+  "ingredients": "植物性ゼラチン、砂糖",
+  "expect": "no_forbidden"
+ },
+ {
   "name": "PS pork meat",
   "ingredients": "اجزاوې: اوړه، د خوګ غوښه، مالګه",
   "expect": "haram"

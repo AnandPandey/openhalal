@@ -47,6 +47,17 @@
       }
     },
     {
+      "id": "pork-ja",
+      "level": "haram",
+      "pattern": "(?<![河海])豚|ポーク|ラード",
+      "explanation": {
+        "en": "Pork meat or fat.",
+        "fr": "Viande ou graisse de porc.",
+        "so": "Hilib ama baruur doofaar.",
+        "ja": "豚肉または豚の脂肪。"
+      }
+    },
+    {
       "id": "pork-ps",
       "level": "haram",
       "pattern": "خوګ|خنزیر|خنځیر",
@@ -70,11 +81,12 @@
     {
       "id": "alcohol",
       "level": "doubtful",
-      "pattern": "\\b(?:alcool|alcohol|alkohol|alkol|alcol|ethanol|ethyl alcohol|alcool ethylique|aalkolo\\w*|alkolo\\w*)\\b",
+      "pattern": "\\b(?:alcool|alcohol|alkohol|alkol|alcol|ethanol|ethyl alcohol|alcool ethylique|aalkolo\\w*|alkolo\\w*)\\b|アルコール",
       "explanation": {
         "en": "Contains alcohol (ethanol) of unstated origin. Alcohol from wine or dates is forbidden; for other ethanol in small, non-intoxicating amounts (as in flavourings), scholars differ (Hanafi school, MUI, MUIS allow it). Check the source.",
         "fr": "Contient de l’alcool (éthanol) d’origine non précisée. L’alcool de vin ou de datte est interdit ; pour un autre éthanol en petite quantité non enivrante (comme dans les arômes), les avis divergent (école hanafite, MUI, MUIS l’autorisent). Vérifiez l’origine.",
-        "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Aalkolada laga sameeyay khamri ama timir waa xaaraan; ethanol kale oo yar oo aan sakhraamin (sida dhadhanka), culimadu way kala duwan yihiin (madh-habka Hanafi, MUI, MUIS way oggol yihiin). Hubi isha."
+        "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Aalkolada laga sameeyay khamri ama timir waa xaaraan; ethanol kale oo yar oo aan sakhraamin (sida dhadhanka), culimadu way kala duwan yihiin (madh-habka Hanafi, MUI, MUIS way oggol yihiin). Hubi isha.",
+        "ja": "由来が不明なアルコール（エタノール）を含みます。ワインやナツメ由来のアルコールは禁止です。少量で酔わせない程度のエタノール（香料など）については学者の見解が分かれます（ハナフィー学派、MUI、MUISは許容）。由来を確認してください。"
       }
     },
     {
@@ -120,13 +132,25 @@
       }
     },
     {
+      "id": "alcoholic-drink-ja",
+      "level": "haram",
+      "pattern": "洋酒|みりん|料理酒",
+      "explanation": {
+        "en": "Contains an alcoholic drink (wine, beer, spirits…) used as an ingredient: forbidden by consensus.",
+        "fr": "Contient une boisson alcoolisée (vin, bière, alcool fort…) utilisée comme ingrédient : interdit par consensus.",
+        "so": "Waxaa ku jira cabitaan khamri ah (khamri, biir, aalkolo adag…) oo loo isticmaalay maaddo: waa xaaraan iyadoo la isku raacsan yahay.",
+        "ja": "アルコール飲料（ワイン、ビール、蒸留酒など）を原材料として含みます：全学者一致で禁止です。"
+      }
+    },
+    {
       "id": "gelatin",
       "level": "doubtful",
-      "pattern": "\\b(?:gelatin[ae]?|jelatin|j[ae]latiin|e ?441)\\b|جيلاتين",
+      "pattern": "\\b(?:gelatin[ae]?|jelatin|j[ae]latiin|e ?441)\\b|جيلاتين|ゼラチン",
       "explanation": {
         "en": "Gelatin of unstated origin: often pork in Europe, unless it says halal beef or fish.",
         "fr": "Gélatine d’origine non précisée : souvent de porc en Europe, sauf mention bœuf halal ou poisson.",
-        "so": "Jelatiin aan laga sheegin halka uu ka yimid: inta badan waa doofaar Yurub, haddii aan la sheegin lo' xalaal ama kalluun."
+        "so": "Jelatiin aan laga sheegin halka uu ka yimid: inta badan waa doofaar Yurub, haddii aan la sheegin lo' xalaal ama kalluun.",
+        "ja": "ゼラチンの由来が不明です：ハラールの牛または魚と書かれていない限り、ヨーロッパでは豚のことが多いです。"
       }
     },
     {
@@ -213,7 +237,7 @@
     },
     {
       "id": "alcohol-free",
-      "pattern": "sans (alcool|gelatine|porc)|alcohol[- ]free|non[- ]alcoholic|alkoholfrei|alcoholvrij|alkolsuz|sin alcohol|senza alcol|sugar alcohols?|zuckeralkohol",
+      "pattern": "sans (alcool|gelatine|porc)|alcohol[- ]free|non[- ]alcoholic|alkoholfrei|alcoholvrij|alkolsuz|sin alcohol|senza alcol|sugar alcohols?|zuckeralkohol|ノンアルコール|アルコールフリー|糖アルコール",
       "why": "Negations and sugar alcohols (polyols such as maltitol) are not alcoholic drinks."
     },
     {
@@ -252,6 +276,11 @@
       "why": "Turkish \"contains no pork / alcohol\"."
     },
     {
+      "id": "negation-ja",
+      "pattern": "(?:(?:豚肉|豚脂|豚皮|豚|ポーク|ラード|ゼラチン|アルコール|洋酒|みりん|料理酒)・?)+(?:不使用|不含|フリー|なし)",
+      "why": "Japanese \"contains no pork / alcohol\": 不使用 means \"not used\", 不含 \"not contained\", フリー \"free\"."
+    },
+    {
       "id": "negation-ps",
       "pattern": "(?:خوګه?|خنزیره?|خنځیره?|الکول|شراب)(?:\\s+\\S+){0,3}\\s+(?:نه لري|نشته|پرته)",
       "why": "Pashto \"contains no pork/alcohol\" (negation follows the noun phrase, as in Turkish)."
@@ -278,7 +307,7 @@
     },
     {
       "id": "plant-gelatin",
-      "pattern": "\\b(?:gelatine?|gelatina)s? (?:a base d'algues|vegetales?|from seaweed|vegan\\w*)|\\bvegan\\w* gelatine?|\\bgelatine?[- ]?(?:free|frei|fri)\\b|gelatinfri|gelatinefrei",
+      "pattern": "\\b(?:gelatine?|gelatina)s? (?:a base d'algues|vegetales?|from seaweed|vegan\\w*)|\\bvegan\\w* gelatine?|\\bgelatine?[- ]?(?:free|frei|fri)\\b|gelatinfri|gelatinefrei|植物性ゼラチン",
       "why": "Plant \"gelatins\" and gelatin-free statements."
     },
     {
