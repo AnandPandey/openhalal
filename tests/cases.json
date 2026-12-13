@@ -2599,5 +2599,25 @@
   "name": "FR tuna rillettes stay fish",
   "ingredients": "rillettes de thon, sel",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "KR beer is haram (맥주)",
+  "ingredients": "밀가루, 맥주, 설탕",
+  "expect": "haram"
+ },
+ {
+  "name": "KR soju is haram (소주)",
+  "ingredients": "소주, 설탕",
+  "expect": "haram"
+ },
+ {
+  "name": "KR cheongju and mirin are haram (청주, 미림)",
+  "ingredients": "간장, 청주, 미림",
+  "expect": "haram"
+ },
+ {
+  "name": "KR brewer's yeast is fine (맥주효모)",
+  "ingredients": "밀가루, 맥주효모, 소금",
+  "expect": "no_forbidden"
  }
 ]
