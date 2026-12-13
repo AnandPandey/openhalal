@@ -864,5 +864,30 @@
   "name": "DE Puten-Schweineschinken compound stays pork",
   "ingredients": "Putenschweineschinken",
   "expect": "haram"
+ },
+ {
+  "name": "AR contains no pork",
+  "ingredients": "لا يحتوي على لحم الخنزير",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR alcohol-free",
+  "ingredients": "مشروب خالي من الكحول",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR halal beef gelatin",
+  "ingredients": "سكر، جيلاتين بقري حلال",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR beef gelatin, no halal mention",
+  "ingredients": "سكر، جيلاتين بقري",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR negation must not hide the next ingredient",
+  "ingredients": "بدون كحول، جيلاتين خنزير",
+  "expect": "haram"
  }
 ]
