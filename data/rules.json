@@ -227,7 +227,7 @@
     {
       "id": "vegan-imitation",
       "pattern": "\\b(?:vegan\\w*|vegetari\\w*|plant[- ]based)[ -]+(?:[^\\s,;.()-][^\\s,;.()]* [ -]*){0,2}?(?:[^\\s,;.()-]+(?:-+[^\\s,;.()-]+)*?[ -]+)??(?:salami|bacon|ham|chicken|beef|meat|wurst|schinken|jambon|poulet|viande|chorizo|nuggets?|sausages?|saucisses?|fleisch)\\b|\\b(?:bacon|ham|chicken|beef|salami)[- ](?:style|art)\\b",
-      "why": "Vegan or vegetarian imitations (\"vegetarian salami\", \"bacon-style\")."
+      "why": "Vegan or vegetarian imitations (\"vegetarian salami\", \"bacon-style\"). Allow up to three intervening words, counting hyphenated words as one. Each word must start with a non-separator so repeated hyphens cannot be mistaken for words."
     },
     {
       "id": "eggs",

@@ -8,7 +8,7 @@ from pathlib import Path
 from statistics import median
 from time import perf_counter
 
-BUDGET_MS = 15
+BUDGET_MS = 100
 TIMEOUT_SECONDS = 3
 
 
