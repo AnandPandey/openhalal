@@ -25,7 +25,9 @@ def inputs():
 
 
 def measure_python(pattern, ignore_case, texts):
-    rx = re.compile(pattern, re.IGNORECASE if ignore_case else 0)
+    # Compile as python/openhalal does: ASCII classes, no IGNORECASE (the text is lower-cased
+    # first). ignore_case is only used by the JavaScript worker, which matches with "gi" like js/engine.js.
+    rx = re.compile(pattern, re.ASCII)
 
     def scan(text):
         start = perf_counter()

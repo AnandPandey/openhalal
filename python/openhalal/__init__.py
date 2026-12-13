@@ -33,12 +33,23 @@ def _load() -> dict:
 
 RULES = _load()
 _ACCENTS = RULES["accents"]
-_RULES = [(r["id"], r["level"], re.compile(r["pattern"], re.IGNORECASE), r["explanation"]) for r in RULES["rules"]]
-_EXCEPTIONS = [re.compile(e["pattern"], re.IGNORECASE) for e in RULES["exceptions"]]
-_REWRITES = [(re.compile(w["pattern"], re.IGNORECASE), w.get("keep"), w.get("replace")) for w in RULES.get("rewrites", [])]
-_FLAVOURS = [(re.compile(f["pattern"]), f["group"]) for f in RULES["flavourings"]]
+# re.ASCII gives \b, \w and \d the same meaning as in JavaScript (no "u" flag), so both engines
+# agree next to CJK, Arabic or superscript characters. normalize() maps Unicode spaces to " ".
+# The text is already lower-case and patterns are written in lower case, so no IGNORECASE: it
+# would only switch off the fast first-character checks of the regex engine.
+_FLAGS = re.ASCII
+_RULES = [(r["id"], r["level"], re.compile(r["pattern"], _FLAGS), r["explanation"]) for r in RULES["rules"]]
+_EXCEPTIONS = [re.compile(e["pattern"], _FLAGS) for e in RULES["exceptions"]]
+_REWRITES = [(re.compile(w["pattern"], _FLAGS), w.get("keep"), w.get("replace")) for w in RULES.get("rewrites", [])]
+_FLAVOURS = [(re.compile(f["pattern"], re.ASCII), f["group"]) for f in RULES["flavourings"]]
+# Invisible characters (soft hyphen, zero-width space/joiners, word joiner, BOM) can sit inside a word
+# ("r\u200bum") or between two words ("no\ufeffpork"), and a word can be split by a hyphen at a line
+# break ("Kochschin-\nken"). Such a list is read twice, once with the word joined and once as printed,
+# and every reason found in either reading is kept.
+_INVISIBLE = re.compile(r"[\u00ad\u200b\u200c\u200d\u2060\ufeff]")
+_LINE_HYPHEN = re.compile(r"(?<=[a-z])-[ \t]*\r?\n[ \t]*(?=[a-z])")
 _MARKERS = [(re.compile(r"^arome_(?:alcool|viande)_(\w+)$"), r"\1 flavouring"), (re.compile(r"^levure_biere$"), "brewer's yeast"),
-            (re.compile(r"^(root|birch|ginger)_beer$"), r"\1 beer")]
+            (re.compile(r"^(root|birch|ginger)_beer$"), r"\1 beer"), (re.compile(r"^(malz|ingwer|gember)_bier$"), r"\1bier")]
 _LABELS = set(RULES["halal_labels"])
 _GELATIN_WORD = re.compile("gelatin|j[ae]latii?n|جيلاتين|젤라틴")
 
@@ -86,11 +97,22 @@ def _flavour(m: re.Match, group) -> str:
 
 def _search(ingredients: str, additives: list[str]) -> list[Reason]:
     text = normalize(ingredients)
+    joined = _LINE_HYPHEN.sub("", _INVISIBLE.sub("", text))
+    if joined == text:
+        return _tidy(_scan(text, additives))
+    reasons = _scan(joined, additives)
+    for r in _scan(_INVISIBLE.sub("|", text), additives):
+        if not any(o.level == r.level and o.found == r.found for o in reasons):
+            reasons.append(r)
+    return _tidy(reasons)
+
+
+def _scan(text: str, additives: list[str]) -> list[Reason]:
     for ex in _EXCEPTIONS:
         text = ex.sub(" ", text)
     for rx, keep, replace in _REWRITES:
         if keep:
-            text = rx.sub(lambda m, k=keep: f" {m.group(k)} ", text)
+            text = rx.sub(lambda m, k=keep: f" {m.group(k) or ''} ", text)
         else:
             text = rx.sub(lambda m, r=replace: r.format(next((g for g in m.groups() if g), "")), text)
     for pattern, group in _FLAVOURS:
@@ -108,7 +130,10 @@ def _search(ingredients: str, additives: list[str]) -> list[Reason]:
             if (level, word) not in seen:
                 seen.add((level, word))
                 reasons.append(Reason(level, word, rid, expl))
+    return reasons
 
+
+def _tidy(reasons: list[Reason]) -> list[Reason]:
     # "pork gelatin" found as haram: drop the plain "gelatin" doubt.
     if any(r.level == "haram" and _GELATIN_WORD.search(r.found) for r in reasons):
         reasons = [r for r in reasons if not (r.level == "doubtful" and r.rule == "gelatin")]

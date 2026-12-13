@@ -275,6 +275,211 @@
   "expect": "doubtful"
  },
  {
+  "name": "FR saucisson sec",
+  "ingredients": "Saucisson sec : maigre et gras, sel, dextrose, ferments, boyau naturel",
+  "expect": "haram"
+ },
+ {
+  "name": "FR saucisson sec de boeuf",
+  "ingredients": "Saucisson sec de boeuf",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR poitrine fumée",
+  "ingredients": "Poitrine fumée, crème fraîche, oeufs, farine de blé",
+  "expect": "haram"
+ },
+ {
+  "name": "FR rillettes",
+  "ingredients": "Rillettes : maigre, gras, sel, poivre",
+  "expect": "haram"
+ },
+ {
+  "name": "FR rillettes de thon are fish",
+  "ingredients": "Rillettes de thon",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR sanglier",
+  "ingredients": "Terrine de sanglier : viande de sanglier 40%, foie de volaille, sel",
+  "expect": "haram"
+ },
+ {
+  "name": "FR poulet jambon is two ingredients",
+  "ingredients": "Garniture : poulet jambon champignons emmental",
+  "expect": "haram"
+ },
+ {
+  "name": "FR jambon cuit supérieur de dinde",
+  "ingredients": "Jambon cuit supérieur de dinde",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR jambon de dinde with a no-break space",
+  "ingredients": "Jambon\u00a0de dinde, sel",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR vins rouges",
+  "ingredients": "Bœuf, vins rouges, carottes",
+  "expect": "haram"
+ },
+ {
+  "name": "FR bières",
+  "ingredients": "Farine, sucre, bières, sel",
+  "expect": "haram"
+ },
+ {
+  "name": "FR crème de cassis",
+  "ingredients": "Sucre, crème de cassis (8%), eau",
+  "expect": "haram"
+ },
+ {
+  "name": "FR eau de vie without hyphens",
+  "ingredients": "Chocolat noir, crème, eau de vie de poire (5%), sucre",
+  "expect": "haram"
+ },
+ {
+  "name": "FR Grand-Marnier",
+  "ingredients": "Ganache au Grand-Marnier",
+  "expect": "haram"
+ },
+ {
+  "name": "FR bière typed with a combining accent",
+  "ingredients": "Bie\u0300re, malt",
+  "expect": "haram"
+ },
+ {
+  "name": "FR champagne biscuits",
+  "ingredients": "Biscuits roses de Champagne : farine, sucre, œufs",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR arôme rhum",
+  "ingredients": "Arôme rhum, sucre",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR boisson alcoolisée",
+  "ingredients": "Boisson alcoolisée aromatisée : eau, sucre, arômes",
+  "expect": "haram"
+ },
+ {
+  "name": "FR matières grasses animales",
+  "ingredients": "Matières grasses animales, farine",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR gomme laque",
+  "ingredients": "Dragées: sucre, cacao, agent d'enrobage : gomme laque",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ES panceta",
+  "ingredients": "Panceta, sal, pimentón",
+  "expect": "haram"
+ },
+ {
+  "name": "ES tocino de cielo is a dessert",
+  "ingredients": "Tocino de cielo (huevo, azúcar)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ES grasa porcina",
+  "ingredients": "Grasa porcina, harina de trigo, sal",
+  "expect": "haram"
+ },
+ {
+  "name": "ES jerez",
+  "ingredients": "Jerez, azúcar",
+  "expect": "haram"
+ },
+ {
+  "name": "ES vinagre de Jerez",
+  "ingredients": "Vinagre de Jerez",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ES pasas al ron",
+  "ingredients": "Pasas al ron (pasas, ron 5%)",
+  "expect": "haram"
+ },
+ {
+  "name": "ES jamón typed with a combining accent",
+  "ingredients": "Jamo\u0301n serrano, sal",
+  "expect": "haram"
+ },
+ {
+  "name": "ES cochinilla",
+  "ingredients": "Yogur de fresa: leche, azúcar, fresa, colorante (cochinilla)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ES E-471 with a hyphen",
+  "ingredients": "Pan: harina de trigo, agua, emulgente: E-471, sal",
+  "expect": "doubtful"
+ },
+ {
+  "name": "IT salame",
+  "ingredients": "Salame piccante, mozzarella, passata di pomodoro",
+  "expect": "haram"
+ },
+ {
+  "name": "IT salame di cioccolato is a dessert",
+  "ingredients": "Salame di cioccolato: cioccolato, biscotti",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "IT prosciutto cotto di tacchino",
+  "ingredients": "Prosciutto cotto di tacchino, sale",
+  "expect": "doubtful"
+ },
+ {
+  "name": "IT limoncello",
+  "ingredients": "Sugar, almonds, limoncello (6%)",
+  "expect": "haram"
+ },
+ {
+  "name": "PT carne de porco",
+  "ingredients": "Carne de porco, sal, alho",
+  "expect": "haram"
+ },
+ {
+  "name": "PT vinho tinto",
+  "ingredients": "Vinho tinto, açúcar",
+  "expect": "haram"
+ },
+ {
+  "name": "PL smalec",
+  "ingredients": "Mąka, smalec, sól",
+  "expect": "haram"
+ },
+ {
+  "name": "PL wino",
+  "ingredients": "Wino czerwone, cukier",
+  "expect": "haram"
+ },
+ {
+  "name": "RO grăsime porcină",
+  "ingredients": "Grăsime porcină, făină, sare",
+  "expect": "haram"
+ },
+ {
+  "name": "TR rom aroması is a flavouring",
+  "ingredients": "Alkol içermez, rom aroması",
+  "expect": "doubtful"
+ },
+ {
+  "name": "TR jelatini",
+  "ingredients": "Şeker, glukoz şurubu, jelatini",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ID babi",
+  "ingredients": "Tepung terigu, gula, lemak babi, garam. MENGANDUNG BABI",
+  "expect": "haram"
+ },
+ {
   "name": "ES turkey chorizo",
   "ingredients": "Chorizo de pavo: carne de pavo 92%, sal, pimentón",
   "expect": "doubtful"
@@ -303,6 +508,186 @@
   "name": "EN no pork statement",
   "ingredients": "potatoes, sunflower oil, salt. Our products do not contain any alcohol or pork-based ingredients.",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "EN negation stops at a comma",
+  "ingredients": "Our sausages contain no artificial additives, just British pork, salt and pepper",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation stops at a comma (contains no beef, pork)",
+  "ingredients": "Contains no beef, pork",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation stops at a line break",
+  "ingredients": "Contains no added MSG\nPork, water, salt, spices",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation stops at a Windows line break",
+  "ingredients": "contains no colours\r\nIngredients\r\nPork 95%, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation stops at a slash",
+  "ingredients": "Contains no preservatives / pork fat, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation stops at a spaced dash",
+  "ingredients": "Contains no preservatives - lard, flour, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation stops at a bracket",
+  "ingredients": "Contains no added sugar (pork, salt, pepper)",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation inside brackets does not reach the next item",
+  "ingredients": "Sugar, glucose syrup, beef gelatine (free from pork), white wine (3%), citric acid",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation stops at a fullwidth comma",
+  "ingredients": "Contains no artificial colours，pork，salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation stops at a plus sign",
+  "ingredients": "Contains no MSG + pork",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation stops before \"and\"",
+  "ingredients": "Free from nuts and pork gelatine is used as a gelling agent",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation stops before \"but\"",
+  "ingredients": "This product does not contain gluten but contains pork gelatine and sugar",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation stops before \"with\"",
+  "ingredients": "Sausage meat free from gluten and dairy with pork fat, rice, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation stops before \"made with\"",
+  "ingredients": "Do not contain added nitrites and are made with pork shoulder",
+  "expect": "haram"
+ },
+ {
+  "name": "EN \"contains no less than\" is not a negation",
+  "ingredients": "Contains no less than 80% pork",
+  "expect": "haram"
+ },
+ {
+  "name": "EN \"does not contain traces\" is not a negation",
+  "ingredients": "We cannot guarantee that this product does not contain traces of pork gelatine",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation does not hide wine after a comma",
+  "ingredients": "Water, sugar, contains no preservatives, white wine, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN negation does not hide rum flavouring",
+  "ingredients": "Free from alcohol, rum flavouring",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN negation does not hide chicken",
+  "ingredients": "Contains no added hormones, chicken, salt",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN \"no pork or alcohol\" covers both words",
+  "ingredients": "No pork or alcohol",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN \"contains no alcohol or pork\"",
+  "ingredients": "Contains no alcohol or pork",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN free-range is not free",
+  "ingredients": "Pork free-range (90%), salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN gelatin (non-pork) is still gelatin of unstated origin",
+  "ingredients": "Gelatin (non-pork), sugar",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN gelatine (not from pork)",
+  "ingredients": "Gelatine (not from pork), sugar",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN no-break word joiner does not make a negation",
+  "ingredients": "sugar, no\ufeffpork",
+  "expect": "haram"
+ },
+ {
+  "name": "EN \"no animal rennet\" statement",
+  "ingredients": "Cheese (milk, salt, microbial rennet). Suitable for vegetarians – no animal rennet.",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR \"sans\" needs a word boundary (artisans)",
+  "ingredients": "Saucisses des artisans porc 98%, sel",
+  "expect": "haram"
+ },
+ {
+  "name": "FR sans gélatine porcine",
+  "ingredients": "Bonbons sans gélatine porcine : sucre, sirop de glucose, pectine",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR sans gélatine de porc, then halal beef gelatin",
+  "ingredients": "Sans gélatine de porc. Sucre, sirop de glucose, gélatine de bœuf halal",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR lardons sans porc are meat of unstated origin",
+  "ingredients": "Lardons sans porc",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR ne contient pas de porc",
+  "ingredients": "Halal. Ne contient pas de porc. Sucre, pectine",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR ne contient pas stops at a comma",
+  "ingredients": "Ne contient pas de gluten, porc, sel",
+  "expect": "haram"
+ },
+ {
+  "name": "ES sin cerdo, sin alcohol",
+  "ingredients": "Sin cerdo, sin alcohol",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ES sin gelatina de cerdo",
+  "ingredients": "Sin gelatina de cerdo, azúcar, pectina",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "TR domuz eti ve alkol içermez",
+  "ingredients": "Domuz eti ve alkol içermez",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN cane sugar alcohol is ethanol",
+  "ingredients": "Water, cane sugar alcohol, natural flavours",
+  "expect": "doubtful"
  },
  {
   "name": "TR no pork fat statement",
@@ -422,6 +807,236 @@
   "name": "EN wine stays haram next to alcohol",
   "ingredients": "beef, red wine, ethyl alcohol, salt",
   "expect": "haram"
+ },
+ {
+  "name": "EN lager",
+  "ingredients": "Cod, wheat flour, lager, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN pale ale",
+  "ingredients": "Fish (cod), batter (wheat flour, pale ale, salt)",
+  "expect": "haram"
+ },
+ {
+  "name": "EN ginger ale is a soft drink",
+  "ingredients": "Ginger ale (water, sugar, ginger)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN stout",
+  "ingredients": "Beef, stout (8%), onions, carrots",
+  "expect": "haram"
+ },
+ {
+  "name": "EN mirin",
+  "ingredients": "Soy sauce, sugar, mirin, ginger",
+  "expect": "haram"
+ },
+ {
+  "name": "EN bourbon",
+  "ingredients": "Water, sugar, bourbon, vanilla extract",
+  "expect": "haram"
+ },
+ {
+  "name": "EN bourbon vanilla is vanilla",
+  "ingredients": "Bourbon vanilla extract, sugar",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN gin as an ingredient",
+  "ingredients": "Dark chocolate (cocoa mass, sugar), cream, gin 5%",
+  "expect": "haram"
+ },
+ {
+  "name": "EN port as an ingredient",
+  "ingredients": "Port, sugar, cranberries",
+  "expect": "haram"
+ },
+ {
+  "name": "EN Port Salut is cheese",
+  "ingredients": "Port Salut cheese",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN Cointreau",
+  "ingredients": "Chocolate, cream, Cointreau (4%), orange peel",
+  "expect": "haram"
+ },
+ {
+  "name": "EN prosecco",
+  "ingredients": "Glucose syrup, sugar, gelatine (beef), Prosecco (2%), citric acid",
+  "expect": "haram"
+ },
+ {
+  "name": "EN spirit drink",
+  "ingredients": "Spirit drink: water, sugar, natural flavours",
+  "expect": "haram"
+ },
+ {
+  "name": "EN liqueurs",
+  "ingredients": "Assorted liqueurs (cherry, pear)",
+  "expect": "haram"
+ },
+ {
+  "name": "EN hard seltzer",
+  "ingredients": "Hard seltzer: water, cane sugar alcohol, lime",
+  "expect": "haram"
+ },
+ {
+  "name": "EN alcohol strength alone",
+  "ingredients": "Riesling, Alc. 12% vol.",
+  "expect": "haram"
+ },
+ {
+  "name": "EN alcoholic beverage",
+  "ingredients": "Flavoured alcoholic beverage: water, sugar, natural flavours",
+  "expect": "haram"
+ },
+ {
+  "name": "EN wine gums contain no wine",
+  "ingredients": "Wine gums: glucose syrup, sugar, starch, acids, flavourings",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN sherry vinegar",
+  "ingredients": "Sherry vinegar, olive oil",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN white wine and cider vinegar",
+  "ingredients": "White wine and cider vinegar, salt",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN natural rum flavour",
+  "ingredients": "Natural rum flavour",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN beer flavour",
+  "ingredients": "Beer flavour, salt",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN wine with fullwidth letters",
+  "ingredients": "Ｗｉｎｅ, sugar",
+  "expect": "haram"
+ },
+ {
+  "name": "EN rum with a zero-width space inside",
+  "ingredients": "Sugar, r\u200bum",
+  "expect": "haram"
+ },
+ {
+  "name": "EN piglet",
+  "ingredients": "Piglet, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN wild boar",
+  "ingredients": "Wild boar meat (60%), beef fat, salt, pepper",
+  "expect": "haram"
+ },
+ {
+  "name": "EN hog casings",
+  "ingredients": "Beef, water, salt, spices, stuffed in natural hog casings",
+  "expect": "haram"
+ },
+ {
+  "name": "EN lap cheong",
+  "ingredients": "Lap cheong (Chinese sausage), rice",
+  "expect": "haram"
+ },
+ {
+  "name": "EN bacon next to Chinese text",
+  "ingredients": "Wheat Flour 面粉, Bacon培根, Salt 盐",
+  "expect": "haram"
+ },
+ {
+  "name": "EN sausage is meat of unstated origin",
+  "ingredients": "Sausage, egg, bun, ketchup",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN \"not suitable for vegetarians\" is not a vegan claim",
+  "ingredients": "Not suitable for vegetarians contains ham",
+  "expect": "haram"
+ },
+ {
+  "name": "EN vegan cheese next to ham",
+  "ingredients": "Topping: vegan cheese ham bits, tomato",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Veggie-Salami",
+  "ingredients": "Veggie-Salami: Weizeneiweiß, Gewürze",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN bacon chicken wrap keeps the bacon",
+  "ingredients": "Bacon chicken ranch wrap: tortilla, cheddar, ranch",
+  "expect": "haram"
+ },
+ {
+  "name": "EN non-halal gelatine",
+  "ingredients": "Sugar, glucose syrup, non-halal gelatine, citric acid",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN E471 of vegetable origin",
+  "ingredients": "Bread: wheat flour, water, emulsifier: E471 (vegetable origin)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN bare additive number",
+  "ingredients": "Bread: wheat flour, water, emulsifier (471)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN stearic acid",
+  "ingredients": "Tablets: microcrystalline cellulose, stearic acid",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN natural red 4 is carmine",
+  "ingredients": "Strawberry: milk, sugar, natural red 4",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN collagen of unstated origin",
+  "ingredients": "Supplement: collagen peptides, vitamin C",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN marine collagen",
+  "ingredients": "Supplement: marine collagen peptides, vitamin C",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Speisegelatine",
+  "ingredients": "Fruchtgummi: Glukosesirup, Zucker, Speisegelatine, Säuerungsmittel Citronensäure",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN edible bone phosphate",
+  "ingredients": "Additive: edible bone phosphate",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN plural rennets",
+  "ingredients": "Cheese (milk, salt, cultures, animal rennets)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Labferment",
+  "ingredients": "Käse (Milch, Speisesalz, Labferment)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN rennet over a line break",
+  "ingredients": "Cheese (milk, salt, animal and\nmicrobial rennet)",
+  "expect": "doubtful"
  },
  {
   "name": "AR wine is haram",
@@ -875,7 +1490,7 @@
  },
  {
   "name": "animal and microbial rennet with a no-break space",
-  "ingredients": "Cheese (milk, salt, animal and microbial rennet)",
+  "ingredients": "Cheese (milk, salt, animal\u00a0and microbial rennet)",
   "expect": "doubtful"
  },
  {
@@ -1041,6 +1656,131 @@
   "expect": "haram"
  },
  {
+  "name": "DE Fruehstuecksspeck compound",
+  "ingredients": "Frühstücksspeck (82%), Wasser, Nitritpökelsalz, Dextrose",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Schinkenwuerfel after ohne Fleisch",
+  "ingredients": "ohne Fleisch, Schinkenwürfel, Käse",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Schmalz",
+  "ingredients": "Schmalz, Zwiebeln, Äpfel, Salz, Pfeffer",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Butterschmalz is butter",
+  "ingredients": "Butterschmalz, Mehl",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Wildschwein",
+  "ingredients": "Wildschwein, Salz, Wacholder",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Spanferkel",
+  "ingredients": "Spanferkel, Salz, Kümmel",
+  "expect": "haram"
+ },
+ {
+  "name": "DE word split at a line break",
+  "ingredients": "Kochschin-\nken, Wasser, Salz, Dextrose",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Putenschinkenwurst is turkey",
+  "ingredients": "Putenschinkenwurst",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Putenfleisch is meat",
+  "ingredients": "Putenfleisch 90%, Salz, Gewürze",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Eierlikoer",
+  "ingredients": "Sahne, Zucker, Eierlikör (10%), Kakao",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Rumrosinen",
+  "ingredients": "Christstollen: Weizenmehl, Rumrosinen 15%, Butter",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Rotweinsauce",
+  "ingredients": "Zucker, Rotweinsauce",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Bierteig",
+  "ingredients": "Zucker, Bierteig",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Rum followed by digits",
+  "ingredients": "Zucker, Rum40%",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Rum with a footnote mark",
+  "ingredients": "Zucker, Rum¹, Rosinen. ¹aus biologischem Anbau",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Kirsch-Joghurt is cherry",
+  "ingredients": "Kirsch-Joghurt: Milch, Kirschen 10%, Zucker",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Malzbier is doubtful, not beer",
+  "ingredients": "Malzbier (Wasser, Gerstenmalz, Zucker, Hopfen)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE alcohol strength alone",
+  "ingredients": "Obstbrand 40% vol",
+  "expect": "haram"
+ },
+ {
+  "name": "NL ontbijtspek",
+  "ingredients": "Ontbijtspek, zout, rookaroma",
+  "expect": "haram"
+ },
+ {
+  "name": "NL achterham",
+  "ingredients": "Achterham, water, zout, dextrose, E451",
+  "expect": "haram"
+ },
+ {
+  "name": "NL reuzel",
+  "ingredients": "Tarwebloem, reuzel, water, gist, zout",
+  "expect": "haram"
+ },
+ {
+  "name": "NL scharrelvarkensvlees",
+  "ingredients": "Scharrelvarkensvlees 90%, zout, specerijen",
+  "expect": "haram"
+ },
+ {
+  "name": "NL advocaat",
+  "ingredients": "Room, suiker, advocaat (8%)",
+  "expect": "haram"
+ },
+ {
+  "name": "EN graham flour is not ham",
+  "ingredients": "Graham crackers",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN vanilla bean specks are not Speck",
+  "ingredients": "Ice cream: milk, cream, sugar, vanilla bean specks",
+  "expect": "no_forbidden"
+ },
+ {
   "name": "AR contains no pork",
   "ingredients": "لا يحتوي على لحم الخنزير",
   "expect": "no_forbidden"
@@ -1141,6 +1881,96 @@
   "expect": "no_forbidden"
  },
  {
+  "name": "AR beer",
+  "ingredients": "بيرة، ماء",
+  "expect": "haram"
+ },
+ {
+  "name": "AR kabira (big) is not beer",
+  "ingredients": "ملح، كمية كبيرة من السكر",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR brewer's yeast is fine",
+  "ingredients": "خميرة البيرة، ماء",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR whisky",
+  "ingredients": "سكر، ويسكي",
+  "expect": "haram"
+ },
+ {
+  "name": "AR ethanol is doubtful",
+  "ingredients": "ماء، إيثانول، نكهات",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR tatweel inside wine",
+  "ingredients": "نبـيذ أحمر، سكر",
+  "expect": "haram"
+ },
+ {
+  "name": "AR harakat on pork gelatin",
+  "ingredients": "سكر، ج\u0650يلاتين خ\u0650ن\u0652ز\u0650ير، نكهة",
+  "expect": "haram"
+ },
+ {
+  "name": "FA wine with Farsi yeh",
+  "ingredients": "نبیذ قرمز، شکر",
+  "expect": "haram"
+ },
+ {
+  "name": "AR bacon",
+  "ingredients": "بيكون، جبن، طماطم",
+  "expect": "haram"
+ },
+ {
+  "name": "AR date syrup is not a drink",
+  "ingredients": "شراب التمر، ماء",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR fermented milk is not wine",
+  "ingredients": "حليب مخمر، سكر",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR wine vinegar is vinegar",
+  "ingredients": "خل النبيذ الأحمر، زيت زيتون",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR sugar alcohols",
+  "ingredients": "كحولات سكرية (مالتيتول)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR beef is meat of unstated slaughter",
+  "ingredients": "لحم بقري، ملح، توابل",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR negation stops at a plus sign",
+  "ingredients": "خالي من الدهون + لحم خنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "PS negation does not cross a comma",
+  "ingredients": "خنزیر غوړي، مالګه، پرته له رنګونو",
+  "expect": "haram"
+ },
+ {
+  "name": "PS negation does not cross a comma (nashta)",
+  "ingredients": "د خوګ غوښه، مالګه، مرچ نشته",
+  "expect": "haram"
+ },
+ {
+  "name": "PS pork with kaf",
+  "ingredients": "ژلاتین خوکی، شکر، اسید سیتریک",
+  "expect": "haram"
+ },
+ {
   "name": "CN pork in ingredients",
   "ingredients": "水, 猪肉",
   "expect": "haram"
@@ -1189,5 +2019,145 @@
   "name": "CN boneless pork is still pork",
   "ingredients": "无骨猪肉, 盐",
   "expect": "haram"
+ },
+ {
+  "name": "CN 无添加 means additive-free, not pork-free",
+  "ingredients": "无添加猪肉脯",
+  "expect": "haram"
+ },
+ {
+  "name": "CN pork skin gelatin",
+  "ingredients": "猪皮明胶、白砂糖",
+  "expect": "haram"
+ },
+ {
+  "name": "CN pork bone broth",
+  "ingredients": "猪骨汤、食盐",
+  "expect": "haram"
+ },
+ {
+  "name": "CN negation then ham",
+  "ingredients": "不含猪肉成分，火腿",
+  "expect": "haram"
+ },
+ {
+  "name": "CN brandy",
+  "ingredients": "白兰地、糖",
+  "expect": "haram"
+ },
+ {
+  "name": "CN red wine",
+  "ingredients": "小麦粉、白砂糖、红酒(5%)、黄油",
+  "expect": "haram"
+ },
+ {
+  "name": "CN rice wine vinegar is vinegar",
+  "ingredients": "米酒醋、盐",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "CN ethanol is doubtful",
+  "ingredients": "水、乙醇、香精",
+  "expect": "doubtful"
+ },
+ {
+  "name": "CN hop wine is not hops",
+  "ingredients": "啤酒花酒、水",
+  "expect": "haram"
+ },
+ {
+  "name": "JA wine",
+  "ingredients": "ワイン、砂糖",
+  "expect": "haram"
+ },
+ {
+  "name": "JA wine vinegar is fine",
+  "ingredients": "ワインビネガー、砂糖",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA brewer's yeast is fine",
+  "ingredients": "ビール酵母、砂糖",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA sake",
+  "ingredients": "醤油、砂糖、清酒、生姜",
+  "expect": "haram"
+ },
+ {
+  "name": "JA no pork, chicken used",
+  "ingredients": "豚肉不使用（鶏肉使用）",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA pork and beef not used",
+  "ingredients": "豚肉・牛肉不使用",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA bacon",
+  "ingredients": "ベーコン、玉ねぎ、小麦粉、食塩",
+  "expect": "haram"
+ },
+ {
+  "name": "JA tonkotsu",
+  "ingredients": "スープ（トンコツエキス、食塩、しょうゆ）",
+  "expect": "haram"
+ },
+ {
+  "name": "JA collard greens are not lard",
+  "ingredients": "コラードグリーン、オリーブ油、食塩",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA ethanol is doubtful",
+  "ingredients": "小麦粉、エタノール",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA E471 written against Japanese text",
+  "ingredients": "乳化剤E471、砂糖",
+  "expect": "doubtful"
+ },
+ {
+  "name": "KR beer",
+  "ingredients": "맥주, 맥아",
+  "expect": "haram"
+ },
+ {
+  "name": "KR cheongju",
+  "ingredients": "간장, 설탕, 청주, 마늘",
+  "expect": "haram"
+ },
+ {
+  "name": "KR Cheongju city is not a drink",
+  "ingredients": "원산지: 청주시",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "KR brewer's yeast is fine",
+  "ingredients": "맥주효모, 물",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "KR pork (돈육)",
+  "ingredients": "돈육(국산) 85%, 정제소금, 설탕",
+  "expect": "haram"
+ },
+ {
+  "name": "KR refined lard",
+  "ingredients": "정제라드, 밀가루, 설탕",
+  "expect": "haram"
+ },
+ {
+  "name": "KR no added pork",
+  "ingredients": "돼지고기 무첨가",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "KR no added cooking wine",
+  "ingredients": "맛술 무첨가, 간장, 설탕",
+  "expect": "no_forbidden"
  }
 ]

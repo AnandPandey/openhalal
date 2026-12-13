@@ -12,7 +12,7 @@ Thank you. Most improvements here need no programming: a missing word, a new lan
 
 1. Open [`data/rules.json`](data/rules.json).
 2. Find the rule (`pork`, `alcohol`, `gelatin`, `meat`…) and add your word to its `pattern`, **lower-case and without accents** (`yağ` → `yag`).
-3. If a word causes a false alarm (like *porcini* mushrooms or *wine vinegar*), add it to `exceptions` instead.
+3. If a word causes a false alarm (like *porcini* mushrooms or *wine vinegar*), add it to `exceptions` instead. An exception erases text, so keep it narrow: a negation ("contains no", "sans", "بدون"…) must cover only its own list item and stop at every separator (comma, line break, bracket, slash, dash, CJK or Arabic punctuation) and before "and", "with", "but"… When in doubt, let the word through: a `doubtful` or `haram` too many is better than pork or alcohol reported as `no_forbidden`.
 4. If you add a language, add its translation to the `explanation` of each rule (`"tr": "..."`).
 5. Add at least one test case that fails before your change and passes after.
 

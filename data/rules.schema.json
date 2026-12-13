@@ -150,9 +150,10 @@
     },
     "accents": {
       "type": "object",
+      "description": "Characters replaced before matching. An empty value removes the character (combining accents, Arabic short vowels, footnote marks).",
       "minProperties": 1,
       "additionalProperties": {
-        "$ref": "#/$defs/nonEmptyString"
+        "type": "string"
       }
     }
   },
