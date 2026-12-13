@@ -350,6 +350,42 @@
   "expect": "no_forbidden"
  },
  {
+  "name": "EN vegan bacon with three modifiers including a compound word",
+  "ingredients": "vegan smoked soy-and-pea-based crispy bacon",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN plant-based chicken across repeated separators",
+  "ingredients": "plant-based---soy--chicken, rice",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN a vegan ingredient does not qualify bacon after a comma",
+  "ingredients": "vegan soy-based spread, bacon",
+  "expect": "haram"
+ },
+ {
+  "name": "EN four words separate bacon from the vegan claim",
+  "ingredients": "vegan soy spread with crispy bacon",
+  "expect": "haram"
+ },
+ {
+  "name": "EN red and white wine vinegar",
+  "ingredients": "red wine vinegar, white wine vinegar, olive oil",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN gelatin and rennet both count",
+  "ingredients": "gelatin, rennet",
+  "expect": "doubtful",
+  "reasons": 2
+ },
+ {
+  "name": "EN gelatin and rennet do not match inside longer words",
+  "ingredients": "gelatinized starch, rennetless cheese",
+  "expect": "no_forbidden"
+ },
+ {
   "name": "EN bacon seasoning is doubtful, not haram",
   "ingredients": "potatoes, sunflower oil, bacon seasoning (rice flour, yeast extract, salt)",
   "expect": "doubtful"

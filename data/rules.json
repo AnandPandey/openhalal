@@ -100,7 +100,7 @@
     {
       "id": "gelatin",
       "level": "doubtful",
-      "pattern": "\\bgelatine\\b|\\bgelatin\\b|\\bjelatin\\b|\\bj[ae]latiin\\b|\\bgelatina\\b|\\be ?441\\b|جيلاتين",
+      "pattern": "\\b(?:gelatin[ae]?|jelatin|j[ae]latiin|e ?441)\\b|جيلاتين",
       "explanation": {
         "en": "Gelatin of unstated origin: often pork in Europe, unless it says halal beef or fish.",
         "fr": "Gélatine d’origine non précisée : souvent de porc en Europe, sauf mention bœuf halal ou poisson.",
@@ -120,7 +120,7 @@
     {
       "id": "rennet",
       "level": "doubtful",
-      "pattern": "\\bpresure\\b|\\brennet\\b|\\blab\\b|\\bstremsel\\b|\\bcuajo\\b|\\bcaglio\\b|peynir mayasi",
+      "pattern": "\\b(?:presure|rennet|lab|stremsel|cuajo|caglio)\\b|peynir mayasi",
       "explanation": {
         "en": "Rennet: may come from an animal not slaughtered according to the rite.",
         "fr": "Présure : peut venir d’un animal non abattu selon le rite.",
@@ -181,7 +181,7 @@
   "exceptions": [
     {
       "id": "vinegar",
-      "pattern": "vinaigre (de vin|balsamique)|(red |white )?wine vinegar|vinaigre de cidre|cider vinegar|weinessig|branntweinessig|wijnazijn|vinagre de vino|aceto (di vino|balsamico)|sarap sirkesi|uzum sirkesi",
+      "pattern": "vinaigre (?:de vin|de cidre|balsamique)|(?:red wine|white wine|wine|cider) vinegar|weinessig|branntweinessig|wijnazijn|vinagre de vino|aceto (di vino|balsamico)|sarap sirkesi|uzum sirkesi",
       "why": "Vinegar made from wine is permitted by most scholars once the alcohol has turned into acid."
     },
     {
@@ -231,7 +231,7 @@
     },
     {
       "id": "vegan-imitation",
-      "pattern": "\\b(?:vegan\\w*|vegetari\\w*|plant[- ]based)(?:[ -]+[^\\s,;.()]+){0,3}?[ -]+(?:salami|bacon|ham|chicken|beef|meat|wurst|schinken|jambon|poulet|viande|chorizo|nuggets?|sausages?|saucisses?|fleisch)\\b|\\b(?:bacon|ham|chicken|beef|salami)[- ](?:style|art)\\b",
+      "pattern": "\\b(?:vegan\\w*|vegetari\\w*|plant[- ]based)[ -]+(?:[^\\s,;.()-][^\\s,;.()]* [ -]*){0,2}?(?:[^\\s,;.()-]+(?:-+[^\\s,;.()-]+)*?[ -]+)??(?:salami|bacon|ham|chicken|beef|meat|wurst|schinken|jambon|poulet|viande|chorizo|nuggets?|sausages?|saucisses?|fleisch)\\b|\\b(?:bacon|ham|chicken|beef|salami)[- ](?:style|art)\\b",
       "why": "Vegan or vegetarian imitations (\"vegetarian salami\", \"bacon-style\")."
     },
     {

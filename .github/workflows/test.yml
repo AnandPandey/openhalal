@@ -16,6 +16,12 @@ jobs:
       - run: python scripts/validate_rules.py
       - run: python -m unittest scripts/test_validate_rules.py
       - run: cd python && python -m pytest -q tests
+      - uses: actions/setup-node@v4
+        if: matrix.python == '3.13'
+        with:
+          node-version: 22
+      - run: python scripts/audit_patterns.py
+        if: matrix.python == '3.13'
   js:
     runs-on: ubuntu-latest
     steps:
