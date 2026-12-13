@@ -2665,5 +2665,236 @@
   "name": "No false hit on a longer number",
   "ingredients": "lot L47123, E1471, E 4711",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "EN E471 of vegetable origin, unbracketed (issue #53)",
+  "ingredients": "Bread: wheat flour, water, emulsifier: E471 of vegetable origin",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN E 471 from plant origin, unbracketed (issue #53)",
+  "ingredients": "wheat flour, emulsifier E 471 from plant origin, salt",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR E 471 d'origine végétale, unbracketed (issue #53)",
+  "ingredients": "farine, eau, émulsifiant : E 471 d'origine végétale, sel",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR mono- et diglycérides d'acides gras d'origine végétale, unbracketed (issue #53)",
+  "ingredients": "farine de blé, émulsifiant : mono- et diglycérides d'acides gras d'origine végétale, sel",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR mono- et diglycérides d'origine végétale with curly apostrophe and E471 (issue #53)",
+  "ingredients": "farine, émulsifiant : mono- et diglycérides d’acides gras d’origine végétale (E471)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN mono- and diglycerides of vegetable origin (issue #53)",
+  "ingredients": "Corn flour, emulsifier: mono- and diglycerides of vegetable origin",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN mono and diglycerides of fatty acids of vegetable origin (issue #53)",
+  "ingredients": "Corn flour, emulsifier: mono and diglycerides of fatty acids of vegetable origin",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE pflanzliche Mono- und Diglyceride (issue #53)",
+  "ingredients": "Weizenmehl, Wasser, Emulgator: pflanzliche Mono- und Diglyceride von Speisefettsäuren, Salz",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL plantaardige mono- en diglyceriden (issue #53)",
+  "ingredients": "tarwebloem, water, emulgator: plantaardige mono- en diglyceriden van vetzuren, zout",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "plant emulsifier does not hide E120 next to it",
+  "ingredients": "E471 of vegetable origin, E120",
+  "expect": "doubtful",
+  "reasons": 1
+ },
+ {
+  "name": "plant emulsifier does not hide lard next to it",
+  "ingredients": "emulsifier: E471 of vegetable origin, lard",
+  "expect": "haram"
+ },
+ {
+  "name": "plant emulsifier does not hide gelatin next to it",
+  "ingredients": "mono- and diglycerides of vegetable origin, gelatin",
+  "expect": "doubtful"
+ },
+ {
+  "name": "plant emulsifier does not hide alcohol next to it",
+  "ingredients": "E471 d'origine végétale, vin blanc",
+  "expect": "haram"
+ },
+ {
+  "name": "vegetable belongs to the next ingredient: comma",
+  "ingredients": "emulsifier (E471), vegetable oil",
+  "expect": "doubtful"
+ },
+ {
+  "name": "vegetable belongs to the next ingredient: E471, vegetable oil",
+  "ingredients": "wheat flour, E471, vegetable oil",
+  "expect": "doubtful"
+ },
+ {
+  "name": "vegetable belongs to the next ingredient: E471 and vegetable",
+  "ingredients": "E471 and vegetable oil",
+  "expect": "doubtful"
+ },
+ {
+  "name": "vegetable belongs to the next ingredient: E471 / vegetable",
+  "ingredients": "E471 / vegetable fat",
+  "expect": "doubtful"
+ },
+ {
+  "name": "vegetable belongs to the next ingredient: E471; vegetable fat",
+  "ingredients": "E471; vegetable fat",
+  "expect": "doubtful"
+ },
+ {
+  "name": "vegetable belongs to the next ingredient: E471 vegetable oil",
+  "ingredients": "E471 vegetable oil",
+  "expect": "doubtful"
+ },
+ {
+  "name": "plant belongs to the next ingredient: mono- and diglycerides, plant protein",
+  "ingredients": "mono- and diglycerides, plant protein",
+  "expect": "doubtful"
+ },
+ {
+  "name": "plant belongs to the next ingredient: mono- et diglycérides, protéines végétales",
+  "ingredients": "mono- et diglycérides d'acides gras, protéines végétales",
+  "expect": "doubtful"
+ },
+ {
+  "name": "plant belongs to the next ingredient: mono- und Diglyceride, pflanzliches Öl",
+  "ingredients": "Mono- und Diglyceride von Speisefettsäuren, pflanzliches Öl",
+  "expect": "doubtful"
+ },
+ {
+  "name": "E471 of animal origin stays doubtful",
+  "ingredients": "emulsifier: E471 of animal origin",
+  "expect": "doubtful"
+ },
+ {
+  "name": "E471 (animal) stays doubtful",
+  "ingredients": "emulsifier: E471 (animal)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "E471 d'origine animale stays doubtful",
+  "ingredients": "émulsifiant : E471 d'origine animale",
+  "expect": "doubtful"
+ },
+ {
+  "name": "E471 of animal or vegetable origin stays doubtful",
+  "ingredients": "emulsifier: E471 of animal or vegetable origin",
+  "expect": "doubtful"
+ },
+ {
+  "name": "E471 of vegetable or animal origin stays doubtful",
+  "ingredients": "emulsifier: E471 of vegetable or animal origin",
+  "expect": "doubtful"
+ },
+ {
+  "name": "E471 d'origine végétale ou animale stays doubtful",
+  "ingredients": "émulsifiant : E471 d'origine végétale ou animale",
+  "expect": "doubtful"
+ },
+ {
+  "name": "E471 not of vegetable origin stays doubtful",
+  "ingredients": "emulsifier: E471 not of vegetable origin",
+  "expect": "doubtful"
+ },
+ {
+  "name": "E471 of non-vegetable origin stays doubtful",
+  "ingredients": "emulsifier: E471 of non-vegetable origin",
+  "expect": "doubtful"
+ },
+ {
+  "name": "E471 d'origine non végétale stays doubtful",
+  "ingredients": "émulsifiant : E471 d'origine non végétale",
+  "expect": "doubtful"
+ },
+ {
+  "name": "keine pflanzlichen Mono- und Diglyceride stay doubtful",
+  "ingredients": "Emulgator: keine pflanzlichen Mono- und Diglyceride",
+  "expect": "doubtful"
+ },
+ {
+  "name": "E471 of vegetable origin next to an animal E472 stays doubtful",
+  "ingredients": "E471 of vegetable origin, E 472b",
+  "expect": "doubtful"
+ },
+ {
+  "name": "no origin stated: emulsifier E471 (issue #53)",
+  "ingredients": "emulsifier: E471",
+  "expect": "doubtful"
+ },
+ {
+  "name": "no origin stated: mono- and diglycerides of fatty acids (issue #53)",
+  "ingredients": "emulsifier: mono- and diglycerides of fatty acids",
+  "expect": "doubtful"
+ },
+ {
+  "name": "E471 of vegetable origin (or animal) stays doubtful",
+  "ingredients": "emulsifier: E471 of vegetable origin (or animal)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "E471 of vegetable origin but animal stays doubtful",
+  "ingredients": "emulsifier: E471 of vegetable origin but animal",
+  "expect": "doubtful"
+ },
+ {
+  "name": "E471 of vegetable origin / animal stays doubtful",
+  "ingredients": "emulsifier: E471 of vegetable origin / animal",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR real product 3270160739097: Picard Les végétales Glace au café (mono - et diglycérides d'acide gras d'origine végétale)",
+  "ingredients": "Eau, sucre, huile de coco, fibre soluble de maïs, préparation à base d'avoine (eau, farine d'avoine (gluten) 1%), Café de Colombia IGP en poudre 1%, protéine de pois, fibre de racine de chicorée, émulsifiant : mono - et diglycérides d'acide gras d'origine végétale, stabilisants (farine de graines de caroube, gomme guar).",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR real product 3270160845842: Picard glace caramel cacahuète (mono - et diglycérides d'acides gras d'origine végétale)",
+  "ingredients": "Chocolat au LAIT 32,5% [sucre, beurre de cacao*, LAIT entier en poudre, pâte de cacao*, matière grasse laitière anhydre (LAIT), extrait de vanille, émulsifiant : lécithines (SOJA)], LAIT écrémé réhydraté, crème liquide (LAIT) 10,5%, caramel au beurre salé 8,3% [LAIT concentré sucré écrémé (LAIT écrémé, sucre), sucre, sirop de glucose, eau, beurre salé (beurre (LAIT), sel), sel, stabilisant : pectines, extrait de vanille], CACAHUÈTE (ARACHIDE) grillée en morceau 6,2%, sucre, sirop de glucose, pâte de CACAHUÈTE (ARACHIDE) 3,1%, lactose (LAIT) et protéines de LAIT, eau, émulsifiant : mono - et diglycérides d'acides gras d'origine végétale, stabilisants (farine de graines de caroube, gomme guar), sel, caramel 0,03% (sucre, eau).",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN real product 0898527001095: Le Veneziane Fettucce (mono and diglycerides of fatty acids of vegetable origin)",
+  "ingredients": "Corn flour, emulsifier: mono and diglycerides of fatty acids of vegetable origin",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN real product 6001087374088: Ola Rich 'n Creamy ice cream (E471 of vegetable origin)",
+  "ingredients": "Ice cream: Water, buttermilk powder and/or skimmed milk powder, sugar, vegetable fat (coconut and/or palm fruit) (TBHQ), whey powder, maltodextrin, cocoa powder (2%), emulsifier (E471 of vegetable origin), stabilisers (E407, E410, E412), colourant (E150c).",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN real product 6414893083219: Rainbow margarine (E 471 of plant origin, E 322)",
+  "ingredients": "Rapeseed oil, water, vegetable fats (palm, coconut), salt, emulsifiers (E 471 of plant origin, E 322), _milk protein_, preservative (E 202), acidity regulator (E 330), aroma, color (E 160a), vitamin A, vitamin D.",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ES real product 7803410000041: Ollkorn Schwarzbrot (mono y digliceridos de ácidos grasos de origen vegetal)",
+  "ingredients": "Agua, harina de trigo, centeno laminado, masa madre (harina de centeno integral y agua), gluten de trigo, sal, cloruro de potasio, mono y digliceridos de ácidos grasos de origen vegetal, fibra de lupino, azúcar, propionato de calcio, harina de malta tostada, levadura instantánea, complejo enzimático y ácido sórbico.",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN real product 8019980030480: Ciorenero Macaron Raspberry (E471 plant origin, but E472e has no origin)",
+  "ingredients": "Cream filling ingredients (28%): base custard (sugar, white chocolate (sugar, whole milk powder), skimmed milk), vegetable fats (palm kernel, palm), emulsifier: E471 plant origin, stabilizer: pectin, acidifier: citric acid, preservative: potassium sorbate, emulsifier: mono - and diacetyl tartaric esters of mono - and diglycerides of fatty acids E472e",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL real product 20773007: Lidl broodzak (mono - en diglyceriden van plantaardige eiwitten, no origin of the emulsifier)",
+  "ingredients": "mono - en diglyceriden van plantaardige eiwitten (erwt), meelverbeteraar: ascorbinezuur",
+  "expect": "doubtful"
  }
 ]
