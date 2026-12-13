@@ -416,5 +416,25 @@
   "name": "PS without pork (oblique)",
   "ingredients": "اجزاوې: اوړه، مالګه. له خوګه پرته",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "EN root beer is a soft drink",
+  "ingredients": "carbonated water, sugar, caramel color, natural flavors, root beer",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN ginger beer is a soft drink",
+  "ingredients": "carbonated water, sugar, ginger beer",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN alcoholic ginger beer is still checked",
+  "ingredients": "alcoholic ginger beer, sugar",
+  "expect": "haram"
+ },
+ {
+  "name": "EN real beer next to root beer is still haram",
+  "ingredients": "root beer, beer",
+  "expect": "haram"
  }
 ]
