@@ -39,7 +39,7 @@ _REWRITES = [(re.compile(w["pattern"], re.IGNORECASE), w.get("keep"), w.get("rep
 _FLAVOURS = [(re.compile(f["pattern"]), f["group"]) for f in RULES["flavourings"]]
 _MARKERS = [(re.compile(r"^arome_(?:alcool|viande)_(\w+)$"), r"\1 flavouring"), (re.compile(r"^levure_biere$"), "brewer's yeast")]
 _LABELS = set(RULES["halal_labels"])
-_GELATIN_WORD = re.compile("gelatin|j[ae]latii?n|جيلاتين")
+_GELATIN_WORD = re.compile("gelatin|j[ae]latii?n|جيلاتين|젤라틴")
 
 
 @dataclass(frozen=True)
