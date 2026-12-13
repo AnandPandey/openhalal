@@ -436,5 +436,25 @@
   "name": "EN real beer next to root beer is still haram",
   "ingredients": "root beer, beer",
   "expect": "haram"
+ },
+ {
+  "name": "EN ginger beer with an ABV is still beer",
+  "ingredients": "ginger beer (5% ABV)",
+  "expect": "haram"
+ },
+ {
+  "name": "EN ginger beer with % vol is still beer",
+  "ingredients": "ginger beer 4% vol",
+  "expect": "haram"
+ },
+ {
+  "name": "EN root beer that contains alcohol is not hidden",
+  "ingredients": "root beer, contains alcohol",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN ginger beer with an ingredient share is a soft drink",
+  "ingredients": "carbonated water, ginger beer (12%), sugar",
+  "expect": "no_forbidden"
  }
 ]

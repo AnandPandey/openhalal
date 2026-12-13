@@ -196,8 +196,8 @@
     },
     {
       "id": "soft-drink-beer",
-      "pattern": "(?<!alcoholic )(?<!hard )(?<!brewed )(?<!fermented )\\b(root|birch|ginger) beer\\b",
-      "why": "Root beer, birch beer and ginger beer are normally soft drinks, not beer. A label that says alcoholic, hard, brewed or fermented in front is still checked."
+      "pattern": "(?<!alcoholic )(?<!hard )(?<!brewed )(?<!fermented )\\b(root|birch|ginger) beer\\b(?![ (\\[]*(?:\\d+(?:[.,]\\d+)? ?%? ?)?(?:abv|alc|vol|alcohol|alcoholic)\\b)",
+      "why": "Root beer, birch beer and ginger beer are normally soft drinks, not beer. A label that says alcoholic, hard, brewed or fermented in front, or gives an alcohol strength right after (5% ABV, 4% vol, alc.), is still checked. A plain percentage such as (12%) is the share of the ingredient, not its strength."
     },
     {
       "id": "plant-butter",
