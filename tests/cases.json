@@ -3056,5 +3056,35 @@
   "name": "FI plant mono- ja diglyseridit stays clean",
   "ingredients": "rasvahappojen mono- ja diglyseridit [kasviperäinen]",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "AR for the meat (للحم) stays doubtful",
+  "ingredients": "مرق للحم، ملح",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR so the meat (فاللحم) stays doubtful",
+  "ingredients": "خضار فاللحم، ملح",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR like the meat (كاللحم) stays doubtful",
+  "ingredients": "نكهة كاللحم، ملح",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR and with meat (وبلحم) stays doubtful",
+  "ingredients": "أرز وبلحم، ملح",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR and for the meat (وللحم) stays doubtful",
+  "ingredients": "توابل وللحم، ملح",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR soldered (ملحم) is not meat",
+  "ingredients": "ملحم",
+  "expect": "no_forbidden"
  }
 ]
