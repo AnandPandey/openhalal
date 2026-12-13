@@ -13,6 +13,8 @@
 - Korean words: pork (*돼지고기*, *돼지*, *돈지*), pork gelatin (*돼지 젤라틴*, *돈피 젤라틴*), gelatin (*젤라틴*), wine and cooking wine (*와인*, *맛술*), alcohol (*알코올*, *알콜*, *주정*), with exceptions for wine vinegar, sugar alcohols, alcohol-free and *돼지감자* (Jerusalem artichoke), thanks to @flaviomartil (#39).
 - Microbial, vegetable and non-animal rennet (*mikrobielles Lab*, *présure microbienne*, *cuajo microbiano*…) is no longer doubtful, unless animal or calf rennet is named in the same phrase, thanks to @Furox-Art (#59).
 
+- German compounds ending in wein, bier or schinken (Rotwein, Weizenbier, Kochschinken...) are now found, and kein/keine/keinen count as a negation like ohne (issue #61).
+
 ## 0.3.2
 
 - The npm package now includes the README, so the npm page shows the documentation.
