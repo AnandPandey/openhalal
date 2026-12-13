@@ -414,7 +414,7 @@
     {
       "id": "non-pork-cut-before",
       "keep": 1,
-      "pattern": "\\b(dinde|poulet|volaille|boeuf|veau|agneau|mouton|turkey|chicken|beef|veal|lamb|pavo|pollo|ternera|vacuno|pute|puten|truthahn|rind|rinder|huhn|hahnchen|gefluegel|hindi|tavuk|dana|sigir|kip|kalkoen|rund|rundvlees|tacchino|manzo)[ -]?(?:(?:snack|smoked|cooked|sliced|fumee?|cuite?|geraucherter?)[ -]+)?(?:jambon|bacon|salami|chorizo|pepperoni|ham|lardons?|saucisson|mortadelle|mortadella|pastrami|schinken|speck|jamon|prosciutto)\\b",
+      "pattern": "\\b(dinde|poulet|volaille|boeuf|veau|agneau|mouton|turkey|chicken|beef|veal|lamb|pavo|pollo|ternera|vacuno|pute|puten|truthahn|rinder|rind|huhn|hahnchen|gefluegel|geflugel|kalbs?|lamm|hindi|tavuk|dana|sigir|kip|kalkoen|rund|rundvlees|tacchino|manzo)(?:[ -]?(?:(?:snack|smoked|cooked|sliced|fumee?|cuite?|geraucherter?)[ -]+)?(?:jambon|bacon|salami|chorizo|pepperoni|ham|lardons?|saucisson|mortadelle|mortadella|pastrami|schinken|speck|jamon|prosciutto)|[ -]?(?!\\w*schwein)\\w*schinken)\\b",
       "why": "\"turkey ham\", \"beef pepperoni\", \"rinderschinken\"."
     },
     {

@@ -829,5 +829,40 @@
   "name": "DE Barbier is not beer",
   "ingredients": "Barbier",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Gefluegelschinken is poultry not pork",
+  "ingredients": "Geflügelschinken",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Kalbsschinken is veal not pork",
+  "ingredients": "Kalbsschinken",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Lammschinken is lamb not pork",
+  "ingredients": "Lammschinken",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Putenbrustschinken is turkey not pork",
+  "ingredients": "Putenbrustschinken",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Rinderschinken is beef not pork",
+  "ingredients": "Rinderschinken",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Haehnchen Schweineschinken stays pork",
+  "ingredients": "Hähnchen-Schweineschinken",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Puten-Schweineschinken compound stays pork",
+  "ingredients": "Putenschweineschinken",
+  "expect": "haram"
  }
 ]
