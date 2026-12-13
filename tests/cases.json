@@ -747,5 +747,20 @@
   "name": "Mini Babybel Original 03073781106336",
   "ingredients": "Pasteurisierte MILCH, Speisesalz, Milchsäurebakterien (enthält MILCH), mikrobielles Lab",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "animal and microbial rennet in one phrase",
+  "ingredients": "milk, salt, animal and microbial rennet",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE tierisches und mikrobielles Lab",
+  "ingredients": "Milch, Salz, tierisches und mikrobielles Lab",
+  "expect": "doubtful"
+ },
+ {
+  "name": "calf and microbial rennet in one phrase",
+  "ingredients": "milk, calf and microbial rennet",
+  "expect": "doubtful"
  }
 ]

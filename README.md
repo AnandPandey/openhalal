@@ -141,6 +141,7 @@ Thank you to everyone who improved OpenHalal:
 - [@flaviomartil](https://github.com/flaviomartil): Somali words, explanations and tests (#37); Japanese words (#38); Korean words (#39)
 - [@Aziz0346](https://github.com/Aziz0346): Pashto pork terms and "contains no pork" exceptions, checked against [PushtoDictionary.com](https://pushtodictionary.com) (#41); Pashto alcohol terms (#42)
 - [@allbelab](https://github.com/allbelab): root beer, birch beer and ginger beer (#62)
+- [@Furox-Art](https://github.com/Furox-Art): microbial and plant rennet exception (#59)
 
 Your name goes here with your first merged pull request.
 

@@ -11,6 +11,7 @@
 - Pashto alcohol terms (*sharab*, *alkol*) and Pashto "alcohol-free" exceptions, with an exception so Arabic syrups (*sharab al-glucose*, corn, fructose, sugar, maple and rice syrup) are not read as wine, thanks to @Aziz0346 (#42).
 - Japanese words: pork (*豚*, *ポーク*, *ラード*), alcohol (*アルコール*), gelatin (*ゼラチン*), alcoholic drinks (*洋酒*, *みりん*, *料理酒*) and "not used / free" statements (*不使用*, *フリー*), with Japanese explanations and tests, thanks to @flaviomartil (#38).
 - Korean words: pork (*돼지고기*, *돼지*, *돈지*), pork gelatin (*돼지 젤라틴*, *돈피 젤라틴*), gelatin (*젤라틴*), wine and cooking wine (*와인*, *맛술*), alcohol (*알코올*, *알콜*, *주정*), with exceptions for wine vinegar, sugar alcohols, alcohol-free and *돼지감자* (Jerusalem artichoke), thanks to @flaviomartil (#39).
+- Microbial, vegetable and non-animal rennet (*mikrobielles Lab*, *présure microbienne*, *cuajo microbiano*…) is no longer doubtful, unless animal or calf rennet is named in the same phrase, thanks to @Furox-Art (#59).
 
 ## 0.3.2
 

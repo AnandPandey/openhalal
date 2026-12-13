@@ -307,8 +307,8 @@
     },
     {
       "id": "non-animal-rennet",
-      "pattern": "\\b(?:microbial|vegetable|vegetarian|non[- ]animal) rennet\\b|\\bpresure (?:microbienne|vegetale|non animale)\\b|\\bmikrobielles lab\\b|\\bmicrobieel stremsel\\b|\\bcuajo (?:microbiano|vegetal)\\b|\\bcaglio (?:microbico|vegetale)\\b|\\bmikrobiyal peynir mayasi\\b",
-      "why": "Microbial and plant rennet are not from an animal."
+      "pattern": "(?=[cmnpv])(?<!animal )(?<!animal/)(?<!animal and )(?<!animal or )(?<!animal & )(?<!animal and/or )(?<!calf and )(?<!calf or )(?<!calf/)(?<!tierisches und )(?<!tierisches oder )(?<!tierisches/)(?<!kalber- und )(?<!kaelber- und )(?<!dierlijk en )(?<!dierlijk of )(?<!hayvansal ve )(?<!hayvansal veya )(?:\\b(?:microbial|vegetable|vegetarian|non[- ]animal) rennet\\b|\\bpresure (?:microbienne|vegetale|non animale)\\b|\\bmikrobielles lab\\b|\\bmicrobieel stremsel\\b|\\bcuajo (?:microbiano|vegetal)\\b|\\bcaglio (?:microbico|vegetale)\\b|\\bmikrobiyal peynir mayasi\\b)",
+      "why": "Microbial and plant rennet are not from an animal. Not when animal or calf rennet is named in the same phrase (\"animal and microbial rennet\"), so the animal rennet is still reported."
     },
     {
       "id": "plant-gelatin",
