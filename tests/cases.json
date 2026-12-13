@@ -3111,5 +3111,105 @@
   "name": "FR boudin noir stays haram (blood)",
   "ingredients": "boudin noir, oignons",
   "expect": "haram"
+ },
+ {
+  "name": "EN vegan red wine sausage keeps the wine haram (audit)",
+  "ingredients": "Pasta, vegan red wine sausage 20%, tomato",
+  "expect": "haram"
+ },
+ {
+  "name": "EN vegetarian beer-battered chicken keeps the beer haram (audit)",
+  "ingredients": "Rice, vegetarian beer-battered chicken (soy protein, wheat flour), salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN plant-based whisky BBQ chicken keeps the whisky haram (audit)",
+  "ingredients": "Plant-based whisky BBQ chicken, rice",
+  "expect": "haram"
+ },
+ {
+  "name": "EN vegan rum glazed ham keeps the rum haram (audit)",
+  "ingredients": "vegan rum glazed ham",
+  "expect": "haram"
+ },
+ {
+  "name": "EN vegan bourbon bacon keeps the bourbon haram (audit)",
+  "ingredients": "vegan bourbon bacon",
+  "expect": "haram"
+ },
+ {
+  "name": "EN vegetarian sake chicken keeps the sake haram (audit)",
+  "ingredients": "vegetarian sake chicken",
+  "expect": "haram"
+ },
+ {
+  "name": "EN vegan smoky-whisky sausage keeps the whisky inside a hyphenated word haram (audit)",
+  "ingredients": "vegan smoky-whisky sausage",
+  "expect": "haram"
+ },
+ {
+  "name": "DE vegane Bier-Bratwurst keeps the beer haram (audit)",
+  "ingredients": "Vegane Bier-Bratwurst (Erbsenprotein)",
+  "expect": "haram"
+ },
+ {
+  "name": "FR vegetarien vin saucisses keeps the wine haram (audit)",
+  "ingredients": "Végétarien vin saucisses",
+  "expect": "haram"
+ },
+ {
+  "name": "EN vegan cider sausages stay doubtful like cider alone (audit)",
+  "ingredients": "vegan cider sausages",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN vegan e120 sausages keep the carmine doubt (audit)",
+  "ingredients": "vegan e120 sausages",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN vegan rennet chicken keeps the rennet doubt (audit)",
+  "ingredients": "vegan rennet chicken",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN vegan crumbed chicken is still an imitation, rum inside crumbed is not rum (audit)",
+  "ingredients": "vegan crumbed chicken (wheat, soy)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN vegan winter sausages are still an imitation, wine inside winter is not wine (audit)",
+  "ingredients": "vegan winter sausages (pea protein)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN vegan liquid-smoke bacon is still an imitation (audit)",
+  "ingredients": "vegan liquid-smoke bacon (soy)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN vegan ginger chicken is still an imitation, gin inside ginger is not gin (audit)",
+  "ingredients": "vegan ginger chicken (soy, ginger)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE modifier letter capital S (U+A7F1) reads as s in both engines (audit)",
+  "ingredients": "꟱chweinefleisch, Zucker",
+  "expect": "haram"
+ },
+ {
+  "name": "FR modifier letter capital S (U+A7F1) before saindoux reads as s in both engines (audit)",
+  "ingredients": "Zucker, ꟱aindoux",
+  "expect": "haram"
+ },
+ {
+  "name": "EN outlined Latin capital letters (U+1CCD6 block) read as letters in both engines (audit)",
+  "ingredients": "𜳥𜳤𜳧𜳠 gelatine",
+  "expect": "haram"
+ },
+ {
+  "name": "DE modifier letter capital S before Salz stays clean (audit)",
+  "ingredients": "꟱alz, Zucker",
+  "expect": "no_forbidden"
  }
 ]

@@ -27,6 +27,24 @@ def from_barcode(code: str) -> dict:
 _RESULT_COLUMNS = ("verdict", "found", "rules")
 
 
+def _reconfigure(stream, **options):
+    """Change a standard stream when it supports it (a real text stream, not a test double)."""
+    reconfigure = getattr(stream, "reconfigure", None)
+    if reconfigure is not None:
+        stream.flush()
+        reconfigure(**options)
+    return stream
+
+
+def _utf8(stream, **options):
+    """Write a standard stream in UTF-8.
+
+    Redirected to a file or a pipe on Windows, stdout uses the ANSI code page, which cannot encode
+    Arabic, Japanese, Russian or Greek ingredients: the output would stop at the first such word.
+    """
+    return _reconfigure(stream, encoding="utf-8", **options)
+
+
 def _split_tags(cell):
     return [tag.strip() for tag in cell.split(",") if tag.strip()]
 
@@ -52,7 +70,9 @@ def _check_csv(source, output, column, labels_column, additives_column):
 
         # Open without truncation, and compare file identities before writing.
         # Checking the open files also catches symlinks and hard links to the input.
-        target = output.open("a", encoding="utf-8", newline="") if output else nullcontext(sys.stdout)
+        # csv.writer ends rows with \r\n itself: stdout must not translate newlines (it would write \r\r\n on
+        # Windows, a blank row after every row) and must be UTF-8 like the --output file.
+        target = output.open("a", encoding="utf-8", newline="") if output else nullcontext(_utf8(sys.stdout, newline=""))
         with target as output_file:
             if output is not None:
                 if os.path.samestat(os.fstat(input_file.fileno()), os.fstat(output_file.fileno())):
@@ -86,6 +106,8 @@ def main(argv=None):
     p.add_argument("--output", type=Path, metavar="FILE", help="write CSV results to a file instead of stdout")
     p.add_argument("--lang", default="en", help="language of the explanations (en, fr)")
     p.add_argument("--json", action="store_true", help="print JSON")
+    # Error messages may quote a column name or a file name in any script: never fail to print them.
+    _reconfigure(sys.stderr, errors="backslashreplace")
     a = p.parse_args(argv)
 
     if a.csv is not None:
@@ -107,6 +129,7 @@ def main(argv=None):
         r = check(a.ingredients or "")
         name = None
 
+    _utf8(sys.stdout)
     if a.json:
         print(json.dumps(r.to_dict(a.lang), ensure_ascii=False, indent=2))
         return

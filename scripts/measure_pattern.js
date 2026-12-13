@@ -3,8 +3,9 @@
 const { readFileSync } = require('node:fs');
 const { performance } = require('node:perf_hooks');
 
-const [pattern, ignoreCase, texts] = JSON.parse(readFileSync(0, 'utf8'));
-const rx = new RegExp(pattern, ignoreCase ? 'gi' : 'g');
+const [pattern, texts] = JSON.parse(readFileSync(0, 'utf8'));
+// The flags of js/engine.js: the text is lower-cased before matching, so no "i".
+const rx = new RegExp(pattern, 'g');
 
 function scan(text) {
   const start = performance.now();
