@@ -2662,6 +2662,46 @@
   "expect": "doubtful"
  },
  {
+  "name": "AR real product 6191416500216: منظم الحموضة",
+  "ingredients": "سكر، ماء، منظم الحموضة (330 INS)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR chickpea flour (8018699022878)",
+  "ingredients": "دقيق الحمص 33%، ملح",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR acidity corrector معدل الحموضة in a jam",
+  "ingredients": "فراولة، سكر، معدل الحموضة",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR beef stays doubtful",
+  "ingredients": "لحم البقر، ملح",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR the meat stays doubtful",
+  "ingredients": "اللحم، ملح",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR chicken meat stays doubtful",
+  "ingredients": "لحم الدجاج، ملح",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR with meat stays doubtful",
+  "ingredients": "أرز بلحم، ملح",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR and the meat stays doubtful",
+  "ingredients": "خضار واللحم، ملح",
+  "expect": "doubtful"
+ },
+ {
   "name": "No false hit on a longer number",
   "ingredients": "lot L47123, E1471, E 4711",
   "expect": "no_forbidden"
