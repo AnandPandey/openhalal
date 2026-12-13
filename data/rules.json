@@ -176,7 +176,43 @@
         "fr": "Arôme de viande : en général sans viande, mais il peut en contenir.",
         "so": "Dhadhan hilib: inta badan waa hilib la'aan, laakiin waxaa laga yaabaa inuu wax hilib ah ku jiro."
       }
+    },
+  {
+    "id": "pork-zh",
+    "level": "haram",
+    "pattern": "猪肉|豬肉|猪油|豬油",
+    "explanation": {
+      "en": "Pork or lard of Chinese origin.",
+      "zh": "猪肉或猪油的中文来源。"
     }
+  },
+  {
+    "id": "alcohol-zh",
+    "level": "doubtful",
+    "pattern": "酒精",
+    "explanation": {
+      "en": "Alcohol (ethanol) of unstated origin.",
+      "zh": "未注明来源的酒精（乙醇）。"
+    }
+  },
+  {
+    "id": "gelatin-zh",
+    "level": "doubtful",
+    "pattern": "明胆|明膠|明胶",
+    "explanation": {
+      "en": "Gelatin of unstated origin.",
+      "zh": "未注明来源的胶原蛋白。"
+    }
+  },
+  {
+    "id": "alcoholic-drink-zh",
+    "level": "haram",
+    "pattern": "葡萄酒|啤酒|料酒",
+    "explanation": {
+      "en": "Contains an alcoholic drink (Chinese: wine, beer, cooking wine).",
+      "zh": "含有酒精饮料（中文：葡萄酒、啤酒、料酒）。"
+    }
+  }
   ],
   "exceptions": [
     {
@@ -209,13 +245,13 @@
       "pattern": "\\b(?:no|without|sans|ohne|zonder|geen|sin|senza)\\s+(?:added\\s+)?(?:pork|pig|lard|alcohol|alcool|alkohol|gelatine?|gelatina|porc|schwein\\w*|varken\\w*|animal fat|meat|viande|fleisch|carne)\\b|\\b(?:pork|pig|alcohol|alkohol|gelatine?|meat|lard)[- ](?:free|frei\\w*)\\b",
       "why": "\"no pork\", \"sans viande\", \"alcohol-free\"…"
     },
-    {
-      "id": "negation-tr",
+{
+    "id": "negation-tr",
       "pattern": "\\b(?:domuz|alkol)\\w*(?: \\w+)? (?:icermez|icermemektedir|yoktur|bulunmaz|bulunmamaktadir)\\b",
       "why": "Turkish \"contains no pork / alcohol\"."
     },
-    {
-      "id": "negation-ps",
+  {
+    "id": "negation-ps",
       "pattern": "(?:خوګه?|خنزیره?|خنځیره?)(?:\\s+\\S+){0,3}\\s+(?:نه لري|نشته|پرته)",
       "why": "Pashto \"contains no pork\" (negation follows the noun phrase, as in Turkish)."
     },
