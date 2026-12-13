@@ -60,7 +60,7 @@
     {
       "id": "alcoholic-drink",
       "level": "haram",
-      "pattern": "\\b(vin|wine|wein|wijn|sarap|vino|biere|beer|bier|bira|cerveza|birra|rhum|rum|whisky|whiskey|vodka|cognac|armagnac|calvados|kirsch|liqueur|likor|likeur|licor|liquore|brandy|weinbrand|branntwein|jenever|porto|marsala|sherry|sake|champagne|sekt|cidre|hard cider|spiritueux|grand marnier|amaretto|eau-de-vie|raki|khamr[io]\\w*)\\b|와인|맛술",
+      "pattern": "\\b(vin|wine|wein|wijn|sarap|vino|biere|beer|bier|bira|cerveza|birra|rhum|rum|whisky|whiskey|vodka|cognac|armagnac|calvados|kirsch|liqueur|likor|likeur|licor|liquore|brandy|weinbrand|branntwein|jenever|porto|marsala|sherry|sake|champagne|sekt|cidre|hard cider|spiritueux|grand marnier|amaretto|eau-de-vie|raki|khamr[io]\\w*)\\b|와인|맛술|(?<![가-힣])(?:청주|맥주|소주|미림)(?![가-힣])",
       "explanation": {
         "en": "Contains an alcoholic drink (wine, beer, spirits…) used as an ingredient: forbidden by consensus.",
         "fr": "Contient une boisson alcoolisée (vin, bière, alcool fort…) utilisée comme ingrédient : interdit par consensus.",
@@ -196,8 +196,13 @@
     },
     {
       "id": "plant-butter",
-      "pattern": "\\b(coconut|kokos|cocoa|cacao|kakao|shea|peanut|nut|vegetable|plant|soy|soja) (butter|cream|milk|fat)\\b|돼지감자",
+      "pattern": "\\b(coconut|kokos|cocoa|cacao|kakao|shea|peanut|nut|vegetable|plant|soy|soja) (butter|cream|milk|fat)\\b",
       "why": "Plant fats are not animal fat."
+    },
+    {
+      "id": "jerusalem-artichoke",
+      "pattern": "돼지감자",
+      "why": "Jerusalem artichoke (돼지감자) is a plant; the 돼지 in its name is not pork."
     },
     {
       "id": "negation-statement",
