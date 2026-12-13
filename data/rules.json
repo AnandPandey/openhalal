@@ -228,8 +228,8 @@
       "level": "haram",
       "pattern": "猪肉|豬肉|猪油|豬油",
       "explanation": {
-        "en": "Pork or lard of Chinese origin.",
-        "zh": "猪肉或猪油的中文来源。"
+        "en": "Contains pork or lard (Chinese label).",
+        "zh": "含有猪肉或猪油。"
       }
     },
     {
@@ -244,16 +244,16 @@
     {
       "id": "gelatin-zh",
       "level": "doubtful",
-      "pattern": "明胆|明膠|明胶",
+      "pattern": "明膠|明胶",
       "explanation": {
         "en": "Gelatin of unstated origin.",
-        "zh": "未注明来源的胶原蛋白。"
+        "zh": "未注明来源的明胶。"
       }
     },
     {
       "id": "alcoholic-drink-zh",
       "level": "haram",
-      "pattern": "葡萄酒|啤酒|料酒",
+      "pattern": "葡萄酒|啤酒|料酒(?!精)",
       "explanation": {
         "en": "Contains an alcoholic drink (Chinese: wine, beer, cooking wine).",
         "zh": "含有酒精饮料（中文：葡萄酒、啤酒、料酒）。"
@@ -263,7 +263,7 @@
   "exceptions": [
     {
       "id": "vinegar",
-      "pattern": "vinaigre (?:de vin|de cidre|balsamique)|(?:red wine|white wine|wine|cider) vinegar|weinessig|branntweinessig|wijnazijn|vinagre de vino|aceto (di vino|balsamico)|sarap sirkesi|uzum sirkesi|와인 ?식초|포도 ?식초",
+      "pattern": "vinaigre (?:de vin|de cidre|balsamique)|(?:red wine|white wine|wine|cider) vinegar|weinessig|branntweinessig|wijnazijn|vinagre de vino|aceto (di vino|balsamico)|sarap sirkesi|uzum sirkesi|葡萄酒醋|와인 ?식초|포도 ?식초",
       "why": "Vinegar made from wine is permitted by most scholars once the alcohol has turned into acid."
     },
     {
@@ -273,7 +273,7 @@
     },
     {
       "id": "alcohol-free",
-      "pattern": "sans (alcool|gelatine|porc)|alcohol[- ]free|non[- ]alcoholic|alkoholfrei|alcoholvrij|alkolsuz|sin alcohol|senza alcol|sugar alcohols?|zuckeralkohol|ノンアルコール|アルコールフリー|糖アルコール|당 ?알코올|당 ?알콜|무알코올|알코올 ?프리|알콜 ?프리|무알콜",
+      "pattern": "sans (alcool|gelatine|porc)|alcohol[- ]free|non[- ]alcoholic|alkoholfrei|alcoholvrij|alkolsuz|sin alcohol|senza alcol|sugar alcohols?|zuckeralkohol|(?:不含有?|不添加|无|無|没有|沒有)(?:添加)?(?:猪肉|豬肉|猪油|豬油|酒精|明胶|明膠)|ノンアルコール|アルコールフリー|糖アルコール|당 ?알코올|당 ?알콜|무알코올|알코올 ?프리|알콜 ?프리|무알콜",
       "why": "Negations and sugar alcohols (polyols such as maltitol) are not alcoholic drinks."
     },
     {
@@ -368,7 +368,7 @@
     },
     {
       "id": "yeast",
-      "pattern": "\\blevures? de biere\\b|\\blievito di birra\\b|\\bbrewer'?s yeast\\b|\\bbierhefe\\b|\\bbiergist\\b|\\blevadura de cerveza\\b|\\bbira mayasi\\b",
+      "pattern": "\\blevures? de biere\\b|\\blievito di birra\\b|\\bbrewer'?s yeast\\b|\\bbierhefe\\b|\\bbiergist\\b|\\blevadura de cerveza\\b|\\bbira mayasi\\b|啤酒酵母|啤酒花",
       "why": "Brewer's yeast (in Italian and Spanish, plain baker's yeast) contains no alcohol."
     }
   ],

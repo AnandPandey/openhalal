@@ -535,7 +535,7 @@
  },
  {
   "name": "PS without pork (oblique)",
-  "ingredients": "اجزاوې: اوړه، maalga. له خوګه پرته",
+  "ingredients": "اجزاوې: اوړه، مالګه. له خوګه پرته",
   "expect": "no_forbidden"
  },
  {
@@ -928,6 +928,36 @@
  {
   "name": "CN wine in ingredients",
   "ingredients": "葡萄酒, 水",
+  "expect": "haram"
+ },
+ {
+  "name": "CN wine vinegar is not wine",
+  "ingredients": "葡萄酒醋, 盐, 糖",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "CN contains no pork or alcohol",
+  "ingredients": "面粉, 盐。不含猪肉, 不含有酒精",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "CN hops and brewer's yeast are not beer",
+  "ingredients": "啤酒花提取物, 啤酒酵母, 水",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "CN no pork, then lard as a real ingredient",
+  "ingredients": "不含猪肉，猪油",
+  "expect": "haram"
+ },
+ {
+  "name": "CN no alcohol, then pork as a real ingredient",
+  "ingredients": "面粉, 不含酒精, 猪肉",
+  "expect": "haram"
+ },
+ {
+  "name": "CN boneless pork is still pork",
+  "ingredients": "无骨猪肉, 盐",
   "expect": "haram"
  }
 ]

@@ -14,6 +14,7 @@
 - Microbial, vegetable and non-animal rennet (*mikrobielles Lab*, *présure microbienne*, *cuajo microbiano*…) is no longer doubtful, unless animal or calf rennet is named in the same phrase, thanks to @Furox-Art (#59).
 - German compounds ending in wein, bier or schinken (Rotwein, Weizenbier, Kochschinken...) are now found, and kein/keine/keinen count as a negation like ohne (issue #61); poultry, veal, lamb and beef hams (Geflügelschinken, Kalbsschinken, Putenbrustschinken...) stay doubtful, not pork, thanks to @allbelab (#63).
 - Arabic "contains no pork", "alcohol-free" and "without" statements (*لا يحتوي على*, *خالي من*, *بدون*) are no longer read as ingredients; the negation only covers its own clause, so the next ingredient is still checked; halal beef gelatin (*جيلاتين بقري حلال*) is recognised, thanks to @elsayedelmandoh (#64).
+- Chinese words, simplified and traditional: pork and lard (*猪肉*, *猪油*), alcohol (*酒精*), gelatin (*明胶*), wine, beer and cooking wine (*葡萄酒*, *啤酒*, *料酒*), with exceptions for wine vinegar, hops, brewer's yeast and "contains no" statements (*不含*, *无*), thanks to @flaviomartil (#65).
 
 ## 0.3.2
 
