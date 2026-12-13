@@ -5,6 +5,7 @@
 - Finnish: *liivate* (gelatin), *juoksute* (rennet), *karmiini* (E120) and *mono- ja diglyseridit* are found; *mikrobiologinen juoksute* and plant (*kasviperäinen*) mono- and diglycerides stay clean (issue #97), thanks to @5UM-4N (#98).
 - Arabic: لحم (meat) only matches at the start of a word, so acidity regulators (منظم الحموضة) and chickpea flour (دقيق الحمص) are no longer doubtful (issue #90), thanks to @MentalOfCrow (#99). The prefixes ال، و، ب، ف، ك، ل (اللحم، بلحم، للحم، فاللحم…) still count as meat.
 - Arabic: glucose syrup spelled شراب الجليكوز، شراب غليكوز or with the Persian kaf, and hazelnut, maltitol and sorbitol syrups are no longer read as an alcoholic drink; a fermented one (المخمر) still is (issue #88), thanks to @MentalOfCrow (#100).
+- Dutch *spekjes* (bacon bits) is pork; Italian *salsiccia* and French *boudin blanc* are meat (doubtful). Reported by @allbelab in #61.
 
 ## 0.4.1
 

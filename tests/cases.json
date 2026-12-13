@@ -3086,5 +3086,30 @@
   "name": "AR soldered (ملحم) is not meat",
   "ingredients": "ملحم",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "NL spekjes (bacon bits) are pork, reported in #61",
+  "ingredients": "kipfilet, spekjes, ui",
+  "expect": "haram"
+ },
+ {
+  "name": "NL chicken spekjes stay doubtful, not haram",
+  "ingredients": "kipspekjes",
+  "expect": "doubtful"
+ },
+ {
+  "name": "IT salsiccia is meat, reported in #61",
+  "ingredients": "salsiccia, sale, pepe",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR boudin blanc is meat, reported in #61",
+  "ingredients": "boudin blanc, lait, oeufs",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR boudin noir stays haram (blood)",
+  "ingredients": "boudin noir, oignons",
+  "expect": "haram"
  }
 ]
