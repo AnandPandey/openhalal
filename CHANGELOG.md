@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- English *beer yeast* is brewer's yeast and no longer reads as beer; beer itself, *beer batter* and *beer, yeast* as two ingredients stay haram (issue #102), thanks to @Dani-Google (#106).
+
 ## 0.4.2
 
 - Finnish: *liivate* (gelatin), *juoksute* (rennet), *karmiini* (E120) and *mono- ja diglyseridit* are found; *mikrobiologinen juoksute* and plant (*kasviperäinen*) mono- and diglycerides stay clean (issue #97), thanks to @5UM-4N (#98).

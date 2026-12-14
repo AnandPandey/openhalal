@@ -168,6 +168,7 @@ Thank you to everyone who improved OpenHalal:
 - [@suirindo](https://github.com/suirindo): offline CSV catalogue screening in the Python CLI (#66)
 - [@5UM-4N](https://github.com/5UM-4N): Finnish gelatin, rennet, carmine and mono-/diglycerides (#98)
 - [@MentalOfCrow](https://github.com/MentalOfCrow): Arabic meat word boundary (#99); Arabic glucose, hazelnut, maltitol and sorbitol syrups (#100)
+- [@Dani-Google](https://github.com/Dani-Google): English *beer yeast* is brewer's yeast, not beer (#106)
 
 Your name goes here with your first merged pull request.
 
