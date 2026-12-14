@@ -21,12 +21,21 @@ def inputs():
         "long word": "gelatin" + "a" * 16_384,
         "repeated separators": "vegan" + "-" * 16_384 + "sugar",
         "100 kB list": (ingredients * (100_000 // len(ingredients) + 1))[:100_000],
+        # Short words are slower than a real list for patterns with many alternatives: every word start
+        # is a candidate ("s s s ..." costs alcoholic-drink about 1.7 times the 100 kB list).
+        "one-letter words": "s " * 50_000,
+        "other one-letter words": "m " * 50_000,
+        "two-letter words": ("az " * 33_334)[:100_000],
+        # Every "vegan" starts a vegan-imitation attempt that checks up to three following words for
+        # alcohol: a repeated claim is its worst case (the first guard took 130 ms on "vegan-" in Python).
+        "repeated claim and hyphen": ("vegan-" * 16_667)[:100_000],
+        "repeated claim and space": ("vegan " * 16_667)[:100_000],
     }
 
 
-def measure_python(pattern, ignore_case, texts):
+def measure_python(pattern, texts):
     # Compile as python/openhalal does: ASCII classes, no IGNORECASE (the text is lower-cased
-    # first). ignore_case is only used by the JavaScript worker, which matches with "gi" like js/engine.js.
+    # first). The JavaScript worker compiles with "g" like js/engine.js.
     rx = re.compile(pattern, re.ASCII)
 
     def scan(text):
@@ -46,8 +55,7 @@ def patterns():
     for collection in PATTERN_COLLECTIONS:
         for index, entry in enumerate(rules[collection]):
             name = f"{collection}[{index}] {entry.get('id', '')}".strip()
-            # Both engines match flavourings case-sensitively after normalization.
-            yield name, entry["pattern"], collection != "flavourings"
+            yield name, entry["pattern"]
 
 
 def main():
@@ -62,8 +70,8 @@ def main():
     failed = False
     for engine, command in commands.items():
         timings = {}
-        for name, pattern, ignore_case in entries:
-            payload = json.dumps([pattern, ignore_case, list(cases.values())])
+        for name, pattern in entries:
+            payload = json.dumps([pattern, list(cases.values())])
             try:
                 result = subprocess.run(
                     command, input=payload, text=True, capture_output=True,

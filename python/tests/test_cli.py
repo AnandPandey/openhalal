@@ -1,5 +1,8 @@
 import csv
 import io
+import os
+import subprocess
+import sys
 from pathlib import Path
 
 import pytest
@@ -8,6 +11,21 @@ from openhalal.__main__ import main
 
 
 BOM_CATALOGUE = Path(__file__).with_name("catalogue_bom.csv")
+PACKAGE_ROOT = Path(__file__).resolve().parents[1]
+
+
+def run_redirected(args, tmp_path):
+    """Run the CLI in a new process with stdout redirected to a file, as `openhalal ... > out` does.
+
+    PYTHONIOENCODING=cp1252 gives stdout the encoding a redirected stdout has on Windows, on every platform.
+    """
+    env = {k: v for k, v in os.environ.items() if k not in ("PYTHONUTF8", "PYTHONIOENCODING", "PYTHONPATH")}
+    env.update(PYTHONIOENCODING="cp1252", PYTHONPATH=str(PACKAGE_ROOT))
+    out = tmp_path / "out.txt"
+    with out.open("wb") as stdout:
+        process = subprocess.run([sys.executable, "-m", "openhalal", *args], stdout=stdout, stderr=subprocess.PIPE,
+                                 env=env, cwd=tmp_path, timeout=60)
+    return process, out.read_bytes()
 
 
 def test_csv_verdicts_and_original_columns(tmp_path, capsys):
@@ -92,3 +110,53 @@ def test_csv_preserves_embedded_carriage_return_and_newline(tmp_path, capsys):
     rows = list(csv.DictReader(io.StringIO(capsys.readouterr().out, newline="")))
     assert len(rows) == 1
     assert rows[0]["product"] == "line1\rline2\nline3"
+
+
+def test_csv_to_redirected_stdout_has_one_line_break_per_row(tmp_path):
+    # csv.writer already ends rows with CRLF: a stdout that translates newlines wrote CR CR LF on Windows,
+    # which spreadsheets and csv readers show as a blank row after every row.
+    source = tmp_path / "simple.csv"
+    source.write_bytes(b'ingredients\r\n"lard, sugar"\r\n"water, salt"\r\n')
+    process, data = run_redirected(["--csv", str(source)], tmp_path)
+    assert process.returncode == 0, process.stderr
+    assert b"\r\r\n" not in data
+    assert data == b'ingredients,verdict,found,rules\r\n"lard, sugar",haram,lard,pork\r\n"water, salt",no_forbidden,,\r\n'
+
+
+def test_csv_to_redirected_stdout_keeps_line_breaks_inside_fields(tmp_path):
+    source = tmp_path / "multiline.csv"
+    source.write_bytes(b'product,ingredients\n"line1\nline2",salt\n')
+    process, data = run_redirected(["--csv", str(source)], tmp_path)
+    assert process.returncode == 0, process.stderr
+    assert b'"line1\nline2"' in data
+    rows = list(csv.DictReader(io.StringIO(data.decode("utf-8"), newline="")))
+    assert rows[0]["product"] == "line1\nline2"
+
+
+def test_csv_to_redirected_stdout_writes_any_script_in_utf8(tmp_path):
+    source = tmp_path / "arabic.csv"
+    source.write_text("ingredients\nلحم خنزير، سكر\n\"свинина, сахар\"\n", encoding="utf-8")
+    process, data = run_redirected(["--csv", str(source)], tmp_path)
+    assert process.returncode == 0, process.stderr
+    rows = list(csv.DictReader(io.StringIO(data.decode("utf-8"), newline="")))
+    assert [row["ingredients"] for row in rows] == ["لحم خنزير، سكر", "свинина, сахар"]
+    assert [row["verdict"] for row in rows] == ["haram", "haram"]
+
+
+@pytest.mark.parametrize("json_output", [False, True])
+def test_single_list_to_redirected_stdout_writes_any_script_in_utf8(tmp_path, json_output):
+    process, data = run_redirected(["لحم خنزير", *(["--json"] if json_output else [])], tmp_path)
+    assert process.returncode == 0, process.stderr
+    text = data.decode("utf-8")
+    assert "خنزير" in text
+    assert ('"verdict": "haram"' if json_output else "HARAM") in text
+
+
+def test_error_message_in_any_script_is_printed(tmp_path):
+    source = tmp_path / "products.csv"
+    source.write_text("ingredients\nsalt\n", encoding="utf-8")
+    process, data = run_redirected(["--csv", str(source), "--column", "مكونات"], tmp_path)
+    assert process.returncode == 2
+    assert data == b""
+    assert b"missing column" in process.stderr
+    assert b"Traceback" not in process.stderr
