@@ -5990,4 +5990,30 @@
   "ingredients": "beer batter (wheat flour, beer)",
   "expect": "haram"
  }
+,
+ {
+  "name": "AR plant then animal after INS 471 in the same parenthesis (review 2026-12-14)",
+  "ingredients": "مستحلب (جليسريدات أحادية وثنائية من مصدر نباتي (INS 471)، ومن مصدر حيواني)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR plant then animal after the E-number group (review 2026-12-14)",
+  "ingredients": "مستحلب: جليسريدات أحادية وثنائية (نباتية) (e471) من مصدر حیوانی",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR plant and animal in the same parenthesis, comma inside (review 2026-12-14)",
+  "ingredients": "مستحلب: جليسريدات أحادية وثنائية (نباتية، حيوانية)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR animal origin inside the name, plant after (review 2026-12-14)",
+  "ingredients": "جليسريدات أحادية (حيوانية) وثنائية (نباتية)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR transliterated mono diglyceride without و (review 2026-12-14)",
+  "ingredients": "مونو داي جليسريد",
+  "expect": "doubtful"
+ }
 ]
