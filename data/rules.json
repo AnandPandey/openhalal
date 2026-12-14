@@ -971,7 +971,7 @@
     },
     {
       "id": "yeast",
-      "pattern": "\\blevures? de biere\\b|\\blievito di birra\\b|\\bbrewer'?s yeast\\b|\\bbierhefe\\b|\\bbiergist\\b|\\blevadura de cerveza\\b|\\bbira mayasi\\b|\\blevadura de cerveja\\b|啤酒酵母|啤酒花(?=$|[、,;:()\\[\\]\\s。/.]|提取|萃取|浸膏|颗粒|顆粒|粉|精油|油|苦|酸|素|制品|製品)|ビール酵母|맥주 ?효모|خميرة\\s+(?:ال)?بير[ةه]",
+      "pattern": "\\blevures? de biere\\b|\\blievito di birra\\b|\\bbrewer'?s yeast\\b|\\bbeer yeast\\b|\\bbierhefe\\b|\\bbiergist\\b|\\blevadura de cerveza\\b|\\bbira mayasi\\b|\\blevadura de cerveja\\b|啤酒酵母|啤酒花(?=$|[、,;:()\\[\\]\\s。/.]|提取|萃取|浸膏|颗粒|顆粒|粉|精油|油|苦|酸|素|制品|製品)|ビール酵母|맥주 ?효모|خميرة\\s+(?:ال)?بير[ةه]",
       "why": "Brewer's yeast (in Italian and Spanish, plain baker's yeast) contains no alcohol."
     }
   ],
