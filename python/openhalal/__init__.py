@@ -58,6 +58,12 @@ _MARKERS = [(re.compile(r"^arome_(?:alcool|viande)_(\w+)$"), r"\1 flavouring"), 
             (re.compile(r"^(root|birch|ginger)_beer$"), r"\1 beer"), (re.compile(r"^(malz|ingwer|gember)_bier$"), r"\1bier")]
 _LABELS = set(RULES["halal_labels"])
 _GELATIN_WORD = re.compile("gelatin|j[ae]latii?n|جيلاتين|젤라틴|جیلاتین")
+# An emulsifier the ingredient list itself names (E471, E 472e, INS 471, or "mono- and diglycerides" for E471)
+# is judged from the list, where the label may say it is of plant origin. The Open Food Facts additive and
+# ingredient tags with the same code would otherwise flag it again, so they are not added. The JavaScript
+# engine uses the same two patterns.
+_NAMED_CODE = re.compile(r"(?<![a-z0-9])(?:e|ins(?: no\.?)?)[ .\-–]{0,2}(472[a-f]|47[1-7]|48[1-3]|49[1-5]|57[02])(?![0-9a-z])")
+_NAMED_E471 = re.compile(r"mono[- ]{0,2}(?:[a-z&]+ ?)?di-?gl[iy][cs]eri")
 
 
 @dataclass(frozen=True)
@@ -199,6 +205,18 @@ def _tidy(reasons: list[Reason]) -> list[Reason]:
     return [r for r in reasons if id(r) in keep]
 
 
+def _named_codes(ingredients: str) -> set:
+    text = normalize(ingredients)
+    named = {"e" + c for c in _NAMED_CODE.findall(text)}
+    if _NAMED_E471.search(text):
+        named.add("e471")
+    return named
+
+
+def _tag_code(tag) -> str:
+    return str(tag).split(":", 1)[-1].strip().lower()
+
+
 def check(ingredients: str = "", labels=(), additives=(), tags=()) -> Result:
     """Screen one product.
 
@@ -207,6 +225,10 @@ def check(ingredients: str = "", labels=(), additives=(), tags=()) -> Result:
     additives: additive tags, e.g. ["en:e471"].
     tags: Open Food Facts normalized ingredient tags, e.g. ["en:pork-gelatin"].
     """
+    named = _named_codes(ingredients or "")
+    if named:
+        additives = [a for a in additives if _tag_code(a) not in named]
+        tags = [t for t in tags if _tag_code(t) not in named]
     reasons = _search(ingredients or "", list(additives))
     if tags:
         t = ", ".join(x.split(":", 1)[-1].replace("-", " ") for x in tags)

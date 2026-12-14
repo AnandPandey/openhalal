@@ -123,7 +123,26 @@
       return reasons.filter((r) => !reasons.some((o) => o !== r && o.level === r.level && o.found.length > r.found.length && o.found.includes(r.found)));
     }
 
+    // An emulsifier the ingredient list itself names (E471, E 472e, INS 471, or "mono- and diglycerides" for E471)
+    // is judged from the list, where the label may say it is of plant origin. The Open Food Facts additive and
+    // ingredient tags with the same code would otherwise flag it again, so they are not added. The Python
+    // engine uses the same two patterns.
+    const NAMED_CODE = /(?<![a-z0-9])(?:e|ins(?: no\.?)?)[ .\-–]{0,2}(472[a-f]|47[1-7]|48[1-3]|49[1-5]|57[02])(?![0-9a-z])/g;
+    const NAMED_E471 = /mono[- ]{0,2}(?:[a-z&]+ ?)?di-?gl[iy][cs]eri/;
+    function namedCodes(ingredients) {
+      const text = normalize(ingredients);
+      const named = new Set([...text.matchAll(NAMED_CODE)].map((m) => 'e' + m[1]));
+      if (NAMED_E471.test(text)) named.add('e471');
+      return named;
+    }
+    const tagCode = (tag) => { const s = String(tag); return s.slice(s.indexOf(':') + 1).trim().toLowerCase(); };
+
     function check(ingredients = '', { labels: lbl = [], additives = [], tags = [] } = {}) {
+      const named = namedCodes(ingredients || '');
+      if (named.size) {
+        additives = additives.filter((a) => !named.has(tagCode(a)));
+        tags = tags.filter((t) => !named.has(tagCode(t)));
+      }
       const reasons = search(ingredients || '', additives);
       if (tags.length) {
         const t = tags.map((x) => (x.includes(':') ? x.slice(x.indexOf(':') + 1) : x).replace(/-/g, ' ')).join(', ');
