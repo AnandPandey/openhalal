@@ -26,6 +26,10 @@ def inputs():
         "one-letter words": "s " * 50_000,
         "other one-letter words": "m " * 50_000,
         "two-letter words": ("az " * 33_334)[:100_000],
+        # Every "vegan" starts a vegan-imitation attempt that checks up to three following words for
+        # alcohol: a repeated claim is its worst case (the first guard took 130 ms on "vegan-" in Python).
+        "repeated claim and hyphen": ("vegan-" * 16_667)[:100_000],
+        "repeated claim and space": ("vegan " * 16_667)[:100_000],
     }
 
 

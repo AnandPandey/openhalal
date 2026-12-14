@@ -41,7 +41,8 @@ engines on the texts of `tests/cases.json`. A rewrite `replace` may only use a s
 With Node.js on your path, run `python scripts/audit_patterns.py` to check every
 pattern in both engines, compiled with the flags each engine uses. It scans a long
 word, repeated separators, a 100 kB ingredient list and 100 kB runs of one- and
-two-letter words (the slowest shape for patterns with many alternatives). Each pattern must finish each input in 100 ms or less (median
+two-letter words (the slowest shape for patterns with many alternatives) and of a repeated
+"vegan" claim. Each pattern must finish each input in 100 ms or less (median
 of three scans). A separate three-second timeout stops a stuck worker. CI runs
 the same check with Python 3.13 and Node.js 22.
 

@@ -3211,5 +3211,150 @@
   "name": "DE modifier letter capital S before Salz stays clean (audit)",
   "ingredients": "꟱alz, Zucker",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "EN vegan blood sausage keeps the blood (red team)",
+  "ingredients": "vegan blood sausage",
+  "expect": "haram"
+ },
+ {
+  "name": "EN vegan gammon ham keeps the gammon (red team)",
+  "ingredients": "vegan gammon ham",
+  "expect": "haram"
+ },
+ {
+  "name": "EN vegan prosciutto ham keeps the prosciutto (red team)",
+  "ingredients": "vegan prosciutto ham",
+  "expect": "haram"
+ },
+ {
+  "name": "EN vegan pancetta sausage keeps the pancetta (red team)",
+  "ingredients": "vegan pancetta sausage",
+  "expect": "haram"
+ },
+ {
+  "name": "EN vegan wild boar sausage keeps the boar (red team)",
+  "ingredients": "vegan wild boar sausage",
+  "expect": "haram"
+ },
+ {
+  "name": "DE vegan schmalz wurst keeps the schmalz (red team)",
+  "ingredients": "vegan schmalz wurst",
+  "expect": "haram"
+ },
+ {
+  "name": "EN vegan smoky-pork ham keeps the pork inside a hyphenated word (red team)",
+  "ingredients": "vegan smoky-pork ham",
+  "expect": "haram"
+ },
+ {
+  "name": "EN vegan suet sausage keeps the suet doubt (red team)",
+  "ingredients": "vegan suet sausage",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN vegan tallow-fried chicken keeps the tallow doubt (red team)",
+  "ingredients": "vegan tallow-fried chicken",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN vegan e471 chicken keeps the E471 doubt (red team)",
+  "ingredients": "vegan e471 chicken",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN vegan e-120 sausage keeps the E120 doubt (red team)",
+  "ingredients": "vegan e-120 sausage",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN vegan duck sausage keeps the duck doubt (red team)",
+  "ingredients": "vegan duck sausage",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN vegan guinness sausage keeps the beer (red team)",
+  "ingredients": "vegan guinness sausage",
+  "expect": "haram"
+ },
+ {
+  "name": "DE vegan Weissbier Wurst keeps the beer (red team)",
+  "ingredients": "vegan Weißbier Wurst",
+  "expect": "haram"
+ },
+ {
+  "name": "DE vegane Rotwein-Salami keeps the wine (red team)",
+  "ingredients": "Vegane Rotwein-Salami (Erbsen)",
+  "expect": "haram"
+ },
+ {
+  "name": "DE vegane Gluehwein Wurst keeps the wine (red team)",
+  "ingredients": "vegane Glühwein Wurst",
+  "expect": "haram"
+ },
+ {
+  "name": "DE vegane Blutwurst is not erased as an imitation (red team)",
+  "ingredients": "vegane Blutwurst (Rote Bete)",
+  "expect": "haram"
+ },
+ {
+  "name": "DE vegane Likoerwurst is not erased as an imitation (red team)",
+  "ingredients": "vegane Likörwurst",
+  "expect": "haram"
+ },
+ {
+  "name": "EN not vegan ham is not a vegan claim (red team)",
+  "ingredients": "not vegan ham",
+  "expect": "haram"
+ },
+ {
+  "name": "DE nicht vegane Salami is not a vegan claim (red team)",
+  "ingredients": "nicht vegane Salami",
+  "expect": "haram"
+ },
+ {
+  "name": "DE vegane Haehnchen-Nuggets stay an imitation (red team)",
+  "ingredients": "Vegane Hähnchen-Nuggets (Sojaprotein)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE vegane Gefluegel-Wurst stays an imitation (red team)",
+  "ingredients": "Vegane Geflügel-Wurst (Erbsen)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN vegan bacon-style rashers stay an imitation (red team)",
+  "ingredients": "vegan bacon-style rashers (soy)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN vegan smoked ham slices stay an imitation (red team)",
+  "ingredients": "vegan smoked ham slices (wheat gluten)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE vegane Bratwurst stays an imitation (red team)",
+  "ingredients": "vegane Bratwurst (Erbsenprotein)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN vegan honey-glazed ham stays an imitation (red team)",
+  "ingredients": "vegan honey-glazed ham",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR modifier letter capital C (U+A7F2, Unicode 14) before ochon reads as c (red team)",
+  "ingredients": "Sucre, ꟲochon",
+  "expect": "haram"
+ },
+ {
+  "name": "RU Cyrillic modifier letters (U+1E030 block, Unicode 15) read as Cyrillic (red team)",
+  "ingredients": "Сахар, 𞀿𞀰𞀺𞀼",
+  "expect": "haram"
+ },
+ {
+  "name": "FR modifier letter capital C before ouscous stays clean (red team)",
+  "ingredients": "ꟲouscous, sel",
+  "expect": "no_forbidden"
  }
 ]
