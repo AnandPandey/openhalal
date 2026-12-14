@@ -52,6 +52,20 @@ the same check with Python 3.13 and Node.js 22.
 - No runtime dependencies, no network calls in the engine.
 - Keep `rules.json` the single source of truth. `npm test` copies it into the JS package; CI copies it into the web demo.
 
+## Using AI tools
+
+You may use AI coding assistants, with three conditions:
+
+1. **You understand and stand behind every line.** You can explain in the pull request why each word or pattern is right, and you checked it against a real label, a dictionary or a certifier, not only against the assistant's answer.
+2. **You ran the tests yourself** (`python -m pytest`, `npm test`) and say so in the pull request.
+3. **No bulk or automated pull requests.** One person, one claimed issue, one focused pull request at a time. Pull requests opened in bulk by a bot or an agent without a human claiming the issue first are closed.
+
+Language knowledge matters more than tooling here: a wrong "no forbidden ingredient" misleads people about what they eat.
+
+## Winter of Code Social 2026
+
+OpenHalal takes part in [Winter of Code Social](https://woc.codesocial.tech). If you contribute through WOCS, register on their site, claim an issue by commenting on it, and mention WOCS in your pull request. The maintainers add the `wocs` label and a difficulty label (`level 1`, `level 2` or `level 3`) before merging; the level is decided by the maintainers and mentors, not by the size of the diff. Issues are never split or created just to earn points.
+
 ## Pull requests
 
 Small and focused is best: one language or one additive per pull request. Describe a real product it fixes. Be kind in reviews: people here follow different schools and certifiers, and the rules aim to report facts (“contains gelatin of unstated origin”), not to settle debates.
