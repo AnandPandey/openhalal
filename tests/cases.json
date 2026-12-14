@@ -3111,5 +3111,415 @@
   "name": "FR boudin noir stays haram (blood)",
   "ingredients": "boudin noir, oignons",
   "expect": "haram"
+ },
+ {
+  "name": "ZH alcohol strength followed by a long run of spaces stays fast and doubtful (audit)",
+  "ingredients": "酒精度                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        ",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA alcohol strength followed by a long run of spaces stays fast and doubtful (audit)",
+  "ingredients": "アルコール分                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        ",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH alcohol strength with a colon and >= is still haram (audit)",
+  "ingredients": "酒精度：≥ 5.0%vol",
+  "expect": "haram"
+ },
+ {
+  "name": "KO alcohol strength in degrees (도) is haram (audit)",
+  "ingredients": "알코올 도수 16.9도",
+  "expect": "haram"
+ },
+ {
+  "name": "KO alcohol strength below 1 degree stays doubtful (audit)",
+  "ingredients": "알코올 도수 1도 미만",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA alcohol strength after a slash is haram (audit)",
+  "ingredients": "アルコール分／5%",
+  "expect": "haram"
+ },
+ {
+  "name": "JA sake before the additive slash is haram (audit)",
+  "ingredients": "しょうゆ、砂糖、酒／調味料（アミノ酸等）",
+  "expect": "haram"
+ },
+ {
+  "name": "JA sake inside a composite ingredient bracket is haram (audit)",
+  "ingredients": "たれ［しょうゆ、砂糖、酒］、鶏肉",
+  "expect": "haram"
+ },
+ {
+  "name": "JA tartaric acid before the additive slash stays clean (audit)",
+  "ingredients": "しょうゆ、砂糖、酒石酸／調味料",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "KO rice soju is haram (audit)",
+  "ingredients": "정제수, 쌀소주, 매실",
+  "expect": "haram"
+ },
+ {
+  "name": "KO cooking cheongju written as one word is haram (audit)",
+  "ingredients": "요리청주, 간장, 설탕",
+  "expect": "haram"
+ },
+ {
+  "name": "KO rice grown in the city of Cheongju stays clean (audit)",
+  "ingredients": "충북 청주산 쌀, 정제수",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA salami on a pizza is haram (audit)",
+  "ingredients": "ピザ生地、チーズ、サラミ、ピーマン／調味料（アミノ酸等）",
+  "expect": "haram"
+ },
+ {
+  "name": "JA pepperoni is haram (audit)",
+  "ingredients": "小麦粉、ペパロニ、チーズ",
+  "expect": "haram"
+ },
+ {
+  "name": "JA chicken salami is meat, not pork (audit)",
+  "ingredients": "チキンサラミ、チーズ",
+  "expect": "doubtful"
+ },
+ {
+  "name": "KO pepperoni is haram (audit)",
+  "ingredients": "페퍼로니, 치즈, 밀가루",
+  "expect": "haram"
+ },
+ {
+  "name": "KO jamon is haram (audit)",
+  "ingredients": "하몽, 멜론",
+  "expect": "haram"
+ },
+ {
+  "name": "ZH salami is haram (audit)",
+  "ingredients": "萨拉米、奶酪",
+  "expect": "haram"
+ },
+ {
+  "name": "JA grape wine (ぶどう酒) is haram (audit)",
+  "ingredients": "ぶどう酒、砂糖",
+  "expect": "haram"
+ },
+ {
+  "name": "JA dark rum is haram (audit)",
+  "ingredients": "ダークラム、レーズン",
+  "expect": "haram"
+ },
+ {
+  "name": "JA ginjo sake is haram (audit)",
+  "ingredients": "純米吟醸酒、米",
+  "expect": "haram"
+ },
+ {
+  "name": "ZH osmanthus liquor is haram (audit)",
+  "ingredients": "桂花酒",
+  "expect": "haram"
+ },
+ {
+  "name": "ZH fen baijiu is haram (audit)",
+  "ingredients": "汾酒",
+  "expect": "haram"
+ },
+ {
+  "name": "ZH sweet fermented rice (甜酒) is doubtful like 酒酿 (audit)",
+  "ingredients": "甜酒",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA rice koji amazake stays clean (audit)",
+  "ingredients": "甘酒（米、米こうじ）",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ZH Guangzhou Restaurant brand name is not a liquor (audit)",
+  "ingredients": "广州酒家月饼、莲蓉、白砂糖",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA mirin in katakana is haram (audit)",
+  "ingredients": "ミリン、しょうゆ",
+  "expect": "haram"
+ },
+ {
+  "name": "ZH gelatin transliterated 吉利丁 is doubtful (audit)",
+  "ingredients": "配料：水、白砂糖、吉利丁、果汁",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH meat floss is doubtful (audit)",
+  "ingredients": "配料：小麦粉、白砂糖、肉松、植物油",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH fish floss stays clean (audit)",
+  "ingredients": "鱼肉松、白砂糖",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ZH Yunnan ham is haram (audit)",
+  "ingredients": "配料：糯米粉、白砂糖、云腿、食用盐",
+  "expect": "haram"
+ },
+ {
+  "name": "ZH luncheon meat is doubtful (audit)",
+  "ingredients": "午餐肉、米饭",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH dried mango flesh stays clean (audit)",
+  "ingredients": "芒果肉干",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA beef tallow is doubtful (audit)",
+  "ingredients": "牛脂、たまねぎ、パン粉",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH hotpot beef tallow is doubtful (audit)",
+  "ingredients": "配料：牛油、辣椒、花椒、食用盐",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH avocado (牛油果) stays clean (audit)",
+  "ingredients": "牛油果、盐",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ZH chanterelle (鸡油菌) stays clean (audit)",
+  "ingredients": "鸡油菌、盐",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "KO beef tallow is doubtful (audit)",
+  "ingredients": "우지, 밀가루",
+  "expect": "doubtful"
+ },
+ {
+  "name": "KO vegetable oil (채소기름) stays clean (audit)",
+  "ingredients": "채소기름, 소금",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA chicken ham is meat (audit)",
+  "ingredients": "鶏ハム（鶏むね肉、食塩）",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA turkey bacon is meat (audit)",
+  "ingredients": "ターキーベーコン、食塩",
+  "expect": "doubtful"
+ },
+ {
+  "name": "KO turkey ham is meat (audit)",
+  "ingredients": "칠면조햄",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA eggs stay clean (audit)",
+  "ingredients": "鶏卵、砂糖",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA glycerin fatty acid ester (E471) is doubtful (audit)",
+  "ingredients": "乳化剤（グリセリン脂肪酸エステル）",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH mono- and diglycerides are doubtful (audit)",
+  "ingredients": "乳化剂(单,双甘油脂肪酸酯)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "KO glycerin fatty acid ester is doubtful (audit)",
+  "ingredients": "유화제(글리세린지방산에스테르)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA cochineal colouring is doubtful (audit)",
+  "ingredients": "着色料（コチニール）",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH cochineal red is doubtful (audit)",
+  "ingredients": "胭脂虫红、白砂糖",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH ponceau 4R (胭脂红) stays clean (audit)",
+  "ingredients": "胭脂红、柠檬黄",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA collagen peptide is doubtful (audit)",
+  "ingredients": "コラーゲンペプチド",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA rennet is doubtful (audit)",
+  "ingredients": "レンネット、生乳",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA microbial rennet stays clean (audit)",
+  "ingredients": "微生物レンネット、生乳",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ZH microbial and calf rennet stays doubtful (audit)",
+  "ingredients": "微生物凝乳酶、小牛凝乳酶",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH beer-cooked crab keeps its beer (audit)",
+  "ingredients": "啤酒花蟹",
+  "expect": "haram"
+ },
+ {
+  "name": "ZH hops extract stays clean (audit)",
+  "ingredients": "啤酒花提取物、麦芽",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ZH Sichuan blood curd (毛血旺) is haram (audit)",
+  "ingredients": "毛血旺",
+  "expect": "haram"
+ },
+ {
+  "name": "ZH blood orange juice stays clean (audit)",
+  "ingredients": "血橙汁",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "KO hemp seed is not ham (audit)",
+  "ingredients": "햄프씨드, 귀리, 아몬드",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "KO hemp seed next to real ham stays haram (audit)",
+  "ingredients": "햄프씨드, 햄",
+  "expect": "haram"
+ },
+ {
+  "name": "KO hamburg steak is meat, not ham (audit)",
+  "ingredients": "햄버그스테이크(소고기, 양파)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH pig's stomach mushroom stays clean (audit)",
+  "ingredients": "猪肚菇、金针菇、香菇",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ZH pig ear pastry stays clean (audit)",
+  "ingredients": "猪耳朵饼干（小麦粉、白砂糖）",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ZH braised pig ear stays haram (audit)",
+  "ingredients": "卤猪耳朵",
+  "expect": "haram"
+ },
+ {
+  "name": "ZH vegetarian ham stays clean (audit)",
+  "ingredients": "配料：素火腿（大豆蛋白、植物油）",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA 'pork is not used' is a negation (audit)",
+  "ingredients": "本品は豚肉を使用していません",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA 'only meat other than pork is not used' keeps the pork (audit)",
+  "ingredients": "豚肉以外の肉は使用していません",
+  "expect": "haram"
+ },
+ {
+  "name": "KO 'did not use pork' is a negation (audit)",
+  "ingredients": "돼지고기를 사용하지 않았습니다",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ZH 'contains no pork ingredient at all' is a negation (audit)",
+  "ingredients": "不含任何猪源成分",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ZH 'no alcohol added' is a negation (audit)",
+  "ingredients": "未添加酒精",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ZH 'zero additives' does not negate the pork floss (audit)",
+  "ingredients": "零添加猪肉松",
+  "expect": "haram"
+ },
+ {
+  "name": "KO no added pork gelatin is a negation (audit)",
+  "ingredients": "돼지고기 젤라틴 무첨가",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA fish gelatin is not doubtful (audit)",
+  "ingredients": "魚ゼラチン、砂糖",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ZH fish gelatin is not doubtful (audit)",
+  "ingredients": "鱼明胶、白砂糖",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "KO fish gelatin is not doubtful (audit)",
+  "ingredients": "어류젤라틴, 설탕",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA beef and fish gelatin keeps the beef gelatin doubtful (audit)",
+  "ingredients": "牛・魚ゼラチン",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH turkey bacon is meat, not pork (audit)",
+  "ingredients": "火鸡培根、鸡蛋",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH chicken char siu is meat, not pork (audit)",
+  "ingredients": "鸡肉叉烧",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH egg and bacon keeps the bacon haram (audit)",
+  "ingredients": "鸡蛋培根三明治",
+  "expect": "haram"
+ },
+ {
+  "name": "KO red wine vinegar is not wine (audit)",
+  "ingredients": "레드와인비네거, 올리브유",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA pork in hiragana is haram (audit)",
+  "ingredients": "ぶた肉、たまねぎ、しょうゆ",
+  "expect": "haram"
+ },
+ {
+  "name": "ZH northern lard (大油) is haram (audit)",
+  "ingredients": "大油、盐",
+  "expect": "haram"
+ },
+ {
+  "name": "JA butane stays clean (audit)",
+  "ingredients": "ブタン",
+  "expect": "no_forbidden"
  }
 ]
