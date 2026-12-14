@@ -3521,5 +3521,135 @@
   "name": "FR farine blutage is not blood (audit)",
   "ingredients": "farine de blé, blutage",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Wildschwein Essig is wild boar, not wine vinegar (audit red team)",
+  "ingredients": "Wildschwein Essig",
+  "expect": "haram"
+ },
+ {
+  "name": "NL everzwijn azijn is wild boar, not wine vinegar (audit red team)",
+  "ingredients": "everzwijn azijn",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Wildschwein gewürzt is not a mulled wine spice (audit red team)",
+  "ingredients": "Wildschwein gewürzt",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Rotwein gewürzt is spiced wine (audit red team)",
+  "ingredients": "Rotwein gewürzt",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Glühwein-Gewürzmischung is a spice mix (audit red team)",
+  "ingredients": "Glühwein-Gewürzmischung",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Speck aromatisiert is bacon, not a flavouring (audit red team)",
+  "ingredients": "Speck aromatisiert",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Entenschinkenspeck still holds Schinkenspeck (audit red team)",
+  "ingredients": "Entenschinkenspeck",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Rindsleberkäse is beef, doubtful (audit red team)",
+  "ingredients": "Rindsleberkäse",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Blutpfirsich is a peach (audit red team)",
+  "ingredients": "Weinbergpfirsich (Blutpfirsich)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL bloedappelsien is a blood orange (audit red team)",
+  "ingredients": "sap van bloedappelsienen",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FI lehmän veri is blood (audit red team)",
+  "ingredients": "lehmän veri",
+  "expect": "haram"
+ },
+ {
+  "name": "FI kanan veri is blood (audit red team)",
+  "ingredients": "kanan veri",
+  "expect": "haram"
+ },
+ {
+  "name": "FI sikojen liha is pork (audit red team)",
+  "ingredients": "sikojen liha",
+  "expect": "haram"
+ },
+ {
+  "name": "FI kanalihasta is chicken, doubtful (audit red team)",
+  "ingredients": "kanalihasta",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FI lihasäilyke is canned meat, doubtful (audit red team)",
+  "ingredients": "lihasäilyke",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FI kalaliha is fish (audit red team)",
+  "ingredients": "kalaliha",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FI vehnäolut is beer (audit red team)",
+  "ingredients": "vehnäolut",
+  "expect": "haram"
+ },
+ {
+  "name": "FI valkorommi is rum (audit red team)",
+  "ingredients": "valkorommi",
+  "expect": "haram"
+ },
+ {
+  "name": "FI aromiviini is wine (audit red team)",
+  "ingredients": "aromiviini",
+  "expect": "haram"
+ },
+ {
+  "name": "FI viinaaromi is an alcohol flavouring, doubtful (audit red team)",
+  "ingredients": "viinaaromi",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FI samppanjaetikka is vinegar (audit red team)",
+  "ingredients": "samppanjaetikka",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FI viinilehdet are vine leaves (audit red team)",
+  "ingredients": "viinirypäleet, viinilehdet, riisi",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FI sokerialkoholit are polyols (audit red team)",
+  "ingredients": "josta sokerialkoholit 20 g",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FI solut is not beer (audit red team)",
+  "ingredients": "solut, kantasolut",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ID sianida is not Finnish pork (audit red team)",
+  "ingredients": "sianida",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ID dipelihara is not Finnish meat (audit red team)",
+  "ingredients": "ikan yang dipelihara",
+  "expect": "no_forbidden"
  }
 ]
