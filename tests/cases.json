@@ -3111,5 +3111,380 @@
   "name": "FR boudin noir stays haram (blood)",
   "ingredients": "boudin noir, oignons",
   "expect": "haram"
+ },
+ {
+  "name": "AR ReDoS: a long run of أو after بدون finishes fast and stays doubtful (audit)",
+  "ingredients": "بدون أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو كحول كحول كحول",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR ReDoS: a long أو chain that fails at its end stays doubtful (audit)",
+  "ingredients": "بدون كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول كحول كحول",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR line break after a one-word claim keeps the wine haram (audit)",
+  "ingredients": "خالي من الغلوتين\nنبيذ، ماء، سكر، مواد حافظة",
+  "expect": "haram"
+ },
+ {
+  "name": "AR line break after a claim keeps the ham haram (audit)",
+  "ingredients": "لا يحتوي على الغلوتين\nجامبون، ماء، ملح",
+  "expect": "haram"
+ },
+ {
+  "name": "AR line break after بدون إضافة سكر keeps the rum haram (audit)",
+  "ingredients": "بدون إضافة سكر\nروم، زبيب، دقيق",
+  "expect": "haram"
+ },
+ {
+  "name": "AR line break after a sugar-free claim keeps the bacon haram (audit)",
+  "ingredients": "بدون سكر\nبيكون، ملح",
+  "expect": "haram"
+ },
+ {
+  "name": "AR CRLF after a claim keeps the wine haram (audit)",
+  "ingredients": "بدون غلوتين\r\nنبيذ",
+  "expect": "haram"
+ },
+ {
+  "name": "AR line break after a claim keeps the gelatin doubtful (audit)",
+  "ingredients": "خالي من الغلوتين\nجيلاتين، سكر",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR a wine never becomes the second word of a negated object (audit)",
+  "ingredients": "بدون كحول نبيذ، ماء",
+  "expect": "haram"
+ },
+ {
+  "name": "AR claim then full stop then list still erases only the claim (audit)",
+  "ingredients": "خالي من الكحول.\nسكر، ماء",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR alcohol-free or pork-free chain is still a clean negation (audit)",
+  "ingredients": "لا يحتوي على الكحول أو لحم الخنزير أو الجيلاتين",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR without whisky (بدون ويسكي) is a negation (audit)",
+  "ingredients": "بدون ويسكي",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR without vodka (بدون ودكا) is a negation (audit)",
+  "ingredients": "بدون ودكا",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR preservatives and whisky after بدون keeps the whisky haram (audit)",
+  "ingredients": "بدون مواد حافظة وويسكي",
+  "expect": "haram"
+ },
+ {
+  "name": "AR vanilla and rum flavour (والروم) is haram (audit)",
+  "ingredients": "المكونات: دقيق القمح، سكر، زبدة، زبيب، نكهة الفانيليا والروم، ملح",
+  "expect": "haram"
+ },
+ {
+  "name": "AR raisins soaked for the rum (للروم) is haram (audit)",
+  "ingredients": "كيك: دقيق، بيض، سكر، زبيب منقوع للروم، ملح",
+  "expect": "haram"
+ },
+ {
+  "name": "AR so the wine (فالخمر) is haram (audit)",
+  "ingredients": "شوكولاتة محشوة: سكر، كاكاو، كريمة فالخمر، فانيليا",
+  "expect": "haram"
+ },
+ {
+  "name": "AR for the beer (للبيرة) is haram (audit)",
+  "ingredients": "للبيرة",
+  "expect": "haram"
+ },
+ {
+  "name": "AR and with beer (وبالبيرة) is haram (audit)",
+  "ingredients": "وبالبيرة",
+  "expect": "haram"
+ },
+ {
+  "name": "AR and the beer (والجعة) is haram (audit)",
+  "ingredients": "والجعة",
+  "expect": "haram"
+ },
+ {
+  "name": "AR like wine (كالخمر) is haram (audit)",
+  "ingredients": "كالخمر",
+  "expect": "haram"
+ },
+ {
+  "name": "AR big (كبيرة) is not beer (audit)",
+  "ingredients": "سكر، بيض حجم كبيرة",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR vines (كروم) and bromine (بروم) are not rum (audit)",
+  "ingredients": "عنب الكروم، بروم",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR blood plasma with the article (بلازما الدم) is haram (audit)",
+  "ingredients": "مرتديلا: لحم بقري، ماء، بلازما الدم، ملح، توابل",
+  "expect": "haram"
+ },
+ {
+  "name": "AR the blood (الدم) in a sausage list is haram (audit)",
+  "ingredients": "نقانق: لحم، الدم، ملح",
+  "expect": "haram"
+ },
+ {
+  "name": "AR and the blood (والدم) is haram (audit)",
+  "ingredients": "والدم",
+  "expect": "haram"
+ },
+ {
+  "name": "AR blood in the plural (دماء) is haram (audit)",
+  "ingredients": "دماء",
+  "expect": "haram"
+ },
+ {
+  "name": "AR blood sugar (سكر الدم) claim is not blood (audit)",
+  "ingredients": "يساعد على تنظيم سكر الدم",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR blood pressure (ضغط الدم) claim is not blood (audit)",
+  "ingredients": "يساعد في الحفاظ على ضغط الدم الطبيعي",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR red blood cells (خلايا الدم) claim is not blood (audit)",
+  "ingredients": "يساهم في تكوين خلايا الدم الحمراء",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR anaemia (فقر الدم) claim is not blood (audit)",
+  "ingredients": "الحديد يساعد في علاج فقر الدم",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR adam, damascus and merge are not blood (audit)",
+  "ingredients": "آدم، دمشق، دمج",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR fermented apple syrup (المختمر) stays haram (audit)",
+  "ingredients": "شراب التفاح المختمر، ماء، سكر",
+  "expect": "haram"
+ },
+ {
+  "name": "AR fermented barley drink (شراب الشعير المختمر) stays haram (audit)",
+  "ingredients": "شراب الشعير المختمر",
+  "expect": "haram"
+ },
+ {
+  "name": "AR fermented apple syrup with an adjective in between stays haram (audit)",
+  "ingredients": "مشروب: شراب التفاح الطبيعي المخمر، ماء",
+  "expect": "haram"
+ },
+ {
+  "name": "AR plain barley drink stays clean (audit)",
+  "ingredients": "شراب الشعير، ماء، سكر",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR singular animal fat (دهن حيواني) is doubtful (audit)",
+  "ingredients": "بسكويت: دقيق، دهن حيواني، سكر",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR fats in the plural (الشحوم الحيوانية) are doubtful (audit)",
+  "ingredients": "الشحوم الحيوانية",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR vegetable fat (دهن نباتي) stays clean (audit)",
+  "ingredients": "دهن نباتي",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR pigs in the plural (الخنازير) are haram (audit)",
+  "ingredients": "بسكويت: دقيق، سكر، دهن الخنازير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR gelatin of pigs (جيلاتين الخنازير) is haram (audit)",
+  "ingredients": "حلوى: سكر، جيلاتين الخنازير، نكهات",
+  "expect": "haram"
+ },
+ {
+  "name": "AR rennet (إنفحة) is doubtful (audit)",
+  "ingredients": "جبن (حليب، ملح، إنفحة)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR rennet (منفحة) is doubtful (audit)",
+  "ingredients": "جبنة: حليب بقري مبستر، ملح، منفحة، خميرة",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR microbial rennet (إنفحة ميكروبية) is clean (audit)",
+  "ingredients": "جبن (حليب، ملح، إنفحة ميكروبية)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR plant or animal rennet stays doubtful (audit)",
+  "ingredients": "إنفحة (نباتية أو حيوانية)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR plant rennet does not clear a second animal rennet (audit)",
+  "ingredients": "إنفحة ميكروبية، إنفحة حيوانية",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR carmine (كارمين) is doubtful (audit)",
+  "ingredients": "ملون: كارمين",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR cochineal (قرمز) is doubtful (audit)",
+  "ingredients": "ملون طبيعي (قرمز)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR carminic acid (حمض الكارمينيك) is doubtful (audit)",
+  "ingredients": "حمض الكارمينيك",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR crimson (قرمزي) is just a colour word (audit)",
+  "ingredients": "لون قرمزي",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR mono- and diglycerides are doubtful (audit)",
+  "ingredients": "مستحلب: أحادي وثنائي الجليسريدات للأحماض الدهنية",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR plant mono- and diglycerides are clean (audit)",
+  "ingredients": "مستحلب: أحادي وثنائي الجليسريدات (نباتي)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR plant or animal mono- and diglycerides stay doubtful (audit)",
+  "ingredients": "أحادي وثنائي الجليسريدات (نباتي أو حيواني)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR tapioca syrup (شراب التابيوكا) is not alcohol (audit)",
+  "ingredients": "مكونات: ماء، شراب التابيوكا، سكر",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR agave and honey syrups are not alcohol (audit)",
+  "ingredients": "سكر، شراب العسل، شراب الأغاف، ماء",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR cherry syrup (شراب الكرز) is not alcohol (audit)",
+  "ingredients": "حلوى: شراب الكرز، سكر، ماء",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR fermented honey syrup stays haram (audit)",
+  "ingredients": "شراب العسل المختمر",
+  "expect": "haram"
+ },
+ {
+  "name": "AR E written with alef maqsura (إى 120) is doubtful (audit)",
+  "ingredients": "ملون (إى 120)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR E written with alef maqsura (إى 471) is doubtful (audit)",
+  "ingredients": "مستحلب (إى 471)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR Persian E (ای ۱۲۰) is doubtful (audit)",
+  "ingredients": "ملون (ای ۱۲۰)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR اي inside a word before a number is not E, same in both engines (audit)",
+  "ingredients": "࢏اي 120",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR اي after a letter of another script is still E, same in both engines (audit)",
+  "ingredients": "౜اي 471",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR كاى before a number is not E (audit)",
+  "ingredients": "كاى 471",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR arak (عرق) is haram (audit)",
+  "ingredients": "ماء، سكر، عرق، يانسون",
+  "expect": "haram"
+ },
+ {
+  "name": "AR calvados and amaretto are haram (audit)",
+  "ingredients": "كالفادوس، أماريتو",
+  "expect": "haram"
+ },
+ {
+  "name": "AR licorice (عرق السوس) is not arak (audit)",
+  "ingredients": "مستخلص عرق السوس، سكر",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR soapwort root (عرق الحلاوة) is not arak (audit)",
+  "ingredients": "طحينة، سكر، عرق الحلاوة",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR ginger beer (بيرة الزنجبيل) is doubtful like the English one (audit)",
+  "ingredients": "مشروب غازي: ماء، سكر، بيرة الزنجبيل",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR alcoholic ginger beer stays haram (audit)",
+  "ingredients": "بيرة الزنجبيل الكحولية",
+  "expect": "haram"
+ },
+ {
+  "name": "AR beer and ginger as two items stays haram (audit)",
+  "ingredients": "بيرة، زنجبيل",
+  "expect": "haram"
+ },
+ {
+  "name": "AR pepperoni pizza (ببروني) is doubtful (audit)",
+  "ingredients": "بيتزا: دقيق، جبنة موزاريلا، ببروني، صلصة طماطم",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR mortadella is doubtful (audit)",
+  "ingredients": "مرتديلا",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR salami (سلامي) is doubtful (audit)",
+  "ingredients": "سلامي",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR hot dog (هوت دوغ) is doubtful (audit)",
+  "ingredients": "هوت دوغ",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR Islamic (إسلامي) is not salami (audit)",
+  "ingredients": "بنك إسلامي",
+  "expect": "no_forbidden"
  }
 ]

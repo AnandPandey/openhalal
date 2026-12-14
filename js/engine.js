@@ -34,8 +34,10 @@
       return out.replace(/_/g, ' ').replace(ARABIC_E, 'e').replace(MIXED, unmix);
     }
 
-    // The letter E spelled in Arabic before an E-number ("إي 471", "اي ١٢٠") is written as a Latin e.
-    const ARABIC_E = /(?<![\p{L}\p{N}])[إا]ي[ .\-–]{0,2}(?=[0-9])/gu;
+    // The letter E spelled in Arabic before an E-number ("إي 471", "اي ١٢٠", "إى 120", Persian "ای") is written as a
+    // Latin e. The letters that make it part of a longer word are listed explicitly, and the Python engine uses the
+    // same list: \p{L} (JavaScript) and \w (Python) follow different Unicode versions.
+    const ARABIC_E = /(?<![0-9a-zªµºÀ-ÖØ-öø-ɏͰ-ϿЀ-ԯؠ-ؿف-ي٠-٩ٮ-ۓەۮ-ۿݐ-ݿࡰ-ࣿ])[إأا][يىی][ .\-–]{0,2}(?=[0-9])/gu;
     
     // A word that mixes Latin and Cyrillic look-alikes ("pоrk" with a Cyrillic о) is written in the script of
     // most of its letters. Words in one script are left alone.
