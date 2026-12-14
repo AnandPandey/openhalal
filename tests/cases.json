@@ -3521,5 +3521,120 @@
   "name": "JA butane stays clean (audit)",
   "ingredients": "ブタン",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "JA beef or fish gelatin (又は) stays doubtful (audit rt)",
+  "ingredients": "砂糖、牛又は魚ゼラチン、香料",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH beef or fish gelatin (或) stays doubtful (audit rt)",
+  "ingredients": "白砂糖、牛或鱼明胶",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH beef, fish gelatin stays doubtful (audit rt)",
+  "ingredients": "牛、鱼明胶",
+  "expect": "doubtful"
+ },
+ {
+  "name": "KO beef or fish gelatin (또는) stays doubtful (audit rt)",
+  "ingredients": "설탕, 소 또는 어류젤라틴",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH crocodile gelatin is not fish (audit rt)",
+  "ingredients": "鳄鱼明胶",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA beef or microbial rennet stays doubtful (audit rt)",
+  "ingredients": "生乳、食塩、牛又は微生物レンネット",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA collagen peptide (fish) in brackets is clean (audit rt)",
+  "ingredients": "コラーゲンペプチド（魚由来）、ビタミンC",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA plant-origin glycerol esters are clean (audit rt)",
+  "ingredients": "砂糖、グリセリン脂肪酸エステル（植物由来）",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "JA animal and plant glycerol esters stay doubtful (audit rt)",
+  "ingredients": "植物性・動物性グリセリン脂肪酸エステル",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH beef bone and chicken stock are meat (audit rt)",
+  "ingredients": "水、牛骨汤、鸡精、盐",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA beef bone extract is meat (audit rt)",
+  "ingredients": "しょうゆ、牛骨エキス、砂糖",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ZH porcini, nougat and egg stay clean (audit rt)",
+  "ingredients": "牛肝菌、牛轧糖、鸡蛋、鸡腿菇",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ZH beer-cooked clams or peanuts are not hops (audit rt)",
+  "ingredients": "啤酒花生",
+  "expect": "haram"
+ },
+ {
+  "name": "ZH hops in a list stay clean (audit rt)",
+  "ingredients": "水、麦芽、啤酒花、啤酒花提取物",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ZH liquor-filled chocolate is haram (audit rt)",
+  "ingredients": "酒心巧克力",
+  "expect": "haram"
+ },
+ {
+  "name": "JA sake-steamed at the start of an item is haram (audit rt)",
+  "ingredients": "あさり酒蒸し、酒蒸し",
+  "expect": "haram"
+ },
+ {
+  "name": "JA brewer name Sakai stays clean (audit rt)",
+  "ingredients": "製造者 酒井製菓",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ZH big nectarine and fried dough are not lard (audit rt)",
+  "ingredients": "大油桃、大油条",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "KO soju followed by a particle is haram (audit rt)",
+  "ingredients": "소주를 넣어 숙성",
+  "expect": "haram"
+ },
+ {
+  "name": "KO refined beef tallow is doubtful (audit rt)",
+  "ingredients": "정제우지, 정제소기름",
+  "expect": "doubtful"
+ },
+ {
+  "name": "JA chicken then ham with a space are two items (audit rt)",
+  "ingredients": "チキン ハム",
+  "expect": "haram"
+ },
+ {
+  "name": "JA zero-calorie after pork is not a pork-free claim (audit rt)",
+  "ingredients": "豚肉ゼロカロリー",
+  "expect": "haram"
+ },
+ {
+  "name": "ZH zero alcohol before a strength is not alcohol-free (audit rt)",
+  "ingredients": "零酒精度12%",
+  "expect": "haram"
  }
 ]
