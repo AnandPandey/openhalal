@@ -3111,5 +3111,320 @@
   "name": "FR boudin noir stays haram (blood)",
   "ingredients": "boudin noir, oignons",
   "expect": "haram"
+ },
+ {
+  "name": "PS 'other than pork' (له خوګ پرته بله غوښه نه لري) keeps the pork haram (audit)",
+  "ingredients": "دا سوسېج له خوګ پرته بله غوښه نه لري",
+  "expect": "haram"
+ },
+ {
+  "name": "PS 'no meat other than pork' with نشته keeps the pork haram (audit)",
+  "ingredients": "Ingredients: wheat flour, salt. له خوګ پرته بله غوښه نشته",
+  "expect": "haram"
+ },
+ {
+  "name": "PS 'no drink other than wine' keeps the wine haram (audit)",
+  "ingredients": "له شراب پرته بل څښاک نشته",
+  "expect": "haram"
+ },
+ {
+  "name": "PS 'without pork' as a whole sentence is still a negation (audit)",
+  "ingredients": "اجزاوې: اوړه، مالګه. له خوګه پرته",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS پرته له خوګه as a whole sentence is still a negation (audit)",
+  "ingredients": "اوړه، مالګه. پرته له خوګه",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS pork with the Persian gaf (خوگ) is haram (audit)",
+  "ingredients": "خوگ، مالګه، مرچ",
+  "expect": "haram"
+ },
+ {
+  "name": "PS pork with the Arabic kaf (خوك) is haram (audit)",
+  "ingredients": "د خوك غوښه",
+  "expect": "haram"
+ },
+ {
+  "name": "PS pork with the Arabic ye (خنځير) is haram (audit)",
+  "ingredients": "خنځير غوړي، مالګه",
+  "expect": "haram"
+ },
+ {
+  "name": "AR akhuk (your brother) is not pork (audit)",
+  "ingredients": "اخوك، ماء",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS Urdu full stop ends the negation window, pork stays haram (audit)",
+  "ingredients": "اجزا: مالګه، د خوګ غوښه۔ رنګونه نشته",
+  "expect": "haram"
+ },
+ {
+  "name": "PS 'no preservatives' after an exclamation mark does not erase pork fat (audit)",
+  "ingredients": "مالګه، خوګ وازګه! رنګ نشته",
+  "expect": "haram"
+ },
+ {
+  "name": "PS another ingredient between pork and نشته keeps the pork haram (audit)",
+  "ingredients": "د خوګ غوښه رنګونه نشته",
+  "expect": "haram"
+ },
+ {
+  "name": "PS 'has pork' with the Persian ye (لری) is not a negation (audit)",
+  "ingredients": "د خوګ غوښه لری او الکول نشته",
+  "expect": "haram"
+ },
+ {
+  "name": "PS 'there is pork but no colouring' keeps the pork haram (audit)",
+  "ingredients": "خوګ شته ولې رنګ نشته",
+  "expect": "haram"
+ },
+ {
+  "name": "PS 'has pork but no alcohol' keeps the pork haram (audit)",
+  "ingredients": "خوګ لري خو الکول نه لري",
+  "expect": "haram"
+ },
+ {
+  "name": "PS a line break ends the negation window (audit)",
+  "ingredients": "اجزا: د خوګ غوښه\nالکول نشته",
+  "expect": "haram"
+ },
+ {
+  "name": "AR fruit syrup is not wine (audit)",
+  "ingredients": "سكر، شراب الفواكه، ماء",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR cherry, honey, agave and caramel syrups are not wine (audit)",
+  "ingredients": "شراب الكرز، شراب العسل، شراب الأغاف، شراب الكاراميل",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR soft drink and energy drink are not wine (audit)",
+  "ingredients": "شراب غازي، شراب الطاقة",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FA mulberry/strawberry wine (شراب توت فرنگی) stays haram (audit)",
+  "ingredients": "شراب توت فرنگی",
+  "expect": "haram"
+ },
+ {
+  "name": "AR fermented fruit syrup two words on stays haram (audit)",
+  "ingredients": "شراب التفاح الأخضر المخمر",
+  "expect": "haram"
+ },
+ {
+  "name": "AR alcoholic cranberry drink stays haram (audit)",
+  "ingredients": "شراب التوت البري الكحولي",
+  "expect": "haram"
+ },
+ {
+  "name": "SO biir (beer) is haram (audit)",
+  "ingredients": "biir, biyo",
+  "expect": "haram"
+ },
+ {
+  "name": "SO 'join us' (nagu soo biir) is not beer (audit)",
+  "ingredients": "Nagu soo biir!",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "SO aalkolada (the alcohol) is doubtful (audit)",
+  "ingredients": "Waxaa ku jira: bur, sonkor, aalkolada",
+  "expect": "doubtful"
+ },
+ {
+  "name": "SO Jelatiinka (the gelatin) is doubtful (audit)",
+  "ingredients": "Jelatiinka lo'da",
+  "expect": "doubtful"
+ },
+ {
+  "name": "SO hilib (meat) is doubtful (audit)",
+  "ingredients": "hilib lo'aad, milix",
+  "expect": "doubtful"
+ },
+ {
+  "name": "SO digaag (chicken) is doubtful (audit)",
+  "ingredients": "digaag, milix",
+  "expect": "doubtful"
+ },
+ {
+  "name": "SO baruur (fat) of unstated origin is doubtful (audit)",
+  "ingredients": "baruur xayawaan",
+  "expect": "doubtful"
+ },
+ {
+  "name": "SO vegetable fat (baruur khudaar) stays clean (audit)",
+  "ingredients": "baruur khudaar, milix",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "SO dhiig (blood) is haram (audit)",
+  "ingredients": "dhiigga lo'da",
+  "expect": "haram"
+ },
+ {
+  "name": "PS meat extract (د غوښو عصاره) is doubtful (audit)",
+  "ingredients": "د غوښو عصاره",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PS animal fat (حیواني غوړي) is doubtful (audit)",
+  "ingredients": "حیواني غوړي",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PS rennet (د پنیر مایه) is doubtful (audit)",
+  "ingredients": "د پنیر مایه",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PS microbial rennet stays clean (audit)",
+  "ingredients": "د پنیر مایه (مایکروبي)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS carmine (کارمین) is doubtful (audit)",
+  "ingredients": "کارمین",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PS E471 written with the Persian ye (ای ۴۷۱) is doubtful (audit)",
+  "ingredients": "ای ۴۷۱",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PS ethanol (ایتانول) and Arabic-kaf الكول are doubtful (audit)",
+  "ingredients": "ایتانول، الكول",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FA methanol is not ethanol (audit)",
+  "ingredients": "متانول",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS bacon (بېکن) and lard (لارډ) are haram (audit)",
+  "ingredients": "بېکن، لارډ",
+  "expect": "haram"
+ },
+ {
+  "name": "FA baking powder (بیکنگ پودر) is not bacon (audit)",
+  "ingredients": "بیکنگ پودر، شکر",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS champagne, cognac and liqueur are haram (audit)",
+  "ingredients": "شامپاین، کنیاک، لیکور",
+  "expect": "haram"
+ },
+ {
+  "name": "FA licorice (لیکوریس) is not liqueur (audit)",
+  "ingredients": "لیکوریس، شکر",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS blood (وینه) is haram (audit)",
+  "ingredients": "د غوا وینه",
+  "expect": "haram"
+ },
+ {
+  "name": "PS 'no pork or alcohol' with یا is a negation (audit)",
+  "ingredients": "خوګ یا الکول نه لري",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS one-word نلري and Persian-ye نه لری are negations (audit)",
+  "ingredients": "خوګ نلري. الکول نه لری",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS non-alcoholic (بی الکول, غیر الکولي) is a negation (audit)",
+  "ingredients": "بی الکول، غیر الکولي",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS 'contains no pork meat in this product' is a negation (audit)",
+  "ingredients": "په دې محصول کې د خوګ غوښه نشته",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "SO doofaar ma leh (no pork) is a negation (audit)",
+  "ingredients": "water, doofaar ma leh",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "SO khamri la'aan (without wine) is a negation (audit)",
+  "ingredients": "khamri la'aan",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "SO 'no meat other than pork' keeps the pork haram (audit)",
+  "ingredients": "hilib aan ahayn doofaar ma leh",
+  "expect": "haram"
+ },
+ {
+  "name": "SO 'no meat other than pork meat' keeps the pork haram (audit)",
+  "ingredients": "hilib aan ahayn hilib doofaar ma leh",
+  "expect": "haram"
+ },
+ {
+  "name": "SO a negation after a comma does not reach back over it (audit)",
+  "ingredients": "doofaar, bur ma leh",
+  "expect": "haram"
+ },
+ {
+  "name": "SO a negation does not start in the middle of a clause (audit)",
+  "ingredients": "sonkor doofaar ma leh",
+  "expect": "haram"
+ },
+ {
+  "name": "FA red wine vinegar (سرکه شراب قرمز) is allowed (audit)",
+  "ingredients": "سرکه شراب قرمز",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS wine vinegar (د شرابو سرکه) is allowed (audit)",
+  "ingredients": "د شرابو سرکه",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FA vinegar, wine as two items keeps the wine haram (audit)",
+  "ingredients": "سرکه، شراب",
+  "expect": "haram"
+ },
+ {
+  "name": "PS fish gelatin (د کب جیلاتین) is allowed (audit)",
+  "ingredients": "د کب جیلاتین",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS halal gelatin (حلال جیلاتین) is allowed (audit)",
+  "ingredients": "حلال جیلاتین",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "SO fish and halal gelatin are allowed (audit)",
+  "ingredients": "jelatiin kalluun, jelatiin xalaal ah",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS 'gelatin is not halal' stays doubtful (audit)",
+  "ingredients": "جیلاتین حلال نه دی",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FA compound gelatin (مرکب جیلاتین) is not fish gelatin (audit)",
+  "ingredients": "پودر مرکب جیلاتین، شکر",
+  "expect": "doubtful"
+ },
+ {
+  "name": "SO 'gelatin that is not halal' stays doubtful (audit)",
+  "ingredients": "jelatiin aan xalaal ahayn",
+  "expect": "doubtful"
  }
 ]

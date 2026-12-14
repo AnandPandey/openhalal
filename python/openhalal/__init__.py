@@ -104,8 +104,8 @@ def normalize(text: str) -> str:
     return _MIXED.sub(_unmix, text)
 
 
-# The letter E spelled in Arabic before an E-number ("إي 471", "اي ١٢٠") is written as a Latin e.
-_ARABIC_E = re.compile(r"(?<![^\W_])[إا]ي[ .\-–]{0,2}(?=[0-9])")
+# The letter E spelled in Arabic before an E-number ("إي 471", "اي ١٢٠", Persian/Pashto "ای ۴۷۱") is written as a Latin e.
+_ARABIC_E = re.compile(r"(?<![^\W_])[إا][يی][ .\-–]{0,2}(?=[0-9])")
 
 # A word that mixes Latin and Cyrillic look-alikes ("pоrk" with a Cyrillic о) is written in the script of
 # most of its letters. Words in one script are left alone.
