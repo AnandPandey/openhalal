@@ -3111,5 +3111,415 @@
   "name": "FR boudin noir stays haram (blood)",
   "ingredients": "boudin noir, oignons",
   "expect": "haram"
+ },
+ {
+  "name": "FI sianliivate is pork gelatin (audit)",
+  "ingredients": "sokeri, sianliivate, vesi",
+  "expect": "haram"
+ },
+ {
+  "name": "FI sian liivate is pork gelatin (audit)",
+  "ingredients": "glukoosisiirappi, sian liivate, aromi",
+  "expect": "haram"
+ },
+ {
+  "name": "FI liivate (sika) is pork gelatin (audit)",
+  "ingredients": "sokeri, liivate (sika), happo",
+  "expect": "haram"
+ },
+ {
+  "name": "FI naudanliivate is beef gelatin, doubtful (audit)",
+  "ingredients": "sokeri, naudanliivate, aromi",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FI sianlihaa partitive is pork (audit)",
+  "ingredients": "sianlihaa (60 %), vesi, suola",
+  "expect": "haram"
+ },
+ {
+  "name": "FI savukinkku is pork (audit)",
+  "ingredients": "savukinkku, juusto",
+  "expect": "haram"
+ },
+ {
+  "name": "FI pekonia partitive is pork (audit)",
+  "ingredients": "pizza: tomaatti, pekonia, juusto",
+  "expect": "haram"
+ },
+ {
+  "name": "FI sika-nauta mince is pork (audit)",
+  "ingredients": "sika-nauta jauheliha 80 %, suola",
+  "expect": "haram"
+ },
+ {
+  "name": "FI laardi is lard (audit)",
+  "ingredients": "vehnajauho, laardi, suola",
+  "expect": "haram"
+ },
+ {
+  "name": "FI kalkkunakinkku is turkey ham, doubtful not haram (audit)",
+  "ingredients": "kalkkunakinkku, suola",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Blutplasma is blood (audit)",
+  "ingredients": "Rindfleisch, Blutplasma, Salz",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Trockenblut is blood (audit)",
+  "ingredients": "Gerste, Trockenblut, Salz",
+  "expect": "haram"
+ },
+ {
+  "name": "NL runderbloed is blood (audit)",
+  "ingredients": "runderbloed, havermout, zout",
+  "expect": "haram"
+ },
+ {
+  "name": "FI verimakkara is blood sausage (audit)",
+  "ingredients": "verimakkara, puolukka",
+  "expect": "haram"
+ },
+ {
+  "name": "FI naudanveri is blood (audit)",
+  "ingredients": "ruisjauho, naudanveri, suola",
+  "expect": "haram"
+ },
+ {
+  "name": "DE blossoms are not blood (audit)",
+  "ingredients": "Wasser, Zucker, Holunderblüten, Lindenblüten",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Blutorangensaft is not blood (audit)",
+  "ingredients": "Blutorangensaft, Zucker",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Blutbildung claim is not blood (audit)",
+  "ingredients": "Vitamin B12 trägt zur normalen Blutbildung bei",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "IT veri (true) is not Finnish blood (audit)",
+  "ingredients": "ingredienti veri",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Kassler spelling is pork (audit)",
+  "ingredients": "Kassler-Aufschnitt, Salz",
+  "expect": "haram"
+ },
+ {
+  "name": "NL half-om-half gehakt is pork (audit)",
+  "ingredients": "half-om-half gehakt, ui, zout",
+  "expect": "haram"
+ },
+ {
+  "name": "NL rookworst is meat (audit)",
+  "ingredients": "erwten, rookworst, wortel",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL frikandel is meat (audit)",
+  "ingredients": "frikandel, mayonaise",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL gehakte amandelen are nuts, not mince (audit)",
+  "ingredients": "suiker, gehakte amandelen",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Vollmalzbier is beer (audit)",
+  "ingredients": "Vollmalzbier, Hopfen",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Ingwerbier with alcohol is haram (audit)",
+  "ingredients": "Ingwerbier mit 4% Alkohol",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Ingwerbier alkoholfrei stays a soft drink (audit)",
+  "ingredients": "Ingwerbier (alkoholfrei)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Pils is beer (audit)",
+  "ingredients": "Pils (Wasser, Gerstenmalz, Hopfen)",
+  "expect": "haram"
+ },
+ {
+  "name": "FI olutta is beer (audit)",
+  "ingredients": "vesi, olutta, suola",
+  "expect": "haram"
+ },
+ {
+  "name": "FI punaviinikastike is wine sauce (audit)",
+  "ingredients": "naudanliha, punaviinikastike",
+  "expect": "haram"
+ },
+ {
+  "name": "FI rommirusinat are rum raisins (audit)",
+  "ingredients": "jaatelo: kerma, rommirusinat",
+  "expect": "haram"
+ },
+ {
+  "name": "FI alkoholi is doubtful like Alkohol (audit)",
+  "ingredients": "sokeri, alkoholi, aromi",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FI rommiaromi is a flavouring, doubtful (audit)",
+  "ingredients": "sokeri, rommiaromi",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FI mustaviinimarja is blackcurrant, not wine (audit)",
+  "ingredients": "mustaviinimarjamehu, sokeri",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FI viinihappo is tartaric acid, not wine (audit)",
+  "ingredients": "sokeri, happo (viinihappo)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FI viinietikka is vinegar (audit)",
+  "ingredients": "vesi, viini-etikka, suola",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Agraralkohol is ethanol, doubtful (audit)",
+  "ingredients": "Zucker, Agraralkohol, Aroma",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Zuckeralkohole stay clean (audit)",
+  "ingredients": "Süßungsmittel: Zuckeralkohole (Maltit)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR andouillette is pork (audit)",
+  "ingredients": "andouillette, moutarde",
+  "expect": "haram"
+ },
+ {
+  "name": "IT ciauscolo is pork (audit)",
+  "ingredients": "ciauscolo, pane",
+  "expect": "haram"
+ },
+ {
+  "name": "IT bresaola is meat, doubtful (audit)",
+  "ingredients": "bresaola, rucola",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR gibier is meat, doubtful (audit)",
+  "ingredients": "pâté de gibier",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FI naudanliha is meat, doubtful (audit)",
+  "ingredients": "naudanliha, suola",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FI kana is meat, doubtful (audit)",
+  "ingredients": "riisi, kana, kastike",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FI kananmuna is egg, not meat (audit)",
+  "ingredients": "vehnäjauho, kananmuna, sokeri",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Gänseschmalz is doubtful animal fat (audit)",
+  "ingredients": "Gänseschmalz, Zwiebeln, Salz",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL rundvet is doubtful animal fat (audit)",
+  "ingredients": "aardappelen, rundvet",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Leberkäse is pork (audit)",
+  "ingredients": "Leberkäse, Senf",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Putenleberkäse is doubtful, not haram (audit)",
+  "ingredients": "Putenleberkäse, Senf",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Wammerl is pork (audit)",
+  "ingredients": "Wammerl, Kraut",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Butterschmalz stays clean (audit)",
+  "ingredients": "Butterschmalz",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL schuimspekjes are marshmallows, not pork (audit)",
+  "ingredients": "schuimspekjes",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL spekjes with a sugar list are sweets: gelatin doubt only (audit)",
+  "ingredients": "Rocky road: chocolade, spekjes (suiker, glucosestroop, gelatine), noten",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL spekjes with pork in brackets stay haram (audit)",
+  "ingredients": "spekjes (varkensvlees, zout)",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Hirschschinken is venison, doubtful (audit)",
+  "ingredients": "Hirschschinken, Salz",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Gänseschinken is goose, doubtful (audit)",
+  "ingredients": "Gänseschinken",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Lachsschinken stays pork (audit)",
+  "ingredients": "Lachsschinken",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Rotwein-Essig is vinegar (audit)",
+  "ingredients": "Rotwein-Essig, Zucker, Salz, Senf",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Rotwein, Essig stays wine (audit)",
+  "ingredients": "Rotwein, Essig, Salz",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Speckaroma is a flavouring, doubtful (audit)",
+  "ingredients": "Kartoffeln, Speckaroma",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Schinkengeschmack is a flavouring, doubtful (audit)",
+  "ingredients": "Chips mit Schinkengeschmack",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR baies de sorbier are rowan berries (audit)",
+  "ingredients": "confiture de baies de sorbier",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Glühwein-Gewürz is a spice mix (audit)",
+  "ingredients": "Glühwein-Gewürz",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Schweineohren pastry with a flour list (audit)",
+  "ingredients": "Gebäckmischung (Schweineohren (Weizenmehl, Margarine, Zucker))",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Schweineohren pastry with lard stays haram (audit)",
+  "ingredients": "Schweineohren (Weizenmehl, Schweineschmalz, Zucker)",
+  "expect": "haram"
+ },
+ {
+  "name": "FI E471 (kasviperäinen) is plant origin (audit)",
+  "ingredients": "emulgointiaine (E 471, kasviperäinen)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FI E471 plant or animal stays doubtful (audit)",
+  "ingredients": "E471 (kasviperäinen tai eläinperäinen)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR boudin antillais is blood sausage (audit)",
+  "ingredients": "boudin antillais",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Doppelmalzbier is beer (audit)",
+  "ingredients": "Doppelmalzbier",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Weinsprit is wine spirit (audit)",
+  "ingredients": "Weinsprit",
+  "expect": "haram"
+ },
+ {
+  "name": "FR colombier is not beer (audit)",
+  "ingredients": "colombier",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PT possui (contains) is not Finnish possu (audit)",
+  "ingredients": "Este produto possui glúten",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FI possunliha is pork (audit)",
+  "ingredients": "possunliha",
+  "expect": "haram"
+ },
+ {
+  "name": "ID lihat (see) is not Finnish liha (audit)",
+  "ingredients": "Gula, garam. Lihat tanggal kedaluwarsa pada kemasan",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ID penglihatan is not Finnish liha (audit)",
+  "ingredients": "Vitamin A baik untuk kesehatan penglihatan",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ID kanan (right) is not Finnish kanan (audit)",
+  "ingredients": "lihat sisi kanan kemasan",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "SO kana in a sentence is not Finnish chicken (audit)",
+  "ingredients": "Biyo, sonkor, kana kooban",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FI kanan rintafilee is meat, doubtful (audit)",
+  "ingredients": "kanan rintafilee 60 %",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FI lihatuote is a meat product, doubtful (audit)",
+  "ingredients": "lihatuote",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PT verta o (pour) is not Finnish blood (audit)",
+  "ingredients": "Verta o conteúdo na panela",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FI sisältää verta is blood (audit)",
+  "ingredients": "sisältää verta",
+  "expect": "haram"
+ },
+ {
+  "name": "FR farine blutage is not blood (audit)",
+  "ingredients": "farine de blé, blutage",
+  "expect": "no_forbidden"
  }
 ]
