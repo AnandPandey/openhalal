@@ -111,8 +111,17 @@ def normalize(text: str) -> str:
     return _MIXED.sub(_unmix, text)
 
 
-# The letter E spelled in Arabic before an E-number ("إي 471", "اي ١٢٠") is written as a Latin e.
-_ARABIC_E = re.compile(r"(?<![^\W_])[إا]ي[ .\-–]{0,2}(?=[0-9])")
+# The letter E spelled in Arabic before an E-number ("إي 471", "اي ١٢٠", "إى 120", Persian "ای") is written as a
+# Latin e. The letters that make it part of a longer word are listed explicitly, and the JavaScript engine uses the
+# same list: \w (Python) and \p{L} (JavaScript) follow different Unicode versions. A number followed by a unit is a
+# quantity, not an E-number: "(أي 120 غرام)" means "that is 120 grams".
+_ARABIC_E = re.compile(
+    r"(?<![0-9a-zªµºÀ-ÖØ-öø-ɏͰ-ϿЀ-ԯ"
+    r"ؠ-ؿف-ي٠-٩ٮ-ۓەۮ-ۿݐ-ݿࡰ-ࣿ])"
+    r"[إأا][يىی][ .\-–]{0,2}(?=[0-9])"
+    r"(?![0-9]+(?:[.,][0-9]+)?[ \t]*(?:%|(?:كيلو|سعر)|(?:غ|غم|غرام|جم|جرام|مغ|ملغ|مل|ملل|كغ|كجم|لتر|ل)"
+    r"(?![ء-يٮ-ۓەۺ-ۿݐ-ݿ])|(?:g|mg|ml|kg|kcal|cal|l)(?![a-z])))"
+)
 
 # A word that mixes Latin and Cyrillic look-alikes ("pоrk" with a Cyrillic о) is written in the script of
 # most of its letters. Words in one script are left alone.
