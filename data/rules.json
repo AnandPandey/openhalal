@@ -1576,7 +1576,7 @@
     {
       "id": "non-pork-cut-before",
       "replace": " viande ",
-      "pattern": "\\b(turkey|chicken|beef|veal|lamb|pute|puten|truthahn|rinder|rind|huhn|hahnchen|gefluegel|geflugel|kalbs?|lamm|hindi|tavuk|dana|sigir|kip|kalkoen|rund|rundvlees)(?:[ -]?(?:(?:snack|smoked|cooked|sliced|fumee?|cuite?|geraucherter?)[ -]+)?(?:jambon|bacon|rashers?|salami|chorizo|pepperoni|ham|lardons?|saucisson|mortadelle|mortadella|pastrami|schinken|speck|spek|jamon|prosciutto)|[ -]?(?!\\w*schwein)\\w*schinken\\w*|[ -]?(?!\\w*schwein)\\w*speck\\w*|spek\\w*)\\b",
+      "pattern": "\\b(turkey|chicken|beef|veal|lamb|pute|puten|truthahn|rinder|rind|huhn|hahnchen|gefluegel|geflugel|kalbs?|lamm|hindi|tavuk|dana|sigir|kip|kalkoen|rund|runder|rundvlees|lams)(?:[ -]?(?:(?:snack|smoked|cooked|sliced|fumee?|cuite?|geraucherter?)[ -]+)?(?:jambon|bacon|rashers?|salami|chorizo|pepperoni|ham|lardons?|saucisson|mortadelle|mortadella|pastrami|schinken|speck|spek|jamon|prosciutto)|[ -]?(?!\\w*schwein)\\w*schinken\\w*|[ -]?(?!\\w*schwein)\\w*speck\\w*|spek\\w*)\\b",
       "why": "\"turkey ham\", \"beef pepperoni\", \"rinderschinken\", \"Putenschinkenwurst\", \"kalkoenspek\". French, Spanish and Italian put the meat after the cut (rewrite non-pork-cut), so \"poulet jambon\" is two ingredients."
     },
     {

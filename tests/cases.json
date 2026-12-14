@@ -3098,6 +3098,46 @@
   "expect": "doubtful"
  },
  {
+  "name": "NL beef bacon with onion",
+  "ingredients": "runderspek, ui",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL beef bacon bits (vleeshouwerij rademarkt)",
+  "ingredients": "runderspekjes",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL lamb bacon",
+  "ingredients": "lamsspek",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL lamb bacon bits",
+  "ingredients": "lamsspekjes",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL turkey bacon",
+  "ingredients": "kalkoenspek",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL bacon bits with onion",
+  "ingredients": "spekjes, ui",
+  "expect": "haram"
+ },
+ {
+  "name": "NL breakfast bacon",
+  "ingredients": "ontbijtspek",
+  "expect": "haram"
+ },
+ {
+  "name": "NL beef bacon and pork bacon",
+  "ingredients": "runderspek, varkensspek",
+  "expect": "haram"
+ },
+ {
   "name": "IT salsiccia is meat, reported in #61",
   "ingredients": "salsiccia, sale, pepe",
   "expect": "doubtful"
