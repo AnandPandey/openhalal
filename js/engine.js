@@ -36,8 +36,9 @@
 
     // The letter E spelled in Arabic before an E-number ("إي 471", "اي ١٢٠", "إى 120", Persian "ای") is written as a
     // Latin e. The letters that make it part of a longer word are listed explicitly, and the Python engine uses the
-    // same list: \p{L} (JavaScript) and \w (Python) follow different Unicode versions.
-    const ARABIC_E = /(?<![0-9a-zªµºÀ-ÖØ-öø-ɏͰ-ϿЀ-ԯؠ-ؿف-ي٠-٩ٮ-ۓەۮ-ۿݐ-ݿࡰ-ࣿ])[إأا][يىی][ .\-–]{0,2}(?=[0-9])/gu;
+    // same list: \p{L} (JavaScript) and \w (Python) follow different Unicode versions. A number followed by a unit is a
+    // quantity, not an E-number: "(أي 120 غرام)" means "that is 120 grams".
+    const ARABIC_E = /(?<![0-9a-zªµºÀ-ÖØ-öø-ɏͰ-ϿЀ-ԯؠ-ؿف-ي٠-٩ٮ-ۓەۮ-ۿݐ-ݿࡰ-ࣿ])[إأا][يىی][ .\-–]{0,2}(?=[0-9])(?![0-9]+(?:[.,][0-9]+)?[ \t]*(?:%|(?:كيلو|سعر)|(?:غ|غم|غرام|جم|جرام|مغ|ملغ|مل|ملل|كغ|كجم|لتر|ل)(?![ء-يٮ-ۓەۺ-ۿݐ-ݿ])|(?:g|mg|ml|kg|kcal|cal|l)(?![a-z])))/gu;
     
     // A word that mixes Latin and Cyrillic look-alikes ("pоrk" with a Cyrillic о) is written in the script of
     // most of its letters. Words in one script are left alone.
