@@ -105,7 +105,9 @@ def normalize(text: str) -> str:
 
 
 # The letter E spelled in Arabic before an E-number ("إي 471", "اي ١٢٠", Persian/Pashto "ای ۴۷۱") is written as a Latin e.
-_ARABIC_E = re.compile(r"(?<![^\W_])[إا][يی][ .\-–]{0,2}(?=[0-9])")
+# Not after a zero-width non-joiner (ژله + ZWNJ + ای 120, jelly-like), where ای is a suffix, and the Persian ای not before a
+# quantity ("لایه ای 120 گرم"). The JavaScript engine uses the same pattern.
+_ARABIC_E = re.compile(r"(?<![^\W_])(?<![\u00ad\u200b-\u200f])[إا](?:ي|ی(?![ .\-–]{0,2}[0-9]+(?:[.,][0-9]+)?[ ]*(?:گرم|گ(?!\w)|کالری|کیلو|میلی|لیتر|درصد|عدد|%|g(?![a-z])|kg|ml|mg)))[ .\-–]{0,2}(?=[0-9])")
 
 # A word that mixes Latin and Cyrillic look-alikes ("pоrk" with a Cyrillic о) is written in the script of
 # most of its letters. Words in one script are left alone.

@@ -3426,5 +3426,250 @@
   "name": "SO 'gelatin that is not halal' stays doubtful (audit)",
   "ingredients": "jelatiin aan xalaal ahayn",
   "expect": "doubtful"
+ },
+ {
+  "name": "PS oblique plural of bacon (بیکنو) is pork (audit rt)",
+  "ingredients": "د بیکنو ټوټې، مالګه",
+  "expect": "haram"
+ },
+ {
+  "name": "PS oblique plural of lard (لارډو) is pork (audit rt)",
+  "ingredients": "د لارډو غوړ، اوړه",
+  "expect": "haram"
+ },
+ {
+  "name": "PS oblique plural of blood (وینو) is haram (audit rt)",
+  "ingredients": "د وینو پوډر، مالګه",
+  "expect": "haram"
+ },
+ {
+  "name": "FA blood (خون گاو) is haram (audit rt)",
+  "ingredients": "خون گاو، نمک",
+  "expect": "haram"
+ },
+ {
+  "name": "FA words containing khun are not blood (audit rt)",
+  "ingredients": "خونریزی، خونه",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS whisky with the Pashto final ye (ویسکۍ) is haram (audit rt)",
+  "ingredients": "ویسکۍ، بوره",
+  "expect": "haram"
+ },
+ {
+  "name": "PS champagne with a plural suffix (شامپاینو) is haram (audit rt)",
+  "ingredients": "د شامپاینو خوند",
+  "expect": "haram"
+ },
+ {
+  "name": "FA licorice (لیکوریس) is not liqueur (audit rt)",
+  "ingredients": "لیکوریس، شکر",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PS alcohol in Arabic kaf with a suffix (الكولي) is doubtful (audit rt)",
+  "ingredients": "خوږه الكولي مایع",
+  "expect": "doubtful"
+ },
+ {
+  "name": "SO gelatin with a long vowel (jelaatiin) is doubtful (audit rt)",
+  "ingredients": "sonkor, jelaatiin",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FA rennet with ezafe hamza (مایهٔ پنیر) is doubtful (audit rt)",
+  "ingredients": "شیر، مایهٔ پنیر، نمک",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FA rennet with ezafe after ZWNJ (مایه‌ی پنیر) is doubtful (audit rt)",
+  "ingredients": "شیر، مایه‌ی پنیر، نمک",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FA one-word rennet (پنیرمایه) is doubtful (audit rt)",
+  "ingredients": "شیر، پنیرمایه، نمک",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FA plant and animal rennet stays doubtful (audit rt)",
+  "ingredients": "شیر، مایه پنیر نباتی و حیوانی، نمک",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FA plant or animal rennet stays doubtful (audit rt)",
+  "ingredients": "شیر، مایه پنیر (نباتی یا حیوانی)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PS plant rennet and cow rennet stays doubtful (audit rt)",
+  "ingredients": "شیدې، مایه پنیر نباتي او د غوا",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FA microbial rennet and salt is allowed (audit rt)",
+  "ingredients": "پنیر (شیر، مایه پنیر میکروبی و نمک)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "SO livestock fat (dufan xoolaad) is doubtful (audit rt)",
+  "ingredients": "bur, dufan xoolaad",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FA animal ghee (روغن حیوانی) is doubtful (audit rt)",
+  "ingredients": "آرد، روغن حیوانی",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FA tallow (پیهٔ گاو) is doubtful (audit rt)",
+  "ingredients": "آرد، پیهٔ گاو",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PS non-animal fat (غیر حیواني غوړ) is not animal fat (audit rt)",
+  "ingredients": "اوړه، غیر حیواني غوړ",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FA vegetable oil (روغن نباتی) is not animal fat (audit rt)",
+  "ingredients": "آرد، روغن نباتی",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "SO chicken eggs (ukun digaag) are not meat (audit rt)",
+  "ingredients": "bur, ukun digaag, sonkor",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "SO fish meat (hilibka kalluunka) is not doubtful meat (audit rt)",
+  "ingredients": "hilibka kalluunka, milix",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "SO fish and beef meat stays doubtful (audit rt)",
+  "ingredients": "hilib kalluun iyo lo'",
+  "expect": "doubtful"
+ },
+ {
+  "name": "SO chicken listed after eggs stays doubtful (audit rt)",
+  "ingredients": "ukun, digaag",
+  "expect": "doubtful"
+ },
+ {
+  "name": "SO 'without alcohol' does not erase a following pork (audit rt)",
+  "ingredients": "biyo aan lahayn aalkol doofaar sonkor",
+  "expect": "haram"
+ },
+ {
+  "name": "SO 'without pork meat' is allowed (audit rt)",
+  "ingredients": "roodhi aan lahayn hilib doofaar",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "SO 'without alcohol and pork' is allowed (audit rt)",
+  "ingredients": "roodhi aan lahayn aalkol iyo doofaar",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FA wine vinegar does not swallow alcohol after a slash (audit rt)",
+  "ingredients": "سرکه شراب/الکول",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FA wine vinegar does not swallow wine in brackets (audit rt)",
+  "ingredients": "سرکه شراب(شراب)",
+  "expect": "haram"
+ },
+ {
+  "name": "FA wine vinegar does not swallow a joined pork word (audit rt)",
+  "ingredients": "سرکه شراب‌خوک",
+  "expect": "haram"
+ },
+ {
+  "name": "FA white wine vinegar is allowed (audit rt)",
+  "ingredients": "آب، سرکه شراب سفید",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR fermented apple drink in brackets is haram (audit rt)",
+  "ingredients": "شراب التفاح (المخمر)",
+  "expect": "haram"
+ },
+ {
+  "name": "AR fermented apple drink without a space is haram (audit rt)",
+  "ingredients": "شراب التفاح(المخمر)",
+  "expect": "haram"
+ },
+ {
+  "name": "AR intoxicating apple drink (المسكر) is haram (audit rt)",
+  "ingredients": "شراب التفاح المسكر",
+  "expect": "haram"
+ },
+ {
+  "name": "AR non-alcoholic apple drink is not read as wine (audit rt)",
+  "ingredients": "شراب التفاح غير الكحولي",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR non-intoxicating apple syrup is allowed (audit rt)",
+  "ingredients": "شراب التفاح غير المسكر",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR honey drink with a share of alcohol is haram (audit rt)",
+  "ingredients": "شراب العسل مع نسبة من الكحول",
+  "expect": "haram"
+ },
+ {
+  "name": "PS gelatin marked not halal in one word (غیرحلال) stays doubtful (audit rt)",
+  "ingredients": "غیرحلال جیلاتین",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PS non-plant gelatin (غیرنباتي) stays doubtful (audit rt)",
+  "ingredients": "غیرنباتي جیلاتین",
+  "expect": "doubtful"
+ },
+ {
+  "name": "SO 'gelatin halal not being' stays doubtful (audit rt)",
+  "ingredients": "jelatiin xalaal ahayn",
+  "expect": "doubtful"
+ },
+ {
+  "name": "SO fish and beef gelatin stays doubtful (audit rt)",
+  "ingredients": "jelatiin kalluun iyo lo'",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PS fish and cow gelatin stays doubtful (audit rt)",
+  "ingredients": "جیلاتین د کب او غوا",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PS fish gelatin and sugar is allowed (audit rt)",
+  "ingredients": "کب جیلاتین او شکر",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FA layered chocolate after ZWNJ is not E120 (audit rt)",
+  "ingredients": "شکلات لایه‌ای 120",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FA jelly-like candy after ZWNJ is not E471 (audit rt)",
+  "ingredients": "پاستیل ژله‌ای 471",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FA Persian E 120 before a gram quantity is not E120 (audit rt)",
+  "ingredients": "شکلات لایه ای 120g",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FA Persian E 471 is still read as an E-number (audit rt)",
+  "ingredients": "امولسیفایر ای 471، شکر",
+  "expect": "doubtful"
  }
 ]
