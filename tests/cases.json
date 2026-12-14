@@ -5929,5 +5929,30 @@
   "name": "ID dipelihara is not Finnish meat (audit red team)",
   "ingredients": "ikan yang dipelihara",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "EN beer yeast is not beer",
+  "ingredients": "beer yeast, salt",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN beer yeast flakes are not beer",
+  "ingredients": "Beer Yeast Flakes",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN inactive beer yeast powder is not beer",
+  "ingredients": "inactive beer yeast powder",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN beer and yeast as separate ingredients stay haram",
+  "ingredients": "beer, yeast, salt",
+  "expect": "haram"
+ },
+ {
+  "name": "EN beer batter stays haram",
+  "ingredients": "beer batter (wheat flour, beer)",
+  "expect": "haram"
  }
 ]
