@@ -3388,5 +3388,121 @@
   "name": "EN no vegetarian rennet stays doubtful (audit)",
   "ingredients": "milk, salt, no vegetarian rennet",
   "expect": "doubtful"
+ },
+ {
+  "name": "EN animal , vegetable mono- and diglycerides stays doubtful (red team)",
+  "ingredients": "sugar, animal , vegetable mono- and diglycerides",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN animal;vegetable mono- and diglycerides stays doubtful (red team)",
+  "ingredients": "sugar, animal;vegetable mono- and diglycerides",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN animal: vegetable mono- and diglycerides stays doubtful (red team)",
+  "ingredients": "sugar, animal: vegetable mono- and diglycerides",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN animals, vegetable mono- and diglycerides stays doubtful (red team)",
+  "ingredients": "sugar, animals, vegetable mono- and diglycerides",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR animaux, mono- et diglycerides d'origine vegetale stays doubtful (red team)",
+  "ingredients": "sucre, animaux, mono- et diglycérides d'acides gras d'origine végétale",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL dierlijke , plantaardige mono- en diglyceriden stays doubtful (red team)",
+  "ingredients": "suiker, dierlijke , plantaardige mono- en diglyceriden",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Emulgator (tierisch; pflanzliche Mono- und Diglyceride) stays doubtful (red team)",
+  "ingredients": "Zucker, Emulgator (tierisch; pflanzliche Mono- und Diglyceride)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN mono- and diglycerides (vegetable), (animal) stays doubtful (red team)",
+  "ingredients": "sugar, mono- and diglycerides (vegetable), (animal)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "TR E471 (bitkisel), hayvansal stays doubtful (red team)",
+  "ingredients": "şeker, E471 (bitkisel), hayvansal",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN natural flavouring (animal) is doubtful (red team)",
+  "ingredients": "sugar, natural flavouring (animal)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN E471 (vegetable) or non-vegetable stays doubtful (red team)",
+  "ingredients": "sugar, E471 (vegetable) or non-vegetable",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN vegetable mono- and diglycerides or non-veg stays doubtful (red team)",
+  "ingredients": "sugar, vegetable mono- and diglycerides or non-veg",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN mono- and di-glycerides is doubtful (red team)",
+  "ingredients": "Emulsifier: Mono- and Di-glycerides of fatty acids",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DA mono- og diglycerider is doubtful (red team)",
+  "ingredients": "sukker, emulgator (mono- og diglycerider af fedtsyrer)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "SV mono- och diglycerider is doubtful (red team)",
+  "ingredients": "socker, emulgeringsmedel (mono- och diglycerider av fettsyror)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "CS mono- a diglyceridy is doubtful (red team)",
+  "ingredients": "cukr, emulgátor (mono- a diglyceridy mastných kyselin)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "Open Food Facts e471 tag still counts when the text says mono and di-glycerides (red team)",
+  "ingredients": "sugar, mono and di-glycerides",
+  "additives": [
+   "en:e471"
+  ],
+  "expect": "doubtful"
+ },
+ {
+  "name": "Open Food Facts e471 tag still counts when the text says mono- og diglycerider (red team)",
+  "ingredients": "sukker, mono- og diglycerider",
+  "additives": [
+   "en:e471"
+  ],
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN vegetable mono- and di-glycerides is plant E471 (red team)",
+  "ingredients": "sugar, vegetable mono- and di-glycerides",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN non-animal item is not an animal origin (red team)",
+  "ingredients": "sugar, non-animal, salt",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN cheese from ovine milk stays clean (red team)",
+  "ingredients": "cheese (pasteurised milk (ovine), salt, microbial rennet)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN colostrum (bovine) stays clean (red team)",
+  "ingredients": "colostrum (bovine), maltodextrin",
+  "expect": "no_forbidden"
  }
 ]

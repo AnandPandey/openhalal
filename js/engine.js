@@ -126,9 +126,10 @@
     // An emulsifier the ingredient list itself names (E471, E 472e, INS 471, or "mono- and diglycerides" for E471)
     // is judged from the list, where the label may say it is of plant origin. The Open Food Facts additive and
     // ingredient tags with the same code would otherwise flag it again, so they are not added. The Python
-    // engine uses the same two patterns.
+    // engine uses the same two patterns. Both only match what the animal-origin-additive rule itself flags in the
+    // text, so a tag is never dropped for a wording the text rule would miss ("mono og diglycerider").
     const NAMED_CODE = /(?<![a-z0-9])(?:e|ins(?: no\.?)?)[ .\-–]{0,2}(472[a-f]|47[1-7]|48[1-3]|49[1-5]|57[02])(?![0-9a-z])/g;
-    const NAMED_E471 = /mono[- ]{0,2}(?:[a-z&]+ ?)?di-?gl[iy][cs]eri/;
+    const NAMED_E471 = /(?<![a-z0-9_])mono[- ]*(?:(?:et|and|und|en|y|e|ve|ja|og|och|a|es|i|or|&)[- ]*)?di-?gl[iy][cs]eri[dt]/;
     function namedCodes(ingredients) {
       const text = normalize(ingredients);
       const named = new Set([...text.matchAll(NAMED_CODE)].map((m) => 'e' + m[1]));
