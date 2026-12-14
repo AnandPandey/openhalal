@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.2
 
 - Finnish: *liivate* (gelatin), *juoksute* (rennet), *karmiini* (E120) and *mono- ja diglyseridit* are found; *mikrobiologinen juoksute* and plant (*kasviperäinen*) mono- and diglycerides stay clean (issue #97), thanks to @5UM-4N (#98).
 - Arabic: لحم (meat) only matches at the start of a word, so acidity regulators (منظم الحموضة) and chickpea flour (دقيق الحمص) are no longer doubtful (issue #90), thanks to @MentalOfCrow (#99). The prefixes ال، و، ب، ف، ك، ل (اللحم، بلحم، للحم، فاللحم…) still count as meat.
@@ -10,6 +10,15 @@
 - Both engines read the modifier letter capital S (U+A7F1) and the outlined Latin letters and digits (U+1CCD6 to U+1CCF9) as plain letters. Node.js already did through its newer Unicode tables, Python did not, so *꟱chweinefleisch* was haram in JavaScript only. The same holds for the letters of Unicode 14 and 15 that Python 3.10 does not know: the modifier letters capital C, F and Q (U+A7F2 to U+A7F4, *ꟲochon*), Latin Extended-F (U+10780 to U+107BA) and the Cyrillic modifier and subscript letters (U+1E030 to U+1E06D).
 - Python CLI: CSV written to stdout (`openhalal --csv products.csv > results.csv`) no longer has a blank row after every row on Windows, and CSV, plain and `--json` output to a file or a pipe is UTF-8, so Arabic, Japanese or Russian ingredients no longer stop it with an encoding error.
 - scripts/validate_rules.py also compiles every pattern in Node.js (with the strict `u` flag too) and runs both engines on the texts of tests/cases.json: Python-only syntax (`(?i)`, `\Z`, `\A`, `{,n}`, possessive or atomic groups, `(?P<name>…)`), patterns that match an empty string, Python/JavaScript differences, a rewrite `replace` with any placeholder other than one `{0}`, and `keep` or `group` numbers above the number of groups are rejected. scripts/audit_patterns.py times JavaScript with the flags of js/engine.js and adds 100 kB runs of one- and two-letter words.
+
+- **Review of every merged contribution.** All rules added since 0.3 were re-tested with about 3,300 new adversarial inputs in both engines; the findings below are fixed and each has tests in tests/cases.json.
+- **Important fix (Arabic).** The Arabic negation (بدون، خالي من، لا يحتوي على) no longer reaches across a line break: *خالي من الغلوتين* on one line no longer erases *نبيذ* (wine) or *خنزير* (pork) on the next. It also no longer freezes on a long run of أو (or): the scan is now linear.
+- **Important fix (Japanese, Korean, Chinese).** A stated alcohol strength (*酒精度*, *アルコール分*, *알코올 도수*) followed by many spaces no longer slows the scan down.
+- Arabic: rum, wine and beer with a prefix (*والروم*, *للخمر*, *بالبيرة*), blood (*الدم*, *بلازما الدم*, but not *سكر الدم*), *عرق* (arak), pork gelatin with the plural *الخنازير*, rennet (*إنفحة*), carmine (*كارمين*, *قرمز* as a dye), E471 written in words, animal fat (*دهن حيواني*, *شحوم*) and cured meats (*سلامي*, *مرتديلا*) are found. More plain syrups are cleared (honey, agave, tapioca, grape, cane...), never when the item says fermented, intoxicating or alcohol; in Persian and Pashto, where شراب means wine, a fruit or honey word only clears it with the Arabic article.
+- Pashto, Dari and Somali: *پرته* (except) no longer reads as a negation, the Persian *خوگ* (pork) and *خون* (blood) are found, *biir* (beer) and *hilib* (meat) are found, and *سرکه شراب قرمز* (red wine vinegar) stays clean.
+- Japanese, Korean and Chinese: sake written alone between separators (*酒／*), rice and barley soju (*쌀소주*), cured pork (*サラミ*, *ペパロニ*, *살라미*, *萨拉米*), more wines and spirits (*ぶどう酒*, *ダークラム*, *果実酒*, *桂花酒*), gelatin (*吉利丁*), animal fats (*牛脂*, *鸡油*, *우지*), meat products, E471 and carmine names, and blood dishes (*毛血旺*) are found. Hemp seed (*햄프씨드*), mushrooms named after pigs (*猪肚菇*), vegetarian ham (*素火腿*), clear negations and fish gelatin no longer give false alarms.
+- German, Dutch and Finnish: pork with case endings (*sianlihaa*, *porsaanliha*, *kinkkua*, *pekonia*; issue #93), alcohol (*alkoholi*, *konjakki*, *olutta*, *rommirusinat*; issue #94), blood compounds (*Blutplasma*, *bloedplasma*, *verimakkara*), *Kassler*, Dutch minced meat and sausages (*half-om-half gehakt*, *rookworst*), *Vollmalzbier*, *Pils*, French and Italian charcuterie (*andouillette*, *rosette*, *ciauscolo*) and poultry or beef fats are found. Wine vinegar (*Rotwein-Essig*), rowan berries (*sorbier*), meringue marshmallows (*schuimspekjes*) and pastry *Schweineohren* no longer give false alarms.
+- Clearing exceptions: *animal or vegetable mono- and diglycerides* (any language, any order), *E471 (vegetable) or animal* and *non-vegetarian rennet* stay doubtful; only a plant or microbial origin that covers the whole item clears it.
 
 ## 0.4.1
 
