@@ -3098,6 +3098,46 @@
   "expect": "doubtful"
  },
  {
+  "name": "NL beef bacon with onion",
+  "ingredients": "runderspek, ui",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL beef bacon bits (vleeshouwerij rademarkt)",
+  "ingredients": "runderspekjes",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL lamb bacon",
+  "ingredients": "lamsspek",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL lamb bacon bits",
+  "ingredients": "lamsspekjes",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL turkey bacon",
+  "ingredients": "kalkoenspek",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL bacon bits with onion",
+  "ingredients": "spekjes, ui",
+  "expect": "haram"
+ },
+ {
+  "name": "NL breakfast bacon",
+  "ingredients": "ontbijtspek",
+  "expect": "haram"
+ },
+ {
+  "name": "NL beef bacon and pork bacon",
+  "ingredients": "runderspek, varkensspek",
+  "expect": "haram"
+ },
+ {
   "name": "IT salsiccia is meat, reported in #61",
   "ingredients": "salsiccia, sale, pepe",
   "expect": "doubtful"
@@ -5984,5 +6024,55 @@
   "name": "FI punainen paprika is not punssi (audit)",
   "ingredients": "punainen paprika, suola",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "Keep pork alert: Pizza (Teig, runder Salami, Käse)",
+  "ingredients": "Pizza (Teig, runder Salami, Käse)",
+  "expect": "haram"
+ },
+ {
+  "name": "Keep pork alert: runder Kochschinken, Salz",
+  "ingredients": "runder Kochschinken, Salz",
+  "expect": "haram"
+ },
+ {
+  "name": "Keep pork alert: lams jambon",
+  "ingredients": "lams jambon",
+  "expect": "haram"
+ },
+ {
+  "name": "Keep pork alert: lams saucisson",
+  "ingredients": "lams saucisson",
+  "expect": "haram"
+ },
+ {
+  "name": "Keep pork alert: runder spek",
+  "ingredients": "runder spek",
+  "expect": "haram"
+ },
+ {
+  "name": "Keep pork alert: runderspek, varkensspekjes",
+  "ingredients": "runderspek, varkensspekjes",
+  "expect": "haram"
+ },
+ {
+  "name": "NL attached cut Runder-spek",
+  "ingredients": "Runder-spek",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL attached cut lams-spek",
+  "ingredients": "lams-spek",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL attached cut lams-spekjes",
+  "ingredients": "lams-spekjes",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL attached cut gerookt lamsspek",
+  "ingredients": "gerookt lamsspek",
+  "expect": "doubtful"
  }
 ]
