@@ -6035,5 +6035,30 @@
  "name": "AR partly plant emulsifier stays doubtful (review 2026-12-15)",
  "ingredients": "جليسريدات أحادية وثنائية (نباتية جزئيا)",
  "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier then milk after the parentheses stays no_forbidden (review 2026-12-15)",
+ "ingredients": "مستحلبات (أحادي وثنائي الجليسريدات النباتية)، حليب بقر مجفف",
+ "expect": "no_forbidden"
+},
+{
+ "name": "AR plant emulsifier then camel in the same item stays doubtful (review 2026-12-15)",
+ "ingredients": "جليسريدات أحادية وثنائية نباتية (E471) ومن الإبل",
+ "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier then sheep in the same item stays doubtful (review 2026-12-15)",
+ "ingredients": "جليسريدات أحادية وثنائية نباتية (E471) ومن الأغنام",
+ "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier with غالبا stays doubtful (review 2026-12-15)",
+ "ingredients": "جليسريدات أحادية وثنائية (نباتية غالبا)",
+ "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier with في الغالب stays doubtful (review 2026-12-15)",
+ "ingredients": "جليسريدات أحادية وثنائية (نباتية في الغالب)",
+ "expect": "doubtful"
 }
 ]
