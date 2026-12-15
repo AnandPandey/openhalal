@@ -5929,5 +5929,35 @@
   "name": "ID dipelihara is not Finnish meat (audit red team)",
   "ingredients": "ikan yang dipelihara",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "FI gini is gin (audit)",
+  "ingredients": "sokeri, gini, sitruuna",
+  "expect": "haram"
+ },
+ {
+  "name": "FI punssi is arrack punch (audit)",
+  "ingredients": "punssi (2 %), sokeri",
+  "expect": "haram"
+ },
+ {
+  "name": "FI punssiaromi is an alcohol flavouring, doubtful (audit)",
+  "ingredients": "vehnäjauho, sokeri, punssiaromi",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FI inkivääri is ginger, not alcohol (audit)",
+  "ingredients": "inkivääri, sokeri",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FI ginseng is not gin (audit)",
+  "ingredients": "ginseng, vesi",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FI punainen paprika is not punssi (audit)",
+  "ingredients": "punainen paprika, suola",
+  "expect": "no_forbidden"
  }
 ]
