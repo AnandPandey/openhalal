@@ -169,6 +169,7 @@ Thank you to everyone who improved OpenHalal:
 - [@5UM-4N](https://github.com/5UM-4N): Finnish gelatin, rennet, carmine and mono-/diglycerides (#98)
 - [@MentalOfCrow](https://github.com/MentalOfCrow): Arabic meat word boundary (#99); Arabic glucose, hazelnut, maltitol and sorbitol syrups (#100)
 - [@Dani-Google](https://github.com/Dani-Google): English *beer yeast* is brewer's yeast, not beer (#106)
+- [@wxkesh07](https://github.com/wxkesh07): Finnish *gini* and *punssi* (#110)
 
 Your name goes here with your first merged pull request.
 

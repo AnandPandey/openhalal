@@ -3,6 +3,7 @@
 ## Unreleased
 
 - English *beer yeast* is brewer's yeast and no longer reads as beer; beer itself, *beer batter* and *beer, yeast* as two ingredients stay haram (issue #102), thanks to @Dani-Google (#106).
+- Finnish *gini* (gin) and *punssi* (punsch, an arrack liqueur) are alcoholic drinks; *punssiaromi* is an alcohol flavouring (doubtful), and *inkivääri* (ginger) and *ginseng* stay clean (issue #105), thanks to @wxkesh07 (#110).
 
 ## 0.4.2
 
