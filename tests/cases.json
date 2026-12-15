@@ -6015,5 +6015,25 @@
   "name": "AR transliterated mono diglyceride without و (review 2026-12-14)",
   "ingredients": "مونو داي جليسريد",
   "expect": "doubtful"
- }
+ },
+{
+ "name": "AR plant emulsifier then animal on the next line stays doubtful (review 2026-12-15)",
+ "ingredients": "مستحلب: جليسريدات أحادية وثنائية نباتية (E471)\nحيوانية",
+ "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier then animal after a semicolon stays doubtful (review 2026-12-15)",
+ "ingredients": "مستحلب: الجليسريدات الأحادية والثنائية نباتية (E471)؛ أو حيوانية",
+ "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier then cattle in the same item stays doubtful (review 2026-12-15)",
+ "ingredients": "دقيق، جليسريدات أحادية وثنائية نباتية (E471) ومن الأبقار",
+ "expect": "doubtful"
+},
+{
+ "name": "AR partly plant emulsifier stays doubtful (review 2026-12-15)",
+ "ingredients": "جليسريدات أحادية وثنائية (نباتية جزئيا)",
+ "expect": "doubtful"
+}
 ]
