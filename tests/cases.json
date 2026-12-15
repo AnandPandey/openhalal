@@ -6060,5 +6060,15 @@
  "name": "AR plant emulsifier with في الغالب stays doubtful (review 2026-12-15)",
  "ingredients": "جليسريدات أحادية وثنائية (نباتية في الغالب)",
  "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier then livestock in the same item stays doubtful (review 2026-12-15)",
+ "ingredients": "جليسريدات أحادية وثنائية نباتية (E471) ومن الماشية",
+ "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier with عادة stays doubtful (review 2026-12-15)",
+ "ingredients": "جليسريدات أحادية وثنائية (نباتية عادة)",
+ "expect": "doubtful"
 }
 ]
