@@ -244,7 +244,7 @@
     {
       "id": "alcoholic-drink-fi",
       "level": "haram",
-      "pattern": "(?<![a-z0-9_])(?![a-z]*(?:rommi|konjakki|viini|viina|likoori|viski|olut|siideri|samppanja)aromi)(?:[a-z]*viina(?!marj|etik|rypal)[a-z]*|konjakki[a-z]*|olu(?:t|en|et|tta|ita|eessa|essa|ella|een|iden)(?!hiiva|etik)[a-z]*|[a-z]*siideri(?!etik)[a-z]*|[a-z]*viini(?!etik|rypal|marj|happo|kivi|leh|kumi)[a-z]*|[a-z]*rommi[a-z]*|[a-z]*likoori[a-z]*|[a-z]*samppanja(?!etik)[a-z]*|[a-z]+(?<!s)olu(?:t|en|tta)(?![a-z]))",
+      "pattern": "(?<![a-z0-9_])(?![a-z]*(?:rommi|konjakki|viini|viina|likoori|viski|olut|siideri|samppanja|punssi)aromi)(?:[a-z]*viina(?!marj|etik|rypal)[a-z]*|konjakki[a-z]*|olu(?:t|en|et|tta|ita|eessa|essa|ella|een|iden)(?!hiiva|etik)[a-z]*|[a-z]*siideri(?!etik)[a-z]*|[a-z]*viini(?!etik|rypal|marj|happo|kivi|leh|kumi)[a-z]*|[a-z]*rommi[a-z]*|[a-z]*likoori[a-z]*|[a-z]*samppanja(?!etik)[a-z]*|gini[a-z]*|[a-z]*punssi[a-z]*|[a-z]+(?<!s)olu(?:t|en|tta)(?![a-z]))",
       "explanation": {
         "en": "Contains an alcoholic drink (wine, beer, spirits…) used as an ingredient: forbidden by consensus.",
         "fr": "Contient une boisson alcoolisée (vin, bière, alcool fort…) utilisée comme ingrédient : interdit par consensus.",
@@ -288,7 +288,7 @@
     {
       "id": "alcohol-fi",
       "level": "doubtful",
-      "pattern": "(?<![a-z0-9_])(?:alkoholi(?!ton|ttom)[a-z]*|[a-z]*(?:rommi|konjakki|viini|viina|likoori|viski|olut|siideri|samppanja)aromi[a-z]*)",
+      "pattern": "(?<![a-z0-9_])(?:alkoholi(?!ton|ttom)[a-z]*|[a-z]*(?:rommi|konjakki|viini|viina|likoori|viski|olut|siideri|samppanja|punssi)aromi[a-z]*)",
       "explanation": {
         "en": "Contains alcohol (ethanol) of unstated origin. Alcohol from wine or dates is forbidden; for other ethanol in small, non-intoxicating amounts (as in flavourings), scholars differ (Hanafi school, MUI, MUIS allow it). Check the source.",
         "fr": "Contient de l’alcool (éthanol) d’origine non précisée. L’alcool de vin ou de datte est interdit ; pour un autre éthanol en petite quantité non enivrante (comme dans les arômes), les avis divergent (école hanafite, MUI, MUIS l’autorisent). Vérifiez l’origine.",
