@@ -170,6 +170,7 @@ Thank you to everyone who improved OpenHalal:
 - [@MentalOfCrow](https://github.com/MentalOfCrow): Arabic meat word boundary (#99); Arabic glucose, hazelnut, maltitol and sorbitol syrups (#100)
 - [@Dani-Google](https://github.com/Dani-Google): English *beer yeast* is brewer's yeast, not beer (#106)
 - [@wxkesh07](https://github.com/wxkesh07): Finnish *gini* and *punssi* (#110)
+- [@mahammedyusuf-ai](https://github.com/mahammedyusuf-ai): Dutch beef and lamb bacon (*runderspek*, *lamsspek*) (#109)
 
 Your name goes here with your first merged pull request.
 
