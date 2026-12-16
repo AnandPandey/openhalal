@@ -171,6 +171,7 @@ Thank you to everyone who improved OpenHalal:
 - [@Dani-Google](https://github.com/Dani-Google): English *beer yeast* is brewer's yeast, not beer (#106)
 - [@wxkesh07](https://github.com/wxkesh07): Finnish *gini* and *punssi* (#110)
 - [@mahammedyusuf-ai](https://github.com/mahammedyusuf-ai): Dutch beef and lamb bacon (*runderspek*, *lamsspek*) (#109)
+- [@akshj17](https://github.com/akshj17): Persian brewed tea is not blood, French and Dutch game meats, US cheese enzymes (#111, #112, #113)
 
 Your name goes here with your first merged pull request.
 
