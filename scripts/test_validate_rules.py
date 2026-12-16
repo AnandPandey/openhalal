@@ -9,6 +9,15 @@ from scripts.validate_rules import RULES_PATH, SCHEMA_PATH, load_json, validate_
 
 
 class ValidateRulesTest(unittest.TestCase):
+    def test_long_unterminated_character_class(self):
+        if __package__:
+            from .validate_rules import _has_non_ascii_boundary
+        else:
+            from validate_rules import _has_non_ascii_boundary
+
+        pattern = "[" * 10_000 + r"\bé"
+        self.assertFalse(_has_non_ascii_boundary(pattern))
+
     @classmethod
     def setUpClass(cls) -> None:
         cls.rules = load_json(RULES_PATH)
@@ -66,6 +75,19 @@ class ValidateRulesTest(unittest.TestCase):
             any(error.startswith(path) and text in error for error in errors),
             errors,
         )
+
+    def test_non_ascii_word_boundaries_are_rejected(self) -> None:
+        for pattern in (r"\bсвинина\b", r"\bसूअर", r"豚\b"):
+            with self.subTest(pattern=pattern):
+                rules = copy.deepcopy(self.rules)
+                rules["rules"][0]["pattern"] = pattern
+                self.assert_pattern_error(rules, "$.rules[0].pattern:", "pork-ar")
+
+    def test_ascii_boundaries_and_plain_arabic_are_valid(self) -> None:
+        rules = copy.deepcopy(self.rules)
+        rules["rules"][0]["pattern"] = r"\bporc\b"
+        rules["rules"][1]["pattern"] = "خنزير"
+        self.assertEqual(validate_document(rules, self.schema), [])
 
     def test_python_only_syntax_is_rejected(self) -> None:
         # Each of these compiles in Python (3.11 and later for possessive and atomic groups) but breaks

@@ -11,6 +11,12 @@
  {
   "name": "FR pork gelatin",
   "ingredients": "sucre, gélatine de porc, arôme",
+  "found": [
+   "gelatine de porc"
+  ],
+  "rules": [
+   "pork-gelatin"
+  ],
   "expect": "haram",
   "reasons": 1
  },
@@ -2059,6 +2065,12 @@
  {
   "name": "CN brandy",
   "ingredients": "白兰地、糖",
+  "found": [
+   "白兰地"
+  ],
+  "rules": [
+   "alcoholic-drink-zh"
+  ],
   "expect": "haram"
  },
  {
@@ -2074,6 +2086,12 @@
  {
   "name": "CN ethanol is doubtful",
   "ingredients": "水、乙醇、香精",
+  "found": [
+   "乙醇"
+  ],
+  "rules": [
+   "alcohol-zh"
+  ],
   "expect": "doubtful"
  },
  {
@@ -2084,6 +2102,12 @@
  {
   "name": "JA wine",
   "ingredients": "ワイン、砂糖",
+  "found": [
+   "ワイン"
+  ],
+  "rules": [
+   "alcoholic-drink-ja"
+  ],
   "expect": "haram"
  },
  {
@@ -3035,6 +3059,12 @@
  {
   "name": "FI juoksute",
   "ingredients": "maito, suola, hapate, juoksute",
+  "found": [
+   "juoksute"
+  ],
+  "rules": [
+   "rennet"
+  ],
   "expect": "doubtful"
  },
  {
@@ -4183,11 +4213,23 @@
  {
   "name": "AR mortadella is doubtful (audit)",
   "ingredients": "مرتديلا",
+  "found": [
+   "مرتديلا"
+  ],
+  "rules": [
+   "meat-ar"
+  ],
   "expect": "doubtful"
  },
  {
   "name": "AR salami (سلامي) is doubtful (audit)",
   "ingredients": "سلامي",
+  "found": [
+   "سلامي"
+  ],
+  "rules": [
+   "meat-ar"
+  ],
   "expect": "doubtful"
  },
  {
@@ -5028,6 +5070,12 @@
  {
   "name": "ZH salami is haram (audit)",
   "ingredients": "萨拉米、奶酪",
+  "found": [
+   "萨拉米"
+  ],
+  "rules": [
+   "pork-zh"
+  ],
   "expect": "haram"
  },
  {
@@ -5058,6 +5106,12 @@
  {
   "name": "ZH sweet fermented rice (甜酒) is doubtful like 酒酿 (audit)",
   "ingredients": "甜酒",
+  "found": [
+   "甜酒"
+  ],
+  "rules": [
+   "alcohol-zh"
+  ],
   "expect": "doubtful"
  },
  {
@@ -6038,6 +6092,12 @@
  {
   "name": "FI punssi is arrack punch (audit)",
   "ingredients": "punssi (2 %), sokeri",
+  "found": [
+   "punssi"
+  ],
+  "rules": [
+   "alcoholic-drink-fi"
+  ],
   "expect": "haram"
  },
  {

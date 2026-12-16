@@ -16,6 +16,18 @@ Thank you. Most improvements here need no programming: a missing word, a new lan
 4. If you add a language, add its translation to the `explanation` of each rule (`"tr": "..."`).
 5. Add at least one test case that fails before your change and passes after.
 
+## Check the highlighted words
+
+In `tests/cases.json`, add optional `"found": ["gelatine de porc"]` and
+`"rules": ["pork-gelatin"]` to check the exact text and rule ID for each reason.
+Both runners compare each list independently, ignoring order and keeping duplicates.
+
+Avoid `\b` next to non-ASCII letters. [Python re](https://docs.python.org/3/library/re.html)
+uses Unicode word characters by default, but [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions/Word_boundary_assertion)
+uses ASCII word characters even with `u`. OpenHalal sets `re.ASCII` in Python too,
+so both engines miss `свинина` in `свинина, соль` with `\bсвинина\b`.
+Use plain alternatives as in `pork-ar` (`خنزير|بيكون|جامبون|خنازير`).
+
 ## Run the tests
 
 ```bash
