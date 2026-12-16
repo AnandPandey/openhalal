@@ -4086,6 +4086,41 @@
   "expect": "doubtful"
  },
  {
+  "name": "AR mono- and diglycerides, noun first (issue #104)",
+  "ingredients": "مستحلب (جليسريدات أحادية وثنائية للأحماض الدهنية)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR mono- and diglycerides, transliterated (issue #104)",
+  "ingredients": "مونو وداي جليسريد",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR emulsifiers list, noun first (issue #104)",
+  "ingredients": "مستحلبات: جليسريدات أحادية وثنائية",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR mono- and diglycerides, adjective first stay doubtful (issue #104)",
+  "ingredients": "أحادي وثنائي الجليسريدات",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR plant mono- and diglycerides, noun first stay clean (issue #104)",
+  "ingredients": "جليسريدات أحادية وثنائية (نباتية)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR plant mono- and diglycerides, transliterated stay clean (issue #104)",
+  "ingredients": "مونو وداي جليسريد (نباتي)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR plant or animal mono- and diglycerides, noun first stay doubtful (issue #104)",
+  "ingredients": "جليسريدات أحادية وثنائية (نباتية) أو حيوانية",
+  "expect": "doubtful"
+ },
+ {
   "name": "AR tapioca syrup (شراب التابيوكا) is not alcohol (audit)",
   "ingredients": "مكونات: ماء، شراب التابيوكا، سكر",
   "expect": "no_forbidden"
@@ -6135,4 +6170,195 @@
   "ingredients": "gerookt lamsspek",
   "expect": "doubtful"
  }
+,
+ {
+  "name": "AR plant then animal after INS 471 in the same parenthesis (review 2026-12-14)",
+  "ingredients": "مستحلب (جليسريدات أحادية وثنائية من مصدر نباتي (INS 471)، ومن مصدر حيواني)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR plant then animal after the E-number group (review 2026-12-14)",
+  "ingredients": "مستحلب: جليسريدات أحادية وثنائية (نباتية) (e471) من مصدر حیوانی",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR plant and animal in the same parenthesis, comma inside (review 2026-12-14)",
+  "ingredients": "مستحلب: جليسريدات أحادية وثنائية (نباتية، حيوانية)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR animal origin inside the name, plant after (review 2026-12-14)",
+  "ingredients": "جليسريدات أحادية (حيوانية) وثنائية (نباتية)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR transliterated mono diglyceride without و (review 2026-12-14)",
+  "ingredients": "مونو داي جليسريد",
+  "expect": "doubtful"
+ },
+{
+ "name": "AR plant emulsifier then animal on the next line stays doubtful (review 2026-12-15)",
+ "ingredients": "مستحلب: جليسريدات أحادية وثنائية نباتية (E471)\nحيوانية",
+ "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier then animal after a semicolon stays doubtful (review 2026-12-15)",
+ "ingredients": "مستحلب: الجليسريدات الأحادية والثنائية نباتية (E471)؛ أو حيوانية",
+ "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier then cattle in the same item stays doubtful (review 2026-12-15)",
+ "ingredients": "دقيق، جليسريدات أحادية وثنائية نباتية (E471) ومن الأبقار",
+ "expect": "doubtful"
+},
+{
+ "name": "AR partly plant emulsifier stays doubtful (review 2026-12-15)",
+ "ingredients": "جليسريدات أحادية وثنائية (نباتية جزئيا)",
+ "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier then milk after the parentheses stays no_forbidden (review 2026-12-15)",
+ "ingredients": "مستحلبات (أحادي وثنائي الجليسريدات النباتية)، حليب بقر مجفف",
+ "expect": "no_forbidden"
+},
+{
+ "name": "AR plant emulsifier then camel in the same item stays doubtful (review 2026-12-15)",
+ "ingredients": "جليسريدات أحادية وثنائية نباتية (E471) ومن الإبل",
+ "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier then sheep in the same item stays doubtful (review 2026-12-15)",
+ "ingredients": "جليسريدات أحادية وثنائية نباتية (E471) ومن الأغنام",
+ "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier with غالبا stays doubtful (review 2026-12-15)",
+ "ingredients": "جليسريدات أحادية وثنائية (نباتية غالبا)",
+ "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier with في الغالب stays doubtful (review 2026-12-15)",
+ "ingredients": "جليسريدات أحادية وثنائية (نباتية في الغالب)",
+ "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier then livestock in the same item stays doubtful (review 2026-12-15)",
+ "ingredients": "جليسريدات أحادية وثنائية نباتية (E471) ومن الماشية",
+ "expect": "doubtful"
+},
+{
+ "name": "AR plant emulsifier with عادة stays doubtful (review 2026-12-15)",
+ "ingredients": "جليسريدات أحادية وثنائية (نباتية عادة)",
+ "expect": "doubtful"
+},
+{
+ "name": "FA brewed tea is not blood",
+ "ingredients": "چای دم کرده",
+ "expect": "no_forbidden"
+},
+{
+ "name": "FA borage infusion is not blood",
+ "ingredients": "گل گاوزبان دم کرده، آب",
+ "expect": "no_forbidden"
+},
+{
+ "name": "FA steeped tea is not blood",
+ "ingredients": "چای دم کشیده",
+ "expect": "no_forbidden"
+},
+{
+ "name": "FA brewing verb is not blood",
+ "ingredients": "دم کردن",
+ "expect": "no_forbidden"
+},
+{
+ "name": "FA herbal infusion (دم نوش) is not blood",
+ "ingredients": "دم نوش گیاهی",
+ "expect": "no_forbidden"
+},
+{
+ "name": "FA herbal tea is not blood",
+ "ingredients": "دمنوش گیاهی",
+ "expect": "no_forbidden"
+},
+{
+ "name": "AR blood with comma stays haram",
+ "ingredients": "دم، ملح",
+ "expect": "haram"
+},
+{
+ "name": "AR blood plasma stays haram",
+ "ingredients": "بلازما الدم",
+ "expect": "haram"
+},
+{
+ "name": "FA blood (خون) stays haram",
+ "ingredients": "خون",
+ "expect": "haram"
+},
+{
+ "name": "FR real product 3113010128781: foie gras d'oie",
+ "ingredients": "Foie gras d'oie, eau, sel",
+ "expect": "doubtful"
+},
+{
+ "name": "FR rabbit",
+ "ingredients": "cuisses de lapin, sel",
+ "expect": "doubtful"
+},
+{
+ "name": "NL konijn",
+ "ingredients": "konijn, zout, peper",
+ "expect": "doubtful"
+},
+{
+ "name": "FR soie is not oie",
+ "ingredients": "papier de soie, sucre",
+ "expect": "no_forbidden"
+},
+{
+ "name": "US real product 0007203671928: cheddar with enzymes",
+ "ingredients": "Cheddar Cheese (Cultured Pasteurized Milk, Salt, Enzymes)",
+ "expect": "doubtful"
+},
+{
+ "name": "US cheese culture, enzymes",
+ "ingredients": "pasteurized milk, cheese culture, enzymes",
+ "expect": "doubtful"
+},
+{
+ "name": "US calcium chloride, and enzymes",
+ "ingredients": "Cheddar cheese (pasteurized milk, cheese culture, calcium chloride, and enzymes)",
+ "expect": "doubtful"
+},
+{
+ "name": "US salt, cultures, enzymes",
+ "ingredients": "Monterey Jack cheese (pasteurized milk, salt, cultures, enzymes)",
+ "expect": "doubtful"
+},
+{
+ "name": "US flour enzymes stay clean",
+ "ingredients": "enriched flour (wheat flour, niacin, reduced iron, enzymes), water, salt",
+ "expect": "no_forbidden"
+},
+{
+ "name": "FA blood followed by an Arabic comma (خون، نمک)",
+ "ingredients": "خون، نمک",
+ "expect": "haram"
+},
+{
+ "name": "PS blood followed by an Arabic comma (وینه، مالګه)",
+ "ingredients": "وینه، مالګه",
+ "expect": "haram"
+},
+{
+ "name": "FA blood in a list (نمک، خون؛ آب)",
+ "ingredients": "نمک، خون؛ آب",
+ "expect": "haram"
+},
+{
+ "name": "FA Khonsar cheese is not blood",
+ "ingredients": "پنیر خونسار",
+ "expect": "no_forbidden"
+}
 ]

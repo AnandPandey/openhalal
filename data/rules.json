@@ -151,7 +151,7 @@
     {
       "id": "blood",
       "level": "haram",
-      "pattern": "\\b(?:blood|blut|sang(?! choy)|sangre(?! de drago)|sangue|bloed|krew)\\b(?! ?oranges?\\b| d'orange)|\\b(?:boudin noir|black pudding|blutwurst|morcilla|sanguinacci?o|bloedworst|kaszanka|blodpudding|blodkorv)\\b|(?:猪|豬|鸭|鴨|鸡|雞|牛|羊|鹅|鵝)血|血豆腐|血肠|血腸|선지|(?:^|(?<=[\\s(،,:]))دم(?=$|[\\s)،,.:])|\\bboudins? (?:antillais|creoles?|rouges?)\\b",
+      "pattern": "\\b(?:blood|blut|sang(?! choy)|sangre(?! de drago)|sangue|bloed|krew)\\b(?! ?oranges?\\b| d'orange)|\\b(?:boudin noir|black pudding|blutwurst|morcilla|sanguinacci?o|bloedworst|kaszanka|blodpudding|blodkorv)\\b|(?:猪|豬|鸭|鴨|鸡|雞|牛|羊|鹅|鵝)血|血豆腐|血肠|血腸|선지|(?:^|(?<=[\\s(،,:]))دم(?!(?:[\\s\\u200c]+)(?:کرده|کردن|کشیده|نوش)(?=$|[\\s)،,.:]))(?=$|[\\s)،,.:])|\\bboudins? (?:antillais|creoles?|rouges?)\\b",
       "explanation": {
         "en": "Blood (blood sausage, black pudding, blood tofu): forbidden whatever the animal.",
         "fr": "Sang (boudin noir, morcilla, tofu de sang) : interdit quel que soit l’animal.",
@@ -201,7 +201,7 @@
     {
       "id": "blood-so-ps",
       "level": "haram",
-      "pattern": "\\bdhiig[a-z]*|(?<![\\u0600-\\u06ff])وین[هېیو](?![\\u0600-\\u06ff])|(?<![\\u0600-\\u06ff])خون(?![\\u0600-\\u06ff])",
+      "pattern": "\\bdhiig[a-z]*|(?<![ء-غف-يٮ-ۓەۺ-ۿݐ-ݿ])وین[هېیو](?![ء-غف-يٮ-ۓەۺ-ۿݐ-ݿ])|(?<![ء-غف-يٮ-ۓەۺ-ۿݐ-ݿ])خون(?![ء-غف-يٮ-ۓەۺ-ۿݐ-ݿ])",
       "explanation": {
         "en": "Blood: forbidden whatever the animal.",
         "fr": "Sang : interdit quel que soit l’animal.",
@@ -212,7 +212,7 @@
     {
       "id": "blood-ar",
       "level": "haram",
-      "pattern": "(?<![ء-يٮ-ۓەۺ-ۿݐ-ݿ])(?<!سكر )(?<!السكر )(?<!ضغط )(?<!الضغط )(?<!في )(?<!فقر )(?<!خلايا )(?<!كريات )(?<!كرات )(?<!تدفق )(?<!دوران )(?<!تكوين )(?<!فصيلة )(?<!فصيله )(?<!زمرة )(?<!تخثر )(?<!تجلط )(?<!نقل )(?<!سيولة )(?<!مجرى )(?<!لزوجة )(?<!مستوى )(?<!مستويات )(?<!كوليسترول )(?<!الكوليسترول )(?<!كولسترول )(?<!الكولسترول )(?<!صحة )(?<!دهون )(?<!شرايين )(?<!أوعية )(?<!اوعية )(?<!نقص )(?<!صفائح )(?<!تنقية )(?<!تقوية )(?<!شحوم )(?<!الشحوم )(?<!جلوكوز )(?<!الجلوكوز )(?<!غلوكوز )(?<!الغلوكوز )(?<!جليكوز )(?<!الجليكوز )(?:[وف]?(?:بال|ال)|[وفب])?(?:دم|دماء)(?![ء-يٮ-ۓەۺ-ۿݐ-ݿ])(?!\\|(?:نوش|[كک]رد|پخت))",
+      "pattern": "(?<![ء-يٮ-ۓەۺ-ۿݐ-ݿ])(?<!سكر )(?<!السكر )(?<!ضغط )(?<!الضغط )(?<!في )(?<!فقر )(?<!خلايا )(?<!كريات )(?<!كرات )(?<!تدفق )(?<!دوران )(?<!تكوين )(?<!فصيلة )(?<!فصيله )(?<!زمرة )(?<!تخثر )(?<!تجلط )(?<!نقل )(?<!سيولة )(?<!مجرى )(?<!لزوجة )(?<!مستوى )(?<!مستويات )(?<!كوليسترول )(?<!الكوليسترول )(?<!كولسترول )(?<!الكولسترول )(?<!صحة )(?<!دهون )(?<!شرايين )(?<!أوعية )(?<!اوعية )(?<!نقص )(?<!صفائح )(?<!تنقية )(?<!تقوية )(?<!شحوم )(?<!الشحوم )(?<!جلوكوز )(?<!الجلوكوز )(?<!غلوكوز )(?<!الغلوكوز )(?<!جليكوز )(?<!الجليكوز )(?:[وف]?(?:بال|ال)|[وفب])?(?:دم|دماء)(?![ء-يٮ-ۓەۺ-ۿݐ-ݿ])(?!\\|(?:نوش|[كک]رد|پخت)|[\\s\\u200c]+(?:کرده|کردن|کشیده|نوش)(?=$|[\\s)،,.:]))",
       "explanation": {
         "en": "Blood (blood sausage, black pudding, blood tofu): forbidden whatever the animal.",
         "fr": "Sang (boudin noir, morcilla, tofu de sang) : interdit quel que soit l’animal.",
@@ -453,7 +453,7 @@
     {
       "id": "rennet",
       "level": "doubtful",
-      "pattern": "\\b(?:presures?|rennets?|lab(?![- ]tested)|labferment[a-z]*|(?:kalber|kaelber|kalbs|rinder|tier)lab|cuajos?|caglio|coalho|cheag|chymosin[a-z]*|pepsin[a-z]*|enzymes? coagulantes?|(?:animal|calf|kid|lamb) (?:lipases?|enzymes?)|(?<!microbial )(?<!fungal )lipases?|podpuszczk[a-z]*|lope(?! de)|lobe|juoksete|juoksute|syridl[a-z]*|oltoenzim[a-z]*|lipases? animales?)\\b|(?:enzymes?|coagulants?|coagulating enzymes?) \\((?:animal[a-z]*|calf|calves|veal|kid|lamb|bovine|ovine|caprine|porcine)\\)|\\bcultures?,? salt,? (?:and )?enzymes?\\b(?! ?\\((?:microbial|vegetable|vegetarian|non[- ]animal|fungal)\\b)|(?:(?<=sel, )|(?<=salt, )|(?<=salz, )|(?<=sale, )|(?<=sal, ))coagulants?\\b(?! ?\\(| (?:microbiens?|microbial|mikrobiell\\w*|vegetal\\w*|vegetable|fongiques?|fungal|non[- ]animal)\\b)|πυτι[αά]|сычужн[а-яё]* фермент[а-яё]*|stremsel\\b|peynir mayasi|sirden mayasi|hayvansal maya[a-z]*",
+      "pattern": "\\b(?:presures?|rennets?|lab(?![- ]tested)|labferment[a-z]*|(?:kalber|kaelber|kalbs|rinder|tier)lab|cuajos?|caglio|coalho|cheag|chymosin[a-z]*|pepsin[a-z]*|enzymes? coagulantes?|(?:animal|calf|kid|lamb) (?:lipases?|enzymes?)|(?<!microbial )(?<!fungal )lipases?|podpuszczk[a-z]*|lope(?! de)|lobe|juoksete|juoksute|syridl[a-z]*|oltoenzim[a-z]*|lipases? animales?)\\b|(?:enzymes?|coagulants?|coagulating enzymes?) \\((?:animal[a-z]*|calf|calves|veal|kid|lamb|bovine|ovine|caprine|porcine)\\)|(?:\\b(?:cheese,? )?cultures?,? (?:salt,? |calcium chloride,? )*(?:and )?enzymes?\\b|\\bsalt,? (?:cheese )?cultures?,? (?:and )?enzymes?\\b|\\b(?:cheese|cheddar|mozzarella|monterey jack|colby|swiss|parmesan|provolone|gouda)\\b[^()\\[\\]\\n]{0,80}\\([^()\\n]{0,120}\\b(?:cultured [^()\\n]{0,40}milk|cheese cultures?|cultures?|calcium chloride|salt)[^()\\n]{0,60},\\s*(?:and )?enzymes?\\b)(?! ?\\((?:microbial|vegetable|vegetarian|non[- ]animal|fungal)\\b)|(?:(?<=sel, )|(?<=salt, )|(?<=salz, )|(?<=sale, )|(?<=sal, ))coagulants?\\b(?! ?\\(| (?:microbiens?|microbial|mikrobiell\\w*|vegetal\\w*|vegetable|fongiques?|fungal|non[- ]animal)\\b)|πυτι[αά]|сычужн[а-яё]* фермент[а-яё]*|stremsel\\b|peynir mayasi|sirden mayasi|hayvansal maya[a-z]*",
       "explanation": {
         "en": "Rennet: may come from an animal not slaughtered according to the rite.",
         "fr": "Présure : peut venir d’un animal non abattu selon le rite.",
@@ -521,7 +521,7 @@
     {
       "id": "animal-origin-additive-ar",
       "level": "doubtful",
-      "pattern": "(?<![ء-ي])(?:[وف]?(?:بال|لل|ال)|[وف])?[أاإ]حادي(?:\\s*(?:و|أو|او|-|/|&)\\s*(?:ال)?ثنائي|\\s+(?:ال)?ثنائي)?\\s+(?:ال)?[جغ]لي?سي?ريد",
+      "pattern": "(?<![ء-ي])(?:[وف]?(?:بال|لل|ال)|[وف])?(?:[أاإ]حادي(?:\\s*(?:و|أو|او|-|/|&)\\s*(?:ال)?ثنائي|\\s+(?:ال)?ثنائي)?\\s+(?:ال)?[جغ]لي?سي?ريد|(?:ال)?[جغ]لي?سي?ريد(?:ات)?\\s+(?:ال)?[أاإ]حادي(?:[ةه])?\\s*(?:و|أو|او|-|/|&)\\s*(?:ال)?ثنائي(?:[ةه])?|مونو\\s*(?:(?:و|أو|او|-|/|&)\\s*)?دا[يى]\\s*[جغ]لي?سي?ريد(?:ات)?|(?:ال)?[جغ]لي?سي?ريد(?:ات)?\\s+(?:ال)?[أاإ]حادي(?:[ةه])?\\s*\\([^)]{0,40}?(?:حيوان|حیوان)[^)]{0,40}?\\))",
       "explanation": {
         "en": "Additive that may be of animal origin (possibly pork) when the manufacturer does not say.",
         "fr": "Additif qui peut être d’origine animale (porc possible) si le fabricant ne précise pas.",
@@ -610,7 +610,7 @@
     {
       "id": "meat",
       "level": "doubtful",
-      "pattern": "\\b(poulet|dinde|boeuf|veau|agneau|mouton|canard|viande|volaille|chicken|beef|turkey|lamb|mutton|veal|duck|meat|poultry|merguez|kebab|rinder\\w*|rindfleisch|vom rind|huhn|hahnchen|hendl|pute|truthahn|lamm|kalb\\w*|fleisch\\w*|gefluegel|geflugel|kip|kalkoen|rundvlees|vlees|gevogelte|tavuk|hindi|dana|sigir|kuzu|pollo|pavo|ternera|vacuno|carne|cordero|manzo|vitello|agnello|tacchino|hogget|viandes|volailles|sausages?|saucisses?|salchichas?|salsicc(?:e|ia)|boudins?|[a-z]*wurst[a-z]*|puten[a-z]*|puter|(?:truthahn|hahnchen|huhner|gefluegel|geflugel|rind|kalb|lamm|schaf|ziegen|enten|gans|ganse|hirsch|reh|pferde|wild)(?:fleisch|brust|keule|filet|schnitzel|hack|leber)[a-z]*|(?:kip|kippen|kalkoen|runder|rund|lams|kalfs|eenden)(?:vlees|filet|gehakt|borst|dij|spek)[a-z]*)\\b|(?<![ء-ي])(?:[وف]?(?:بال|كال|لل|ال|ب|ك|ل)|[وف])?لحم|لحوم|دجاج|سجق|نقانق|腊肉|臘肉|ديك رومي|دهون? حيواني|شحم|غوښ[هې]|牛肉|鶏肉|鸡肉|雞肉|羊肉|鴨肉|鸭肉|火鸡|火雞|チキン|ビーフ|(?<!魚肉)ソーセージ|香肠|香腸|닭고기|닭가슴살|소고기|쇠고기|양고기|오리고기|(?<!어육)소시지|ラム肉|マトン",
+      "pattern": "\\b(poulet|dinde|boeuf|veau|agneau|mouton|canard|oies?|lapins?|cailles?|pintades?|chevreuils?|cerfs?|faisans?|gans|ganzen|eend|eenden|konijn(?:en)?|kwartels?|hert(?:en)?|viande|volaille|chicken|beef|turkey|lamb|mutton|veal|duck|meat|poultry|merguez|kebab|rinder\\w*|rindfleisch|vom rind|huhn|hahnchen|hendl|pute|truthahn|lamm|kalb\\w*|fleisch\\w*|gefluegel|geflugel|kip|kalkoen|rundvlees|vlees|gevogelte|tavuk|hindi|dana|sigir|kuzu|pollo|pavo|ternera|vacuno|carne|cordero|manzo|vitello|agnello|tacchino|hogget|viandes|volailles|sausages?|saucisses?|salchichas?|salsicc(?:e|ia)|boudins?|[a-z]*wurst[a-z]*|puten[a-z]*|puter|(?:truthahn|hahnchen|huhner|gefluegel|geflugel|rind|kalb|lamm|schaf|ziegen|enten|gans|ganse|hirsch|reh|pferde|wild)(?:fleisch|brust|keule|filet|schnitzel|hack|leber)[a-z]*|(?:kip|kippen|kalkoen|runder|rund|lams|kalfs|eenden)(?:vlees|filet|gehakt|borst|dij|spek)[a-z]*)\\b|(?<![ء-ي])(?:[وف]?(?:بال|كال|لل|ال|ب|ك|ل)|[وف])?لحم|لحوم|دجاج|سجق|نقانق|腊肉|臘肉|ديك رومي|دهون? حيواني|شحم|غوښ[هې]|牛肉|鶏肉|鸡肉|雞肉|羊肉|鴨肉|鸭肉|火鸡|火雞|チキン|ビーフ|(?<!魚肉)ソーセージ|香肠|香腸|닭고기|닭가슴살|소고기|쇠고기|양고기|오리고기|(?<!어육)소시지|ラム肉|マトン",
       "explanation": {
         "en": "Contains meat: without halal certification, the slaughter is not guaranteed.",
         "fr": "Contient de la viande : sans certification halal, l’abattage n’est pas garanti.",
@@ -961,8 +961,8 @@
     },
     {
       "id": "plant-emulsifier-ar",
-      "pattern": "(?<![ء-ي])(?:[وف]?(?:بال|لل|ال)|[وف])?[أاإ]حادي(?:\\s*(?:و|أو|او|-|/|&)\\s*(?:ال)?ثنائي|\\s+(?:ال)?ثنائي)?\\s+(?:ال)?[جغ]لي?سي?ريد[ء-ي]*(?:\\s+(?:لل|ال)?[أا]حماض\\s+(?:ال)?دهني[ةه])?(?:[ \\t]*\\([ \\t]*|[ \\t]+)(?:من[ \\t]+)?(?:مصدر[ \\t]+)?(?:ال)?نباتي[ةه]?(?![ء-ي])[ \\t]*\\)?(?![^،,;؛:\\[\\]\\n]{0,40}?(?:حيوان|عجل|عجول|بقر|خنزير|خنازير|ماعز|غنم|ضأن|حملان|(?<![ء-ي])(?:أو|او)(?![ء-ي])))(?:[ \\t]*\\((?:e|ins)[ .-]?(?:471|472[a-f]?)\\))?",
-      "why": "Arabic mono- and diglycerides (أحادي وثنائي الجليسريدات) that the label says are of plant origin, right after the name: \"أحادي وثنائي الجليسريدات النباتية\", \"(نباتي)\", \"من مصدر نباتي\". Not when an animal source or أو (or) follows in the same item."
+      "pattern": "(?<![ء-ي])(?:[وف]?(?:بال|لل|ال)|[وف])?(?:[أاإ]حادي(?:\\s*(?:و|أو|او|-|/|&)\\s*(?:ال)?ثنائي|\\s+(?:ال)?ثنائي)?\\s+(?:ال)?[جغ]لي?سي?ريد[ء-ي]*|(?:ال)?[جغ]لي?سي?ريد(?:ات)?\\s+(?:ال)?[أاإ]حادي(?:[ةه])?\\s*(?:و|أو|او|-|/|&)\\s*(?:ال)?ثنائي(?:[ةه])?|مونو\\s*(?:(?:و|أو|او|-|/|&)\\s*)?دا[يى]\\s*[جغ]لي?سي?ريد(?:ات)?)(?:\\s+(?:لل|ال)?[أا]حماض\\s+(?:ال)?دهني[ةه])?(?:[ \\t]*\\([ \\t]*|[ \\t]+)(?:من[ \\t]+)?(?:مصدر[ \\t]+)?(?:ال)?نباتي[ةه]?(?![ء-ي])(?![ \\t]*(?:جزئ|غالب|عادة|في[ \\t]+الغالب))(?:[ \\t]*\\)(?![ \\t]*[،,]))?(?:[ \\t]*\\((?:e|ins)[ .-]?(?:471|472[a-f]?)\\))?(?!(?!\\)[ \\t]*[،,])[^;؛:\\n]{0,60}?(?:حيوان|حیوان|عجل|عجول|بقر|أبقار|ابقار|إبل|ابل|أغنام|اغنام|ماشية|خنزير|خنازير|ماعز|غنم|ضأن|حملان|(?<![ء-ي])(?:أو|او)(?![ء-ي])))(?!(?!\\)[ \\t]*[،,])[^;:\\n]{0,60}?\\n[ \\t]*(?!\\)[ \\t]*[،,])[^;:\\n]{0,60}?(?:حيوان|حیوان|عجل|عجول|بقر|أبقار|ابقار|إبل|ابل|أغنام|اغنام|ماشية|خنزير|خنازير|ماعز|غنم|ضأن|حملان|(?<![ء-ي])(?:أو|او)(?![ء-ي])))(?!(?!\\)[ \\t]*[،,])[^;:\\n]{0,60}?[;؛][ \\t]*(?!\\)[ \\t]*[،,])[^;:\\n]{0,60}?(?:حيوان|حیوان|عجل|عجول|بقر|أبقار|ابقار|إبل|ابل|أغنام|اغنام|ماشية|خنزير|خنازير|ماعز|غنم|ضأن|حملان|(?<![ء-ي])(?:أو|او)(?![ء-ي])))",
+      "why": "Arabic mono- and diglycerides in either word order (أحادي وثنائي الجليسريدات, جليسريدات أحادية وثنائية, مونو وداي جليسريد) that the label says are of plant origin, right after the name: \"أحادي وثنائي الجليسريدات النباتية\", \"جليسريدات أحادية وثنائية (نباتية)\", \"من مصدر نباتي\". Not when an animal source or أو (or) follows in the same item, including after a single line break (\"… نباتية (E471)\\nحيوانية\") or after a semicolon (\"… (E471)؛ أو حيوانية\"), and not when the label only partly or usually says plant (\"نباتية جزئيا\", \"نباتية غالبا\", \"نباتية في الغالب\"). Animal sources include أبقار and إبل, أغنام and ماشية as well as بقر. The animal check stops where a parenthesis closes the item and a comma follows (\"(… النباتية)، حليب بقر مجفف\"), so the next ingredient's animal source does not count."
     },
     {
       "id": "chemical-alcohols",

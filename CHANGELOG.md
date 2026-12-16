@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Persian brewed and steeped tea (دم کرده، دمنوش) is no longer read as blood (#111); goose, rabbit, quail, guinea fowl, pheasant, venison and their Dutch names count as meat (#112); US cheese "cultures, enzymes" lists are doubtful like rennet (#113), thanks to @akshj17.
+- Persian and Pashto blood (خون، وینه) followed by an Arabic comma was missed; fixed.
+
+- Arabic: E471 written noun first (جليسريدات أحادية وثنائية) or transliterated (مونو وداي جليسريد) is now found, and the plant-origin exception no longer clears an item when an animal source follows, thanks to @elsayedelmandoh (#107).
+
 - Shared cases can check the exact words and rule IDs found by both engines. The validator rejects `\b` next to non-ASCII letters (issue #55).
 - English *beer yeast* is brewer's yeast and no longer reads as beer; beer itself, *beer batter* and *beer, yeast* as two ingredients stay haram (issue #102), thanks to @Dani-Google (#106).
 - Finnish *gini* (gin) and *punssi* (punsch, an arrack liqueur) are alcoholic drinks; *punssiaromi* is an alcohol flavouring (doubtful), and *inkivääri* (ginger) and *ginseng* stay clean (issue #105), thanks to @wxkesh07 (#110).
