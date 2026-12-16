@@ -6280,5 +6280,25 @@
  "name": "US flour enzymes stay clean",
  "ingredients": "enriched flour (wheat flour, niacin, reduced iron, enzymes), water, salt",
  "expect": "no_forbidden"
+},
+{
+ "name": "FA blood followed by an Arabic comma (خون، نمک)",
+ "ingredients": "خون، نمک",
+ "expect": "haram"
+},
+{
+ "name": "PS blood followed by an Arabic comma (وینه، مالګه)",
+ "ingredients": "وینه، مالګه",
+ "expect": "haram"
+},
+{
+ "name": "FA blood in a list (نمک، خون؛ آب)",
+ "ingredients": "نمک، خون؛ آب",
+ "expect": "haram"
+},
+{
+ "name": "FA Khonsar cheese is not blood",
+ "ingredients": "پنیر خونسار",
+ "expect": "no_forbidden"
 }
 ]

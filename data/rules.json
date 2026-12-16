@@ -201,7 +201,7 @@
     {
       "id": "blood-so-ps",
       "level": "haram",
-      "pattern": "\\bdhiig[a-z]*|(?<![\\u0600-\\u06ff])وین[هېیو](?![\\u0600-\\u06ff])|(?<![\\u0600-\\u06ff])خون(?![\\u0600-\\u06ff])",
+      "pattern": "\\bdhiig[a-z]*|(?<![ء-غف-يٮ-ۓەۺ-ۿݐ-ݿ])وین[هېیو](?![ء-غف-يٮ-ۓەۺ-ۿݐ-ݿ])|(?<![ء-غف-يٮ-ۓەۺ-ۿݐ-ݿ])خون(?![ء-غف-يٮ-ۓەۺ-ۿݐ-ݿ])",
       "explanation": {
         "en": "Blood: forbidden whatever the animal.",
         "fr": "Sang : interdit quel que soit l’animal.",
