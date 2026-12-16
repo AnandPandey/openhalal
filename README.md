@@ -172,6 +172,7 @@ Thank you to everyone who improved OpenHalal:
 - [@wxkesh07](https://github.com/wxkesh07): Finnish *gini* and *punssi* (#110)
 - [@mahammedyusuf-ai](https://github.com/mahammedyusuf-ai): Dutch beef and lamb bacon (*runderspek*, *lamsspek*) (#109)
 - [@akshj17](https://github.com/akshj17): Persian brewed tea is not blood, French and Dutch game meats, US cheese enzymes (#111, #112, #113)
+- [@hunkyukang](https://github.com/hunkyukang): shared cases check the exact words and rule IDs found; validator rejects `\b` next to non-ASCII letters (#114)
 
 Your name goes here with your first merged pull request.
 
