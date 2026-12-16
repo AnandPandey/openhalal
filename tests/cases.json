@@ -6235,5 +6235,25 @@
  "name": "FA blood (خون) stays haram",
  "ingredients": "خون",
  "expect": "haram"
+},
+{
+ "name": "FR real product 3113010128781: foie gras d'oie",
+ "ingredients": "Foie gras d'oie, eau, sel",
+ "expect": "doubtful"
+},
+{
+ "name": "FR rabbit",
+ "ingredients": "cuisses de lapin, sel",
+ "expect": "doubtful"
+},
+{
+ "name": "NL konijn",
+ "ingredients": "konijn, zout, peper",
+ "expect": "doubtful"
+},
+{
+ "name": "FR soie is not oie",
+ "ingredients": "papier de soie, sucre",
+ "expect": "no_forbidden"
 }
 ]
