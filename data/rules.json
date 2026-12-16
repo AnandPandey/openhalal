@@ -151,7 +151,7 @@
     {
       "id": "blood",
       "level": "haram",
-      "pattern": "\\b(?:blood|blut|sang(?! choy)|sangre(?! de drago)|sangue|bloed|krew)\\b(?! ?oranges?\\b| d'orange)|\\b(?:boudin noir|black pudding|blutwurst|morcilla|sanguinacci?o|bloedworst|kaszanka|blodpudding|blodkorv)\\b|(?:猪|豬|鸭|鴨|鸡|雞|牛|羊|鹅|鵝)血|血豆腐|血肠|血腸|선지|(?:^|(?<=[\\s(،,:]))دم(?=$|[\\s)،,.:])|\\bboudins? (?:antillais|creoles?|rouges?)\\b",
+      "pattern": "\\b(?:blood|blut|sang(?! choy)|sangre(?! de drago)|sangue|bloed|krew)\\b(?! ?oranges?\\b| d'orange)|\\b(?:boudin noir|black pudding|blutwurst|morcilla|sanguinacci?o|bloedworst|kaszanka|blodpudding|blodkorv)\\b|(?:猪|豬|鸭|鴨|鸡|雞|牛|羊|鹅|鵝)血|血豆腐|血肠|血腸|선지|(?:^|(?<=[\\s(،,:]))دم(?!(?:[\\s\\u200c]+)(?:کرده|کردن|کشیده|نوش)(?=$|[\\s)،,.:]))(?=$|[\\s)،,.:])|\\bboudins? (?:antillais|creoles?|rouges?)\\b",
       "explanation": {
         "en": "Blood (blood sausage, black pudding, blood tofu): forbidden whatever the animal.",
         "fr": "Sang (boudin noir, morcilla, tofu de sang) : interdit quel que soit l’animal.",
@@ -212,7 +212,7 @@
     {
       "id": "blood-ar",
       "level": "haram",
-      "pattern": "(?<![ء-يٮ-ۓەۺ-ۿݐ-ݿ])(?<!سكر )(?<!السكر )(?<!ضغط )(?<!الضغط )(?<!في )(?<!فقر )(?<!خلايا )(?<!كريات )(?<!كرات )(?<!تدفق )(?<!دوران )(?<!تكوين )(?<!فصيلة )(?<!فصيله )(?<!زمرة )(?<!تخثر )(?<!تجلط )(?<!نقل )(?<!سيولة )(?<!مجرى )(?<!لزوجة )(?<!مستوى )(?<!مستويات )(?<!كوليسترول )(?<!الكوليسترول )(?<!كولسترول )(?<!الكولسترول )(?<!صحة )(?<!دهون )(?<!شرايين )(?<!أوعية )(?<!اوعية )(?<!نقص )(?<!صفائح )(?<!تنقية )(?<!تقوية )(?<!شحوم )(?<!الشحوم )(?<!جلوكوز )(?<!الجلوكوز )(?<!غلوكوز )(?<!الغلوكوز )(?<!جليكوز )(?<!الجليكوز )(?:[وف]?(?:بال|ال)|[وفب])?(?:دم|دماء)(?![ء-يٮ-ۓەۺ-ۿݐ-ݿ])(?!\\|(?:نوش|[كک]رد|پخت))",
+      "pattern": "(?<![ء-يٮ-ۓەۺ-ۿݐ-ݿ])(?<!سكر )(?<!السكر )(?<!ضغط )(?<!الضغط )(?<!في )(?<!فقر )(?<!خلايا )(?<!كريات )(?<!كرات )(?<!تدفق )(?<!دوران )(?<!تكوين )(?<!فصيلة )(?<!فصيله )(?<!زمرة )(?<!تخثر )(?<!تجلط )(?<!نقل )(?<!سيولة )(?<!مجرى )(?<!لزوجة )(?<!مستوى )(?<!مستويات )(?<!كوليسترول )(?<!الكوليسترول )(?<!كولسترول )(?<!الكولسترول )(?<!صحة )(?<!دهون )(?<!شرايين )(?<!أوعية )(?<!اوعية )(?<!نقص )(?<!صفائح )(?<!تنقية )(?<!تقوية )(?<!شحوم )(?<!الشحوم )(?<!جلوكوز )(?<!الجلوكوز )(?<!غلوكوز )(?<!الغلوكوز )(?<!جليكوز )(?<!الجليكوز )(?:[وف]?(?:بال|ال)|[وفب])?(?:دم|دماء)(?![ء-يٮ-ۓەۺ-ۿݐ-ݿ])(?!\\|(?:نوش|[كک]رد|پخت)|[\\s\\u200c]+(?:کرده|کردن|کشیده|نوش)(?=$|[\\s)،,.:]))",
       "explanation": {
         "en": "Blood (blood sausage, black pudding, blood tofu): forbidden whatever the animal.",
         "fr": "Sang (boudin noir, morcilla, tofu de sang) : interdit quel que soit l’animal.",
