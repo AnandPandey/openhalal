@@ -14,3 +14,7 @@ def test_case(case):
     assert r.verdict == case["expect"], r.to_dict()
     if "reasons" in case:
         assert len(r.reasons) == case["reasons"], r.to_dict()
+    if "found" in case:
+        assert sorted(x.found for x in r.reasons) == sorted(case["found"]), r.to_dict()
+    if "rules" in case:
+        assert sorted(x.rule for x in r.reasons) == sorted(case["rules"]), r.to_dict()

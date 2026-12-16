@@ -135,6 +135,32 @@ def _short(text: str) -> str:
     return repr(text if len(text) <= 80 else text[:77] + "...")
 
 
+def _has_non_ascii_boundary(pattern: str) -> bool:
+    # Skip escaped backslashes and character classes, where \b means backspace.
+    # Scan once so even unterminated character classes stay linear.
+    in_class = False
+    pos = 0
+    while pos < len(pattern):
+        char = pattern[pos]
+        if char != "\\":
+            if char == "[":
+                in_class = True
+            elif char == "]":
+                in_class = False
+            pos += 1
+            continue
+
+        # Consume the escape as a pair, including escaped brackets and backslashes.
+        start = pos
+        pos += 2
+        if in_class or not pattern.startswith(r"\b", start):
+            continue
+        for i in (start - 1, pos):
+            if 0 <= i < len(pattern) and not pattern[i].isascii() and pattern[i].isalpha():
+                return True
+    return False
+
+
 def pattern_errors(document: dict[str, Any]) -> list[str]:
     """Errors in the patterns: Python syntax, JavaScript syntax, empty matches, and Python/JS differences."""
     errors = []
@@ -148,6 +174,11 @@ def pattern_errors(document: dict[str, Any]) -> list[str]:
         except re.error as error:
             errors.append(f"{where}.pattern: invalid regular expression: {error}")
             continue
+        if _has_non_ascii_boundary(entry["pattern"]):
+            errors.append(
+                f"{where}.pattern: \\b next to a non-ASCII letter: JavaScript uses ASCII word "
+                "boundaries even with 'u'. Use plain alternatives like pork-ar (خنزير|بيكون|جامبون|خنازير)."
+            )
         errors.extend(f"{where}.{message}" for message in _group_errors(collection, entry, rx.groups))
         compiled.append((where, entry["pattern"], rx))
 
