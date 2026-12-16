@@ -6360,5 +6360,140 @@
  "name": "FA Khonsar cheese is not blood",
  "ingredients": "پنیر خونسار",
  "expect": "no_forbidden"
+},
+{
+ "name": "EN real product 6291007902181: E471 (palm)",
+ "ingredients": "mono , diglycerides of fatty acids (palm) (E471) (emulsifier)",
+ "expect": "no_forbidden"
+},
+{
+ "name": "EN real product 6281007041980: Emulsifiers (Vegetable Oil Origin;E471, E472)",
+ "ingredients": "Emulsifiers (Vegetable Oil Origin;E471, E472)",
+ "expect": "no_forbidden"
+},
+{
+ "name": "EN E471 (vegetable oil origin)",
+ "ingredients": "emulsifier: E471 (vegetable oil origin)",
+ "expect": "no_forbidden"
+},
+{
+ "name": "EN E471 (palm oil)",
+ "ingredients": "wheat flour, emulsifier: E471 (palm oil)",
+ "expect": "no_forbidden"
+},
+{
+ "name": "EN E471 (sunflower)",
+ "ingredients": "emulsifier: E471 (sunflower)",
+ "expect": "no_forbidden"
+},
+{
+ "name": "EN E471 (soy)",
+ "ingredients": "emulsifier: E471 (soy)",
+ "expect": "no_forbidden"
+},
+{
+ "name": "EN E471 (rapeseed)",
+ "ingredients": "emulsifier: E471 (rapeseed)",
+ "expect": "no_forbidden"
+},
+{
+ "name": "EN mono- and diglycerides (palm oil)",
+ "ingredients": "mono- and diglycerides (palm oil)",
+ "expect": "no_forbidden"
+},
+{
+ "name": "EN mono- and diglycerides (sunflower)",
+ "ingredients": "mono- and diglycerides of fatty acids (sunflower)",
+ "expect": "no_forbidden"
+},
+{
+ "name": "EN mono- and diglycerides (soy)",
+ "ingredients": "mono- and diglycerides (soy)",
+ "expect": "no_forbidden"
+},
+{
+ "name": "EN mono- and diglycerides (rapeseed)",
+ "ingredients": "mono- and diglycerides (rapeseed)",
+ "expect": "no_forbidden"
+},
+{
+ "name": "EN E471 of palm origin",
+ "ingredients": "emulsifier: E471 of palm origin",
+ "expect": "no_forbidden"
+},
+{
+ "name": "EN palm mono- and diglycerides",
+ "ingredients": "palm mono- and diglycerides",
+ "expect": "no_forbidden"
+},
+{
+ "name": "AR real product 6287034340607: من اصل نباتي E471",
+ "ingredients": "مستحلب: جليسريدات أحادية وثنائية من اصل نباتي (E471)",
+ "expect": "no_forbidden"
+},
+{
+ "name": "AR E471 (من اصل نباتي)",
+ "ingredients": "مستحلب: E471 (من اصل نباتي)",
+ "expect": "no_forbidden"
+},
+{
+ "name": "EN bare E471 stays doubtful (issue #92)",
+ "ingredients": "emulsifier: E471",
+ "expect": "doubtful",
+ "found": ["e471"],
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN E471 (animal) stays doubtful (issue #92)",
+ "ingredients": "E471 (animal)",
+ "expect": "doubtful"
+},
+{
+ "name": "EN E471 (palm or animal) stays doubtful",
+ "ingredients": "emulsifier: E471 (palm or animal)",
+ "expect": "doubtful",
+ "found": ["e471"],
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN palm E471 does not hide gelatin",
+ "ingredients": "E471 (palm), gelatin",
+ "expect": "doubtful",
+ "found": ["gelatin"],
+ "rules": ["gelatin"]
+},
+{
+ "name": "EN E471 (palm) or animal stays doubtful",
+ "ingredients": "E471 (palm) or animal",
+ "expect": "doubtful"
+},
+{
+ "name": "EN E471 (palm, animal) stays doubtful",
+ "ingredients": "E471 (palm, animal)",
+ "expect": "doubtful"
+},
+{
+ "name": "EN palm oil, E471 stays doubtful",
+ "ingredients": "palm oil, E471",
+ "expect": "doubtful",
+ "found": ["e471"],
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN Emulsifiers (Vegetable Oil Origin; E471, animal) stays doubtful",
+ "ingredients": "Emulsifiers (Vegetable Oil Origin; E471, animal)",
+ "expect": "doubtful"
+},
+{
+ "name": "EN Emulsifiers (Vegetable Oil Origin; E471, E120) keeps E120 doubtful",
+ "ingredients": "Emulsifiers (Vegetable Oil Origin; E471, E120)",
+ "expect": "doubtful",
+ "found": ["e120"],
+ "rules": ["carmine"]
+},
+{
+ "name": "AR E471 (من اصل نباتي أو حيواني) stays doubtful",
+ "ingredients": "مستحلب: E471 (من اصل نباتي أو حيواني)",
+ "expect": "doubtful"
 }
 ]
