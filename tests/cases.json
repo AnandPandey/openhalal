@@ -6255,5 +6255,30 @@
  "name": "FR soie is not oie",
  "ingredients": "papier de soie, sucre",
  "expect": "no_forbidden"
+},
+{
+ "name": "US real product 0007203671928: cheddar with enzymes",
+ "ingredients": "Cheddar Cheese (Cultured Pasteurized Milk, Salt, Enzymes)",
+ "expect": "doubtful"
+},
+{
+ "name": "US cheese culture, enzymes",
+ "ingredients": "pasteurized milk, cheese culture, enzymes",
+ "expect": "doubtful"
+},
+{
+ "name": "US calcium chloride, and enzymes",
+ "ingredients": "Cheddar cheese (pasteurized milk, cheese culture, calcium chloride, and enzymes)",
+ "expect": "doubtful"
+},
+{
+ "name": "US salt, cultures, enzymes",
+ "ingredients": "Monterey Jack cheese (pasteurized milk, salt, cultures, enzymes)",
+ "expect": "doubtful"
+},
+{
+ "name": "US flour enzymes stay clean",
+ "ingredients": "enriched flour (wheat flour, niacin, reduced iron, enzymes), water, salt",
+ "expect": "no_forbidden"
 }
 ]
