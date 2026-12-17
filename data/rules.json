@@ -957,6 +957,11 @@
       "why": "Plant \"gelatins\" and gelatin-free statements."
     },
     {
+      "id": "cocoa-cream-filling",
+      "pattern": "\\bfourre(?:e|s|es)? a la creme de cacao\\b|\\bbiscuits?(?: [a-z]+){0,3} a la creme de cacao\\b",
+      "why": "On biscuits, \"à la crème de cacao\" names a cocoa cream filling, not the liqueur. The liqueur itself (liqueur crème de cacao, crème de cacao alone) stays haram."
+    },
+    {
       "id": "spirit-vinegar",
       "pattern": "vinaigre d'alcool|vinagre de alcohol|(?:alcohol|spirit|distilled) vinegar",
       "why": "Spirit vinegar: the alcohol has turned into acid."
