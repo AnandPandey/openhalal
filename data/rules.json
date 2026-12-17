@@ -958,7 +958,7 @@
     },
     {
       "id": "cocoa-cream-filling",
-      "pattern": "\\bfourre(?:e|s|es)? a la creme de cacao\\b|\\bbiscuits?(?: [a-z]+){0,3} a la creme de cacao\\b",
+      "pattern": "\\bfourre(?:e|s|es)? a la creme de cacao\\b|\\bbiscuits?(?: (?!imbib|arros|punch|parfum|aromatis|flamb|macer|trempe|infus)[a-z]+){0,3} a la creme de cacao\\b",
       "why": "On biscuits, \"à la crème de cacao\" names a cocoa cream filling, not the liqueur. The liqueur itself (liqueur crème de cacao, crème de cacao alone) stays haram."
     },
     {

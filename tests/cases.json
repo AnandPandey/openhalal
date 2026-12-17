@@ -6895,5 +6895,20 @@
   "name": "FR the liqueur crème de cacao stays haram",
   "ingredients": "sucre, liqueur crème de cacao 2%",
   "expect": "haram"
+ },
+ {
+  "name": "FR biscuits soaked in crème de cacao (imbibés) stay haram",
+  "ingredients": "biscuits imbibés à la crème de cacao, sucre",
+  "expect": "haram"
+ },
+ {
+  "name": "FR biscuits flavoured with crème de cacao (parfumés) stay haram",
+  "ingredients": "biscuits parfumés à la crème de cacao, sucre",
+  "expect": "haram"
+ },
+ {
+  "name": "FR wafers filled with cocoa cream are fine",
+  "ingredients": "gaufrettes fourrées à la crème de cacao, sucre, cacao",
+  "expect": "no_forbidden"
  }
 ]
