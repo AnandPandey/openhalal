@@ -1978,6 +1978,126 @@
   "expect": "no_forbidden"
  },
  {
+  "name": "AR real product 8684207810222: لا يوجد دهن الخنزير",
+  "ingredients": "لا يوجد دهن الخنزير أو إضافات في أي من منتجاتنا",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR word between the verb and على",
+  "ingredients": "لا تحتوي منتجاتنا على دهن الخنزير",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AR لا يوجد does not hide a pork ingredient after a separate wa",
+  "ingredients": "لا يوجد دهن الخنزير و جيلاتين خنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR exceptive after the negation is not a negation: nothing but pork",
+  "ingredients": "لا يحتوي إلا على لحم خنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR only-pork claim: لا يحتوي فقط على لحم خنزير",
+  "ingredients": "لا يحتوي فقط على لحم خنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR a subject that names pork is not a negation",
+  "ingredients": "لا يحتوي لحم الخنزير على غلوتين",
+  "expect": "haram"
+ },
+ {
+  "name": "AR a subject that names beer is not a negation",
+  "ingredients": "لا تحتوي البيرة على غلوتين",
+  "expect": "haram"
+ },
+ {
+  "name": "AR لا يوجد with سوى keeps the pork",
+  "ingredients": "لا يوجد سوى الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR a second يحتوي ends the negation",
+  "ingredients": "لا يحتوي سكر ويحتوي على نبيذ",
+  "expect": "haram"
+ },
+ {
+  "name": "AR لا يوجد بديل للكحول: an alternative to alcohol still mentions alcohol",
+  "ingredients": "لا يوجد بديل للكحول",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR exceptive inside the claim: pork except in the filling",
+  "ingredients": "لا يحتوي على الخنزير إلا في الحشوة",
+  "expect": "haram"
+ },
+ {
+  "name": "AR exceptive inside the claim: wine except in the sauce",
+  "ingredients": "بدون نبيذ إلا في الصلصة",
+  "expect": "haram"
+ },
+ {
+  "name": "AR exceptive inside the claim: alcohol except in the flavouring",
+  "ingredients": "خالٍ من الكحول إلا في النكهة",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR ولا سيما is not a negation",
+  "ingredients": "ولا سيما الخنزير في الصلصة",
+  "expect": "haram"
+ },
+ {
+  "name": "AR ألا as the first object word is not a negation",
+  "ingredients": "لا توجد ألا الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR Persian yeh spelling of سوى",
+  "ingredients": "لا توجد سوی الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR Persian yeh spelling of غير",
+  "ingredients": "لا توجد غیر الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR بإستثناء with hamza under the alif",
+  "ingredients": "لا يوجد بإستثناء الكحول",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR بخلاف as the first object word",
+  "ingredients": "لا يوجد بخلاف الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR خلا as the first object word",
+  "ingredients": "لا توجد خلا الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR مثل as the first object word",
+  "ingredients": "لا يوجد مثل الخنزير",
+  "expect": "haram"
+ },
+ {
+  "name": "AR بدائل as the first object word",
+  "ingredients": "لا يوجد بدائل كحول",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR hedge عادة as the first object word",
+  "ingredients": "لا يوجد عادةً كحول",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR a percentage after the exceptive keeps the alcohol",
+  "ingredients": "لا يوجد كحول إلا 0.5%",
+  "expect": "doubtful"
+ },
+ {
   "name": "AR beer",
   "ingredients": "بيرة، ماء",
   "expect": "haram"
