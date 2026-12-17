@@ -846,8 +846,8 @@
     },
     {
       "id": "negation-tr",
-      "pattern": "\\b(?:domuz|alkol)\\w*(?: \\w+)?(?: (?:ve|veya|ya da|ile) (?:domuz|alkol|jelatin)\\w*(?: \\w+)?)? (?:icermez|icermemektedir|yoktur|bulunmaz|bulunmamaktadir)\\b",
-      "why": "Turkish \"contains no pork / alcohol\"."
+      "pattern": "\\b(?:hicbir )?(?:domuz[a-z]*(?: (?:yagi|eti|jelatini|derisi|urunu|urunleri|katkisi|katkilari|turevi|turevleri))?|alkol[a-z]*)(?:(?: *, *| (?:ve|veya|ya da|ile) )(?:domuz[a-z]*(?: (?:yagi|eti|jelatini|derisi|urunu|urunleri|katkisi|katkilari|turevi|turevleri))?|alkol[a-z]*|jelatin[a-z]*|katkilari|turevleri)){0,7} (?:icermez|icermemektedir|yoktur|bulunmaz|bulunmamaktadir|katilmamistir)\\b",
+      "why": "Turkish pork and alcohol disclaimers. Match only named items and derivatives before the negative verb, so a positive clause such as domuz eti içerir survives. Limit lists to eight items."
     },
     {
       "id": "negation-ja",
