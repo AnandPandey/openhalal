@@ -686,6 +686,81 @@
   "expect": "no_forbidden"
  },
  {
+  "name": "TR 8699118076261 pork fat and additives",
+  "ingredients": "Ürünlerimizde domuz yağı ve katkıları yoktur.",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "TR 8690526083728 no added alcohol, pork fat or derivatives",
+  "ingredients": "Alkol, Domuz Yağı ve Türevleri Katılmamıştır",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "TR no pork products",
+  "ingredients": "Hiçbir domuz ürünü içermez.",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "TR comma list",
+  "ingredients": "Alkol, domuz yağı, domuz eti içermez.",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "TR pork fat ingredient",
+  "ingredients": "un, domuz yağı, tuz",
+  "expect": "haram"
+ },
+ {
+  "name": "TR positive pork statement",
+  "ingredients": "domuz eti içerir",
+  "expect": "haram"
+ },
+ {
+  "name": "TR positive clause before disclaimer",
+  "ingredients": "Domuz eti içerir, alkol içermez.",
+  "expect": "haram"
+ },
+ {
+  "name": "TR pork as main ingredient before alcohol disclaimer",
+  "ingredients": "Ana bileşen domuz eti, alkol yoktur.",
+  "expect": "haram"
+ },
+ {
+  "name": "TR pork fat in ingredient list before alcohol disclaimer",
+  "ingredients": "İçindekiler: un, domuz yağı, alkol içermez.",
+  "expect": "haram"
+ },
+ {
+  "name": "TR pork after colon before alcohol disclaimer",
+  "ingredients": "İçindekiler: domuz eti, alkol yoktur.",
+  "expect": "haram"
+ },
+ {
+  "name": "TR comma disclaimer after period",
+  "ingredients": "Un. Domuz eti, alkol yoktur.",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "TR pork after semicolon before alcohol disclaimer",
+  "ingredients": "Un; domuz eti, alkol yoktur.",
+  "expect": "haram"
+ },
+ {
+  "name": "TR with pork before alcohol disclaimer",
+  "ingredients": "Domuzlu, alkol yoktur.",
+  "expect": "haram"
+ },
+ {
+  "name": "TR pork fat in semicolon-separated ingredients before alcohol disclaimer",
+  "ingredients": "İçindekiler: un; domuz yağı, alkol içermez.",
+  "expect": "haram"
+ },
+ {
+  "name": "TR ingredient after disclaimer",
+  "ingredients": "Alkol, domuz yağı ve türevleri katılmamıştır. Un, domuz yağı, tuz",
+  "expect": "haram"
+ },
+ {
   "name": "TR domuz eti ve alkol içermez",
   "ingredients": "Domuz eti ve alkol içermez",
   "expect": "no_forbidden"

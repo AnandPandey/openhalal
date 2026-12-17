@@ -846,8 +846,8 @@
     },
     {
       "id": "negation-tr",
-      "pattern": "\\b(?:domuz|alkol)\\w*(?: \\w+)?(?: (?:ve|veya|ya da|ile) (?:domuz|alkol|jelatin)\\w*(?: \\w+)?)? (?:icermez|icermemektedir|yoktur|bulunmaz|bulunmamaktadir)\\b",
-      "why": "Turkish \"contains no pork / alcohol\"."
+      "pattern": "(?:(?:^|(?<=[.])) {0,3}(?:hicbir )?(?:domuz(?: (?:yagi|eti|jelatini|derisi|urunu|urunleri|katkisi|katkilari|turevi|turevleri))?|alkol)(?:(?: {0,3}, {0,3}| (?:ve|veya|ya da|ile) )(?:domuz(?: (?:yagi|eti|jelatini|derisi|urunu|urunleri|katkisi|katkilari|turevi|turevleri))?|alkol|jelatin|katkilari|turevleri)){1,7}|\\b(?:hicbir )?(?:domuz(?: (?:yagi|eti|jelatini|derisi|urunu|urunleri|katkisi|katkilari|turevi|turevleri))?|alkol)(?: (?:ve|veya|ya da|ile) (?:domuz(?: (?:yagi|eti|jelatini|derisi|urunu|urunleri|katkisi|katkilari|turevi|turevleri))?|alkol|jelatin|katkilari|turevleri)){0,7}) (?:icermez|icermemektedir|yoktur|bulunmaz|bulunmamaktadir|katilmamistir)\\b",
+      "why": "Turkish pork and alcohol disclaimers cover up to eight named items. Allow commas only in lists starting at the beginning of the text or after a period. Colons and semicolons can precede ingredients. This may flag a mid-sentence comma disclaimer, but preserves pork listed before an alcohol disclaimer. Conjunctions can join items anywhere."
     },
     {
       "id": "negation-ja",
