@@ -174,6 +174,10 @@ Thank you to everyone who improved OpenHalal:
 - [@akshj17](https://github.com/akshj17): Persian brewed tea is not blood, French and Dutch game meats, US cheese enzymes (#111, #112, #113)
 - [@hunkyukang](https://github.com/hunkyukang): shared cases check the exact words and rule IDs found; validator rejects `\b` next to non-ASCII letters (#114)
 - [@sakcham-goyal](https://github.com/sakcham-goyal): plant-origin E471 written as palm, sunflower, soy or vegetable-oil origin (#118)
+- [@lakshyajain-dev](https://github.com/lakshyajain-dev): Italian *ciccioli* (pork cracklings) (#120); biscuits *fourrés à la crème de cacao* are a cocoa cream, not the liqueur (#121)
+- [@assemsabry](https://github.com/assemsabry): Arabic negation لا يوجد and stricter يحتوي … على (#108)
+- [@saptarsijana8](https://github.com/saptarsijana8): Bengali pork, gelatin and alcohol words (#124)
+- [@CoderSoham345](https://github.com/CoderSoham345): Spanish *ginebra*, *Oporto* and *grenetina* (#123)
 
 Your name goes here with your first merged pull request.
 

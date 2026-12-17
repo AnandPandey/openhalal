@@ -2,10 +2,14 @@
 
 ## Unreleased
 
+- Spanish *ginebra* (gin) and *Oporto* (port wine) are alcoholic drinks and Mexican *grenetina* is gelatin; *fabricado en Oporto* or *en Ginebra* (place of manufacture) stays clean (issue #84), thanks to @CoderSoham345 (#123).
+- French biscuits *fourrés à la crème de cacao* have a cocoa cream filling, not the liqueur; *crème de cacao* alone and biscuits soaked or flavoured with it (*imbibés*, *arrosés*, *parfumés*) stay haram (issue #91), thanks to @lakshyajain-dev (#121).
+- Bengali: pork, pork gelatin, alcoholic drinks and alcohol are found, thanks to @saptarsijana8 (#124).
+- Arabic: لا يوجد (there is no) is a negation, and only a subject or an unconditional adverb may stand between يحتوي and على, so إلا، سوى (only, except) keep the item (issue #89), thanks to @assemsabry (#108).
 - E471/E472 labelled as palm, sunflower, soy, rapeseed or vegetable-oil origin is recognised as plant origin (also in Arabic, من أصل نباتي); a mixed or animal origin stays doubtful, thanks to @sakcham-goyal (#118).
 - Turkish pork and alcohol disclaimers (Alkol, domuz yağı ve türevleri katılmamıştır; hiçbir domuz ürünü içermez) are read as negations, while pork listed before an alcohol disclaimer stays haram, thanks to @hunkyukang (#119).
 - Arabic glycerin (جليسرين، غليسرين) is doubtful and plant glycerin (جلسرين نباتي) stays clean, thanks to @hunkyukang (#116).
-- Italian *ciccioli* and *cicciolata* (pork cracklings) are pork; *ciccioli d'oca* (goose) is meat, so doubtful, and *oca*/*oche* now count as meat (issue #85).
+- Italian *ciccioli* and *cicciolata* (pork cracklings) are pork; *ciccioli d'oca* (goose) is meat, so doubtful, and *oca*/*oche* now count as meat (issue #85), thanks to @lakshyajain-dev (#120).
 - Arabic glycerin (جليسرين، غليسرين، جلسرين) is now doubtful unless labelled as plant-derived (issue #115).
 - Persian brewed and steeped tea (دم کرده، دمنوش) is no longer read as blood (#111); goose, rabbit, quail, guinea fowl, pheasant, venison and their Dutch names count as meat (#112); US cheese "cultures, enzymes" lists are doubtful like rennet (#113), thanks to @akshj17.
 - Persian and Pashto blood (خون، وینه) followed by an Arabic comma was missed; fixed.
