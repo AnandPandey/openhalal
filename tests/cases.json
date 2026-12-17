@@ -6845,5 +6845,25 @@
   "name": "IT ciccioli di maiale is pork",
   "ingredients": "ciccioli di maiale, sale",
   "expect": "haram"
+ },
+ {
+  "name": "ES real product 8410495011269: ginebra",
+  "ingredients": "azúcar, ginebra GIN MARE (8,4%), agua",
+  "expect": "haram"
+ },
+ {
+  "name": "ES real product 3113010130388: Oporto",
+  "ingredients": "agua, Oporto (1,2%), sal",
+  "expect": "haram"
+ },
+ {
+  "name": "MX real product 0757528029685: grenetina",
+  "ingredients": "Jarabe de maíz, azúcar, grenetina, agua",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ES jengibre stays clean",
+  "ingredients": "azúcar, jengibre, agua",
+  "expect": "no_forbidden"
  }
 ]
