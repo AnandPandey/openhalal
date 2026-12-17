@@ -6742,6 +6742,90 @@
  "ingredients": "مستحلب: E471 (من اصل نباتي أو حيواني)",
  "expect": "doubtful"
 },
+{
+ "name": "BN dictionary term for pork",
+ "ingredients": "শূকরের মাংস, লবণ",
+ "found": ["শূকরের মাংস"],
+ "rules": ["pork-bn"],
+ "expect": "haram"
+},
+{
+ "name": "BN standalone pig term",
+ "ingredients": "শূকর, লবণ",
+ "found": ["শূকর"],
+ "rules": ["pork-bn"],
+ "expect": "haram"
+},
+{
+ "name": "BN pork fat",
+ "ingredients": "শূকরের চর্বি, লবণ",
+ "found": ["শূকরের চর্বি"],
+ "rules": ["pork-bn"],
+ "expect": "haram"
+},
+{
+ "name": "BN lard loanword",
+ "ingredients": "লার্ড, লবণ",
+ "found": ["লার্ড"],
+ "rules": ["pork-bn"],
+ "expect": "haram"
+},
+{
+ "name": "BN pork gelatin is counted once",
+ "ingredients": "চিনি, শূকরের জেলাটিন",
+ "found": ["শূকরের জেলাটিন"],
+ "rules": ["pork-gelatin-bn"],
+ "expect": "haram",
+ "reasons": 1
+},
+{
+ "name": "BN gelatin of unstated origin",
+ "ingredients": "চিনি, জেলাটিন, পানি",
+ "found": ["জেলাটিন"],
+ "rules": ["gelatin"],
+ "expect": "doubtful"
+},
+{
+ "name": "BN alcohol of unstated origin",
+ "ingredients": "অ্যালকোহল, চিনি",
+ "found": ["অ্যালকোহল"],
+ "rules": ["alcohol-bn"],
+ "expect": "doubtful"
+},
+{
+ "name": "BN intoxicating drink",
+ "ingredients": "মদ, পানি",
+ "found": ["মদ"],
+ "rules": ["alcoholic-drink-bn"],
+ "expect": "haram"
+},
+{
+ "name": "BN plain sugar, salt and water stay clean",
+ "ingredients": "চিনি, লবণ, পানি",
+ "expect": "no_forbidden"
+},
+{
+ "name": "BN importer line is not alcohol (আমদানিকারক)",
+ "ingredients": "চিনি, কোকো, আমদানিকারক: ABC লিমিটেড",
+ "expect": "no_forbidden"
+},
+{
+ "name": "BN imported cocoa is not alcohol (আমদানি)",
+ "ingredients": "আমদানি করা কোকো, চিনি",
+ "expect": "no_forbidden"
+},
+{
+ "name": "BN wine sauce (মদের)",
+ "ingredients": "মদের সস, লবণ",
+ "rules": ["alcoholic-drink-bn"],
+ "expect": "haram"
+},
+{
+ "name": "BN liquor (মদ্য)",
+ "ingredients": "চিনি, মদ্য",
+ "rules": ["alcoholic-drink-bn"],
+ "expect": "haram"
+},
  {
   "name": "IT real product 8003868452501: ciccioli",
   "ingredients": "Ciccioli, sale, spezie, aromi.",

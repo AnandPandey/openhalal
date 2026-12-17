@@ -149,6 +149,24 @@
       }
     },
     {
+      "id": "pork-bn",
+      "level": "haram",
+      "pattern": "শূকরের মাংস|শুয়োরের মাংস|শূকরের চর্বি|শুয়োরের চর্বি|লার্ড|শূকর(?!ের(?: মাংসের?)? ?জেলাটিন| ?জেলাটিন)|শুয়োর(?!ের(?: মাংসের?)? ?জেলাটিন| ?জেলাটিন)",
+      "explanation": {
+        "en": "Pork meat or fat.",
+        "bn": "শূকরের মাংস বা চর্বি।"
+      }
+    },
+    {
+      "id": "pork-gelatin-bn",
+      "level": "haram",
+      "pattern": "(?:শূকর|শুয়োর)(?:ের)?(?: মাংসের?)? ?জেলাটিন|জেলাটিন (?:শূকর|শুয়োর)(?:ের)?",
+      "explanation": {
+        "en": "Pork gelatin: forbidden for the large majority of scholars and halal certifiers.",
+        "bn": "শূকরের জেলাটিন: অধিকাংশ আলেম ও হালাল সনদদাতা প্রতিষ্ঠানের মতে হারাম।"
+      }
+    },
+    {
       "id": "blood",
       "level": "haram",
       "pattern": "\\b(?:blood|blut|sang(?! choy)|sangre(?! de drago)|sangue|bloed|krew)\\b(?! ?oranges?\\b| d'orange)|\\b(?:boudin noir|black pudding|blutwurst|morcilla|sanguinacci?o|bloedworst|kaszanka|blodpudding|blodkorv)\\b|(?:猪|豬|鸭|鴨|鸡|雞|牛|羊|鹅|鵝)血|血豆腐|血肠|血腸|선지|(?:^|(?<=[\\s(،,:]))دم(?!(?:[\\s\\u200c]+)(?:کرده|کردن|کشیده|نوش)(?=$|[\\s)،,.:]))(?=$|[\\s)،,.:])|\\bboudins? (?:antillais|creoles?|rouges?)\\b",
@@ -339,6 +357,15 @@
       }
     },
     {
+      "id": "alcoholic-drink-bn",
+      "level": "haram",
+      "pattern": "(?<![ঀ-৿])মদ(?:্য)?(?:ের)?(?![ঀ-৿])",
+      "explanation": {
+        "en": "Contains an intoxicating alcoholic drink: forbidden by consensus.",
+        "bn": "মদ বা নেশাজাতীয় পানীয়: খাদ্য উপাদান হিসেবে হারাম।"
+      }
+    },
+    {
       "id": "alcohol-ar",
       "level": "doubtful",
       "pattern": "كحول|الکل|[إا]يثانول",
@@ -358,6 +385,15 @@
         "fr": "Contient de l’alcool (éthanol) d’origine non précisée. L’alcool de vin ou de datte est interdit ; pour un autre éthanol en petite quantité non enivrante (comme dans les arômes), les avis divergent (école hanafite, MUI, MUIS l’autorisent). Vérifiez l’origine.",
         "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Aalkolada laga sameeyay khamri ama timir waa xaaraan; ethanol kale oo yar oo aan sakhraamin (sida dhadhanka), culimadu way kala duwan yihiin (madh-habka Hanafi, MUI, MUIS way oggol yihiin). Hubi isha.",
         "ps": "الکول."
+      }
+    },
+    {
+      "id": "alcohol-bn",
+      "level": "doubtful",
+      "pattern": "অ্যালকোহল",
+      "explanation": {
+        "en": "Contains alcohol (ethanol) of unstated origin. Check the source.",
+        "bn": "অজানা উৎসের অ্যালকোহল (ইথানল) রয়েছে। উৎস যাচাই করুন।"
       }
     },
     {
@@ -396,13 +432,14 @@
     {
       "id": "gelatin",
       "level": "doubtful",
-      "pattern": "gelatine[a-z]*|\\bgelatin[ae]?\\b|\\b(?:jelatin[a-z]*|j[ae]latiin|zelatyn[a-z]*|liivate[a-z]*|liivatte[a-z]*|kollagen[a-z]*|collagen[a-z]*|colageno|kolajen[a-z]*|(?:e|ins(?: no\\.?)?)[ .\\-–]{0,2}441|gelling agents?\\s?:?\\s?441)\\b|(?<![a-zа-яё])е[ .\\-–]{0,2}441\\b|(?:(?<=\\()|(?<=, )|(?<=,))441(?=\\s*[,)])|جيلاتين|ژلاتین|ژلاتين|(?<![а-яё])желатин[а-яё]*|(?<![α-ω])ζελατιν[α-ω]*|ゼラチン|젤라틴|جیلاتین|\\bj[ae]laa?tiin(?:ka|ku)?\\b|(?<![a-z])[a-z]*(?<!kala)(?<!kalan)liivat+e[a-z]*",
+      "pattern": "gelatine[a-z]*|\\bgelatin[ae]?\\b|\\b(?:jelatin[a-z]*|j[ae]latiin|zelatyn[a-z]*|liivate[a-z]*|liivatte[a-z]*|kollagen[a-z]*|collagen[a-z]*|colageno|kolajen[a-z]*|(?:e|ins(?: no\\.?)?)[ .\\-–]{0,2}441|gelling agents?\\s?:?\\s?441)\\b|(?<![a-zа-яё])е[ .\\-–]{0,2}441\\b|(?:(?<=\\()|(?<=, )|(?<=,))441(?=\\s*[,)])|جيلاتين|ژلاتین|ژلاتين|(?<![а-яё])желатин[а-яё]*|(?<![α-ω])ζελατιν[α-ω]*|ゼラチン|젤라틴|جیلاتین|\\bj[ae]laa?tiin(?:ka|ku)?\\b|(?<![a-z])[a-z]*(?<!kala)(?<!kalan)liivat+e[a-z]*|জেলাটিন",
       "explanation": {
         "en": "Gelatin of unstated origin: often pork in Europe, unless it says halal beef or fish.",
         "fr": "Gélatine d’origine non précisée : souvent de porc en Europe, sauf mention bœuf halal ou poisson.",
         "so": "Jelatiin aan laga sheegin halka uu ka yimid: inta badan waa doofaar Yurub, haddii aan la sheegin lo' xalaal ama kalluun.",
         "ja": "ゼラチンの由来が不明です：ハラールの牛または魚と書かれていない限り、ヨーロッパでは豚のことが多いです。",
-        "ps": "جیلاتین چې سرچینه یې نه ده ښودل شوې: په اروپا کې اکثراً د خوګ وي، پرته له دې چې حلال غوا یا کب ووایي."
+        "ps": "جیلاتین چې سرچینه یې نه ده ښودل شوې: په اروپا کې اکثراً د خوګ وي، پرته له دې چې حلال غوا یا کب ووایي.",
+        "bn": "জেলাটিনের উৎস উল্লেখ নেই: হালাল গরু বা মাছ বলা না থাকলে উৎস যাচাই করুন।"
       }
     },
     {

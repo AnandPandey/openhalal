@@ -38,7 +38,7 @@ OpenHalal is the opposite:
 | `halal_certified` | The product carries a halal certification label and nothing forbidden was found. |
 | `unknown` | No ingredient list. |
 
-- **Multilingual.** English, French, German, Dutch, Turkish, Spanish, Italian, Arabic and Somali. Wine vinegar, alcohol-free, sugar alcohols, cocoa butter, fish gelatin and porcini mushrooms are handled as the false alarms they are.
+- **Multilingual.** English, French, German, Dutch, Turkish, Spanish, Italian, Arabic, Somali and Bengali. Wine vinegar, alcohol-free, sugar alcohols, cocoa butter, fish gelatin and porcini mushrooms are handled as the false alarms they are.
 - **Same answer everywhere.** Python and JavaScript read the same rules and pass the same [test cases](tests/cases.json).
 
 ## Install
