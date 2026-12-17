@@ -6621,5 +6621,25 @@
  "name": "AR E471 (من اصل نباتي أو حيواني) stays doubtful",
  "ingredients": "مستحلب: E471 (من اصل نباتي أو حيواني)",
  "expect": "doubtful"
-}
+},
+ {
+  "name": "IT real product 8003868452501: ciccioli",
+  "ingredients": "Ciccioli, sale, spezie, aromi.",
+  "expect": "haram"
+ },
+ {
+  "name": "IT goose ciccioli is meat, not pork",
+  "ingredients": "ciccioli d'oca, sale",
+  "expect": "doubtful"
+ },
+ {
+  "name": "IT cicciolata is pork",
+  "ingredients": "cicciolata, sale",
+  "expect": "haram"
+ },
+ {
+  "name": "IT ciccioli di maiale is pork",
+  "ingredients": "ciccioli di maiale, sale",
+  "expect": "haram"
+ }
 ]
