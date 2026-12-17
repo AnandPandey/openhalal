@@ -6865,5 +6865,20 @@
   "name": "ES jengibre stays clean",
   "ingredients": "azúcar, jengibre, agua",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "ES made in Oporto (Fabricado en Oporto) is a place, not port wine",
+  "ingredients": "sardinas, aceite de oliva, sal. Fabricado en Oporto",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ES packed in Geneva (Envasado en Ginebra) is a place, not gin",
+  "ingredients": "chocolate con leche, azúcar. Envasado en Ginebra (Suiza)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ES port wine sauce (salsa al Oporto) stays haram",
+  "ingredients": "nata, salsa al Oporto, sal",
+  "expect": "haram"
  }
 ]
