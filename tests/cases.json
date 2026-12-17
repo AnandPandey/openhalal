@@ -6880,5 +6880,35 @@
   "name": "ES port wine sauce (salsa al Oporto) stays haram",
   "ingredients": "nata, salsa al Oporto, sal",
   "expect": "haram"
+ },
+ {
+  "name": "FR real product 6132501540533: biscuits fourrés à la crème de cacao",
+  "ingredients": "Biscuits Fourrés à La Crème de Cacao. Crème : Sucre, graisse végétale, cacao",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR plain crème de cacao stays haram",
+  "ingredients": "sucre, crème de cacao",
+  "expect": "haram"
+ },
+ {
+  "name": "FR the liqueur crème de cacao stays haram",
+  "ingredients": "sucre, liqueur crème de cacao 2%",
+  "expect": "haram"
+ },
+ {
+  "name": "FR biscuits soaked in crème de cacao (imbibés) stay haram",
+  "ingredients": "biscuits imbibés à la crème de cacao, sucre",
+  "expect": "haram"
+ },
+ {
+  "name": "FR biscuits flavoured with crème de cacao (parfumés) stay haram",
+  "ingredients": "biscuits parfumés à la crème de cacao, sucre",
+  "expect": "haram"
+ },
+ {
+  "name": "FR wafers filled with cocoa cream are fine",
+  "ingredients": "gaufrettes fourrées à la crème de cacao, sucre, cacao",
+  "expect": "no_forbidden"
  }
 ]
