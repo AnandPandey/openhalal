@@ -6910,5 +6910,146 @@
   "name": "FR wafers filled with cocoa cream are fine",
   "ingredients": "gaufrettes fourrées à la crème de cacao, sucre, cacao",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "FR real product 3596710484867: Porto Aguila Tawny (álcool d´origine viticole)",
+  "ingredients": "Raisins (SULFITES), álcool d´origine viticole, régulateurs d´acidité (acide tartrique (L(+)-), conservateurs (SULFITES), agents stabilisateurs (acide métatartrique, gomme arabique)",
+  "expect": "haram",
+  "found": [
+   "alcool d origine viticole",
+   "alcool"
+  ],
+  "rules": [
+   "alcoholic-drink",
+   "alcohol"
+  ]
+ },
+ {
+  "name": "FR real product 3596710484867: alcool d’origine viticole",
+  "ingredients": "sucre, alcool d’origine viticole, arômes",
+  "expect": "haram",
+  "found": [
+   "alcool d'origine viticole",
+   "alcool"
+  ],
+  "rules": [
+   "alcoholic-drink",
+   "alcohol"
+  ]
+ },
+ {
+  "name": "FR real product 3770011779017: La Mentheuse (alcool vinique)",
+  "ingredients": "Eau, sucres extraits de fruits, alcool vinique, sirop de sucre, arôme naturel de menthe.",
+  "expect": "haram",
+  "found": [
+   "alcool vinique",
+   "alcool"
+  ],
+  "rules": [
+   "alcoholic-drink",
+   "alcohol"
+  ]
+ },
+ {
+  "name": "FR alcool d'origine viticole (straight apostrophe)",
+  "ingredients": "sucre, alcool d'origine viticole, arômes",
+  "expect": "haram",
+  "found": [
+   "alcool d'origine viticole",
+   "alcool"
+  ],
+  "rules": [
+   "alcoholic-drink",
+   "alcohol"
+  ]
+ },
+ {
+  "name": "FR alcool vinique",
+  "ingredients": "alcool vinique, sucre",
+  "expect": "haram",
+  "found": [
+   "alcool vinique",
+   "alcool"
+  ],
+  "rules": [
+   "alcoholic-drink",
+   "alcohol"
+  ]
+ },
+ {
+  "name": "FR alcool viticole",
+  "ingredients": "sucre, alcool viticole, arômes",
+  "expect": "haram",
+  "found": [
+   "alcool viticole",
+   "alcool"
+  ],
+  "rules": [
+   "alcoholic-drink",
+   "alcohol"
+  ]
+ },
+ {
+  "name": "FR alcool vitivinique",
+  "ingredients": "sucre, alcool vitivinique",
+  "expect": "haram",
+  "found": [
+   "alcool vitivinique",
+   "alcool"
+  ],
+  "rules": [
+   "alcoholic-drink",
+   "alcohol"
+  ]
+ },
+ {
+  "name": "FR alcool éthylique d’origine viticole",
+  "ingredients": "sucre, alcool éthylique d’origine viticole",
+  "expect": "haram",
+  "found": [
+   "alcool ethylique d'origine viticole",
+   "alcool"
+  ],
+  "rules": [
+   "alcoholic-drink",
+   "alcohol"
+  ]
+ },
+ {
+  "name": "FR plain alcool stays doubtful",
+  "ingredients": "alcool, sucre",
+  "expect": "doubtful",
+  "found": [
+   "alcool"
+  ],
+  "rules": [
+   "alcohol"
+  ]
+ },
+ {
+  "name": "FR alcool d'origine agricole stays doubtful",
+  "ingredients": "sucre, alcool d'origine agricole",
+  "expect": "doubtful",
+  "found": [
+   "alcool"
+  ],
+  "rules": [
+   "alcohol"
+  ]
+ },
+ {
+  "name": "FR spirit vinegar stays clean",
+  "ingredients": "vinaigre d'alcool, sel",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR wine vinegar stays clean",
+  "ingredients": "eau, vinaigre de vin, sel",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR origine viticole without alcohol stays clean",
+  "ingredients": "sucre de raisin d'origine viticole, eau",
+  "expect": "no_forbidden"
  }
 ]
