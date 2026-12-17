@@ -721,6 +721,31 @@
   "expect": "haram"
  },
  {
+  "name": "TR pork as main ingredient before alcohol disclaimer",
+  "ingredients": "Ana bileşen domuz eti, alkol yoktur.",
+  "expect": "haram"
+ },
+ {
+  "name": "TR pork fat in ingredient list before alcohol disclaimer",
+  "ingredients": "İçindekiler: un, domuz yağı, alkol içermez.",
+  "expect": "haram"
+ },
+ {
+  "name": "TR pork after colon before alcohol disclaimer",
+  "ingredients": "İçindekiler: domuz eti, alkol yoktur.",
+  "expect": "haram"
+ },
+ {
+  "name": "TR comma disclaimer after period",
+  "ingredients": "Un. Domuz eti, alkol yoktur.",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "TR comma disclaimer after semicolon",
+  "ingredients": "Un; domuz eti, alkol yoktur.",
+  "expect": "no_forbidden"
+ },
+ {
   "name": "TR ingredient after disclaimer",
   "ingredients": "Alkol, domuz yağı ve türevleri katılmamıştır. Un, domuz yağı, tuz",
   "expect": "haram"
