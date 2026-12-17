@@ -173,6 +173,7 @@ Thank you to everyone who improved OpenHalal:
 - [@mahammedyusuf-ai](https://github.com/mahammedyusuf-ai): Dutch beef and lamb bacon (*runderspek*, *lamsspek*) (#109)
 - [@akshj17](https://github.com/akshj17): Persian brewed tea is not blood, French and Dutch game meats, US cheese enzymes (#111, #112, #113)
 - [@hunkyukang](https://github.com/hunkyukang): shared cases check the exact words and rule IDs found; validator rejects `\b` next to non-ASCII letters (#114)
+- [@sakcham-goyal](https://github.com/sakcham-goyal): plant-origin E471 written as palm, sunflower, soy or vegetable-oil origin (#118)
 
 Your name goes here with your first merged pull request.
 
