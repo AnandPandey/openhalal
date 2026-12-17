@@ -4071,6 +4071,57 @@
   "expect": "no_forbidden"
  },
  {
+  "name": "AR glycerin (الجليسرين) is doubtful (issue #115)",
+  "ingredients": "سكر، الجليسرين، ملح",
+  "found": [
+   "الجليسرين"
+  ],
+  "rules": [
+   "animal-origin-additive"
+  ],
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR glycerin (جليسرين) is doubtful (issue #115)",
+  "ingredients": "سكر، جليسرين، ملح",
+  "found": [
+   "جليسرين"
+  ],
+  "rules": [
+   "animal-origin-additive"
+  ],
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR glycerin (غليسرين) is doubtful (issue #115)",
+  "ingredients": "سكر، غليسرين، ماء",
+  "found": [
+   "غليسرين"
+  ],
+  "rules": [
+   "animal-origin-additive"
+  ],
+  "expect": "doubtful"
+ },
+ {
+  "name": "AR plant glycerin stays clean (issue #115)",
+  "ingredients": "سكر، جلسرين نباتي، ملح",
+  "found": [],
+  "rules": [],
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN glycerin stays doubtful (issue #115)",
+  "ingredients": "sugar, glycerin, salt",
+  "found": [
+   "glycerin"
+  ],
+  "rules": [
+   "animal-origin-additive"
+  ],
+  "expect": "doubtful"
+ },
+ {
   "name": "AR mono- and diglycerides are doubtful (audit)",
   "ingredients": "مستحلب: أحادي وثنائي الجليسريدات للأحماض الدهنية",
   "expect": "doubtful"
