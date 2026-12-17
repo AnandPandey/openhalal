@@ -6910,5 +6910,30 @@
   "name": "FR wafers filled with cocoa cream are fine",
   "ingredients": "gaufrettes fourrées à la crème de cacao, sucre, cacao",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "ES real product 8412375013349: aroma de jamón",
+  "ingredients": "Patatas, aceite de girasol, aroma de jamón, sal",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PT sabor bacon",
+  "ingredients": "farinha de milho, óleo vegetal, tempero sabor bacon, sal",
+  "expect": "doubtful"
+ },
+ {
+  "name": "IT aroma di prosciutto",
+  "ingredients": "patate, olio di girasole, aroma di prosciutto, sale",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ES jamón serrano stays haram",
+  "ingredients": "jamón serrano, sal",
+  "expect": "haram"
+ },
+ {
+  "name": "ES bacon alone stays haram",
+  "ingredients": "patatas, bacon, sal",
+  "expect": "haram"
  }
 ]
