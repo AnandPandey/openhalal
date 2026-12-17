@@ -6845,5 +6845,40 @@
   "name": "IT ciccioli di maiale is pork",
   "ingredients": "ciccioli di maiale, sale",
   "expect": "haram"
+ },
+ {
+  "name": "ES real product 8410495011269: ginebra",
+  "ingredients": "azúcar, ginebra GIN MARE (8,4%), agua",
+  "expect": "haram"
+ },
+ {
+  "name": "ES real product 3113010130388: Oporto",
+  "ingredients": "agua, Oporto (1,2%), sal",
+  "expect": "haram"
+ },
+ {
+  "name": "MX real product 0757528029685: grenetina",
+  "ingredients": "Jarabe de maíz, azúcar, grenetina, agua",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ES jengibre stays clean",
+  "ingredients": "azúcar, jengibre, agua",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ES made in Oporto (Fabricado en Oporto) is a place, not port wine",
+  "ingredients": "sardinas, aceite de oliva, sal. Fabricado en Oporto",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ES packed in Geneva (Envasado en Ginebra) is a place, not gin",
+  "ingredients": "chocolate con leche, azúcar. Envasado en Ginebra (Suiza)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "ES port wine sauce (salsa al Oporto) stays haram",
+  "ingredients": "nata, salsa al Oporto, sal",
+  "expect": "haram"
  }
 ]
