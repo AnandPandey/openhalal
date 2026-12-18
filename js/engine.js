@@ -6,7 +6,7 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
   const VERDICTS = ['halal_certified', 'no_forbidden', 'doubtful', 'haram', 'unknown'];
-  const GELATIN_WORD = /gelatin|j[ae]latii?n|جيلاتين|젤라틴|جیلاتین|জেলাটিন/;
+  const GELATIN_WORD = /gelatin|j[ae]latii?n|جيلاتين|젤라틴|جیلاتین|জেলাটিন|जिलेट[िी]न/;
   // An empty list is one made only of these characters: whitespace for Python str.strip() and for JavaScript
   // trim() alike, plus the invisible characters below. The Python engine uses the same class.
   const BLANK = /[\s\x1c-\x1f\x85\u00ad\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g;
