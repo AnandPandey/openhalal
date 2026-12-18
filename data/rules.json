@@ -1647,7 +1647,7 @@
     {
       "id": "meat-flavour",
       "replace": " arome_viande_{0} ",
-      "pattern": "\\b(bacon|ham|chicken|beef|pork|meat|poulet|boeuf|viande|porc)[ -](?:flavou?r(?:ed|ing|ings)?|seasoning|aroma|taste)\\b|\\barome (?:de |d')?(bacon|jambon|poulet|boeuf|viande|porc)\\b",
+      "pattern": "\\b(bacon|ham|chicken|beef|pork|meat|poulet|boeuf|viande|porc)[ -](?:flavou?r(?:ed|ing|ings)?|seasoning|aroma|taste)\\b|\\barome (?:de |d')?(bacon|jambon|poulet|boeuf|viande|porc)\\b|\\b(?:(?:tempero|condimento)(?: preparado)? )?(?:aromas?|sabor|saborizante)(?: (?:de|di|a|natural de))? (jamon|bacon|presunto|prosciutto)\\b",
       "why": "Meat flavourings are usually made without meat, but can contain some."
     },
     {
