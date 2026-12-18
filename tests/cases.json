@@ -7076,5 +7076,88 @@
   "name": "ES bacon alone stays haram",
   "ingredients": "patatas, bacon, sal",
   "expect": "haram"
- }
+ },
+{
+ "name": "HI pork",
+ "ingredients": "चीनी, सूअर का मांस, नमक",
+ "found": [
+  "सूअर का मांस"
+ ],
+ "rules": [
+  "pork-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI pork fat",
+ "ingredients": "सूअर की चरबी, नमक",
+ "found": [
+  "सूअर की चरबी"
+ ],
+ "rules": [
+  "pork-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI pork gelatin is counted once",
+ "ingredients": "चीनी, सूअर का जिलेटिन",
+ "found": [
+  "सूअर का जिलेटिन"
+ ],
+ "rules": [
+  "pork-gelatin-hi"
+ ],
+ "expect": "haram",
+ "reasons": 1
+},
+{
+ "name": "HI gelatin of unstated origin",
+ "ingredients": "चीनी, जिलेटिन, स्वाद",
+ "found": [
+  "जिलेटिन"
+ ],
+ "rules": [
+  "gelatin"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI sharbat is not sharab",
+ "ingredients": "शरबत, पानी, चीनी",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI sharab",
+ "ingredients": "पानी, शराब, चीनी",
+ "found": [
+  "शराब"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI ethanol of unstated origin",
+ "ingredients": "पानी, अल्कोहल, स्वाद",
+ "found": [
+  "अल्कोहल"
+ ],
+ "rules": [
+  "alcohol-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI charbi of unstated origin",
+ "ingredients": "आटा, चरबी, नमक",
+ "found": [
+  "चरबी"
+ ],
+ "rules": [
+  "animal-fat-hi"
+ ],
+ "expect": "doubtful"
+}
 ]

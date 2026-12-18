@@ -167,6 +167,28 @@
       }
     },
     {
+      "id": "pork-hi",
+      "level": "haram",
+      "pattern": "सूअर का मांस|सुअर का मांस|सूअर की चरबी|सुअर की चरबी|सूअर की चर्बी|सुअर की चर्बी|पोर्क|(?:सूअर|सुअर)(?! का जिलेटिन| की जिलेटिन| जिलेटिन| का जिलेटीन| जिलेटीन)",
+      "explanation": {
+        "en": "Pork meat or fat.",
+        "fr": "Viande ou graisse de porc.",
+        "so": "Hilib ama baruur doofaar.",
+        "hi": "सूअर का मांस या चर्बी।"
+      }
+    },
+    {
+      "id": "pork-gelatin-hi",
+      "level": "haram",
+      "pattern": "(?:सूअर|सुअर)(?: का| की)? जिलेट[िी]न|जिलेट[िी]न (?:सूअर|सुअर)",
+      "explanation": {
+        "en": "Pork gelatin: forbidden for the large majority of scholars and halal certifiers.",
+        "fr": "Gélatine de porc : interdite pour la grande majorité des savants et des certificateurs halal.",
+        "so": "Jelatiin doofaar: xaaraan ayay u tahay inta badan culimada iyo shahaado-bixiyayaasha xalaasha.",
+        "hi": "सूअर का जिलेटिन: अधिकांश विद्वानों और हलाल प्रमाणन संस्थाओं के अनुसार हराम।"
+      }
+    },
+    {
       "id": "blood",
       "level": "haram",
       "pattern": "\\b(?:blood|blut|sang(?! choy)|sangre(?! de drago)|sangue|bloed|krew)\\b(?! ?oranges?\\b| d'orange)|\\b(?:boudin noir|black pudding|blutwurst|morcilla|sanguinacci?o|bloedworst|kaszanka|blodpudding|blodkorv)\\b|(?:猪|豬|鸭|鴨|鸡|雞|牛|羊|鹅|鵝)血|血豆腐|血肠|血腸|선지|(?:^|(?<=[\\s(،,:]))دم(?!(?:[\\s\\u200c]+)(?:کرده|کردن|کشیده|نوش)(?=$|[\\s)،,.:]))(?=$|[\\s)،,.:])|\\bboudins? (?:antillais|creoles?|rouges?)\\b",
@@ -366,6 +388,17 @@
       }
     },
     {
+      "id": "alcoholic-drink-hi",
+      "level": "haram",
+      "pattern": "शराब|मदिरा",
+      "explanation": {
+        "en": "Contains an alcoholic drink (wine, beer, spirits…) used as an ingredient: forbidden by consensus.",
+        "fr": "Contient une boisson alcoolisée (vin, bière, alcool fort…) utilisée comme ingrédient : interdit par consensus.",
+        "so": "Waxaa ku jira cabitaan khamri ah (khamri, biir, aalkolo adag…) oo loo isticmaalay maaddo: waa xaaraan iyadoo la isku raacsan yahay.",
+        "hi": "शराब (मदिरा) एक घटक के रूप में है: सर्वसम्मति से हराम।"
+      }
+    },
+    {
       "id": "alcohol-ar",
       "level": "doubtful",
       "pattern": "كحول|الکل|[إا]يثانول",
@@ -394,6 +427,17 @@
       "explanation": {
         "en": "Contains alcohol (ethanol) of unstated origin. Check the source.",
         "bn": "অজানা উৎসের অ্যালকোহল (ইথানল) রয়েছে। উৎস যাচাই করুন।"
+      }
+    },
+    {
+      "id": "alcohol-hi",
+      "level": "doubtful",
+      "pattern": "अल्कोहल|इथेनॉल|एथेनॉल",
+      "explanation": {
+        "en": "Contains alcohol (ethanol) of unstated origin. Check the source.",
+        "fr": "Contient de l’alcool (éthanol) d’origine non précisée. Vérifiez l’origine.",
+        "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Hubi isha.",
+        "hi": "अज्ञात स्रोत का अल्कोहल (इथेनॉल) है। स्रोत की जाँच करें।"
       }
     },
     {
@@ -432,14 +476,15 @@
     {
       "id": "gelatin",
       "level": "doubtful",
-      "pattern": "gelatine[a-z]*|\\b(?:gelatin[ae]?|grenetina)\\b|\\b(?:jelatin[a-z]*|j[ae]latiin|zelatyn[a-z]*|liivate[a-z]*|liivatte[a-z]*|kollagen[a-z]*|collagen[a-z]*|colageno|kolajen[a-z]*|(?:e|ins(?: no\\.?)?)[ .\\-–]{0,2}441|gelling agents?\\s?:?\\s?441)\\b|(?<![a-zа-яё])е[ .\\-–]{0,2}441\\b|(?:(?<=\\()|(?<=, )|(?<=,))441(?=\\s*[,)])|جيلاتين|ژلاتین|ژلاتين|(?<![а-яё])желатин[а-яё]*|(?<![α-ω])ζελατιν[α-ω]*|ゼラチン|젤라틴|جیلاتین|\\bj[ae]laa?tiin(?:ka|ku)?\\b|(?<![a-z])[a-z]*(?<!kala)(?<!kalan)liivat+e[a-z]*|জেলাটিন",
+      "pattern": "gelatine[a-z]*|\\b(?:gelatin[ae]?|grenetina)\\b|\\b(?:jelatin[a-z]*|j[ae]latiin|zelatyn[a-z]*|liivate[a-z]*|liivatte[a-z]*|kollagen[a-z]*|collagen[a-z]*|colageno|kolajen[a-z]*|(?:e|ins(?: no\\.?)?)[ .\\-–]{0,2}441|gelling agents?\\s?:?\\s?441)\\b|(?<![a-zа-яё])е[ .\\-–]{0,2}441\\b|(?:(?<=\\()|(?<=, )|(?<=,))441(?=\\s*[,)])|جيلاتين|ژلاتین|ژلاتين|(?<![а-яё])желатин[а-яё]*|(?<![α-ω])ζελατιν[α-ω]*|ゼラチン|젤라틴|جیلاتین|\\bj[ae]laa?tiin(?:ka|ku)?\\b|(?<![a-z])[a-z]*(?<!kala)(?<!kalan)liivat+e[a-z]*|জেলাটিন|जिलेट[िी]न",
       "explanation": {
         "en": "Gelatin of unstated origin: often pork in Europe, unless it says halal beef or fish.",
         "fr": "Gélatine d’origine non précisée : souvent de porc en Europe, sauf mention bœuf halal ou poisson.",
         "so": "Jelatiin aan laga sheegin halka uu ka yimid: inta badan waa doofaar Yurub, haddii aan la sheegin lo' xalaal ama kalluun.",
         "ja": "ゼラチンの由来が不明です：ハラールの牛または魚と書かれていない限り、ヨーロッパでは豚のことが多いです。",
         "ps": "جیلاتین چې سرچینه یې نه ده ښودل شوې: په اروپا کې اکثراً د خوګ وي، پرته له دې چې حلال غوا یا کب ووایي.",
-        "bn": "জেলাটিনের উৎস উল্লেখ নেই: হালাল গরু বা মাছ বলা না থাকলে উৎস যাচাই করুন।"
+        "bn": "জেলাটিনের উৎস উল্লেখ নেই: হালাল গরু বা মাছ বলা না থাকলে উৎস যাচাই করুন।",
+        "hi": "जिलेटिन का स्रोत नहीं बताया गया है: हलाल गाय या मछली न लिखा हो तो स्रोत की जाँच करें।"
       }
     },
     {
@@ -642,6 +687,17 @@
         "fr": "Graisse dont l’origine n’est pas précisée.",
         "so": "Baruur aan laga sheegin halka ay ka timid.",
         "ps": "غوړ چې سرچینه یې نه ده ښودل شوې."
+      }
+    },
+    {
+      "id": "animal-fat-hi",
+      "level": "doubtful",
+      "pattern": "(?<!सूअर की )(?<!सुअर की )(?:चरबी|चर्बी)",
+      "explanation": {
+        "en": "Fat of unstated origin.",
+        "fr": "Graisse dont l’origine n’est pas précisée.",
+        "so": "Baruur aan laga sheegin halka ay ka timid.",
+        "hi": "अज्ञात स्रोत की चरबी।"
       }
     },
     {
