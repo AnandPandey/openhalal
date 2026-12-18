@@ -7220,4 +7220,90 @@
  ],
  "expect": "doubtful"
 }
+ ,
+ {
+  "name": "DE Marillenbrand",
+  "ingredients": "Marillenbrand",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Aprikosenbrand",
+  "ingredients": "Aprikosenbrand",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Pflaumenbrand",
+  "ingredients": "Pflaumenbrand",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Kornbrand",
+  "ingredients": "Kornbrand",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Weinbrand",
+  "ingredients": "Weinbrand",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Kartoffelbrand",
+  "ingredients": "Kartoffelbrand",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Agrarbrand",
+  "ingredients": "Agrarbrand",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Kornfeindestillat",
+  "ingredients": "Kornfeindestillat",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Weizenfeindestillat",
+  "ingredients": "Weizenfeindestillat",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Getreidedestillat",
+  "ingredients": "Getreidedestillat",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Obstdestillat",
+  "ingredients": "Obstdestillat",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Brandteig stays clean",
+  "ingredients": "Brandteig",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Branntweinessig stays clean",
+  "ingredients": "Branntweinessig",
+ "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Vollkornmehl stays clean",
+  "ingredients": "Vollkornmehl",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Maiskorn stays clean",
+  "ingredients": "Maiskorn",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Pfefferminzdestillat stays clean",
+  "ingredients": "Pfefferminzdestillat",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Rosenwasser stays clean",
+  "ingredients": "Rosenwasser",
+  "expect": "no_forbidden"
+ }
 ]
