@@ -7076,5 +7076,65 @@
   "name": "ES bacon alone stays haram",
   "ingredients": "patatas, bacon, sal",
   "expect": "haram"
+ },
+ {
+  "name": "NL real product 8720182646071: witte wijnextract",
+  "ingredients": "aroma, witte wijnextract, selderijzaad",
+  "expect": "haram"
+ },
+ {
+  "name": "NL wijnpoeder",
+  "ingredients": "zout, wijnpoeder, peper",
+  "expect": "haram"
+ },
+ {
+  "name": "NL wijnreductie",
+  "ingredients": "water, wijnreductie, zout",
+  "expect": "haram"
+ },
+ {
+  "name": "NL wijnmarinade",
+  "ingredients": "olie, wijnmarinade, kruiden",
+  "expect": "haram"
+ },
+ {
+  "name": "NL wijnalcohol",
+  "ingredients": "water, wijnalcohol, aroma",
+  "expect": "haram"
+ },
+ {
+  "name": "NL wijnazijn stays clean",
+  "ingredients": "wijnazijn, zout",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL wijnsteenzuur stays clean",
+  "ingredients": "suiker, zuurteregelaar: wijnsteenzuur",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL wijnsteen-zuur stays clean",
+  "ingredients": "suiker, zuurteregelaar: wijnsteen-zuur",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL wijnsteenzuur (E334) stays clean",
+  "ingredients": "suiker, wijnsteenzuur (E334)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL wijnbladeren (vine leaves) stay clean",
+  "ingredients": "gevulde wijnbladeren, rijst, olie",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL wijndruiven (grapes) stay clean",
+  "ingredients": "wijndruiven, suiker",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL rode wijn is still haram",
+  "ingredients": "vlees, rode wijn, zout",
+  "expect": "haram"
  }
 ]
