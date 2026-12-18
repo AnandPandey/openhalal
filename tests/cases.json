@@ -7305,5 +7305,35 @@
   "name": "DE Rosenwasser stays clean",
   "ingredients": "Rosenwasser",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "DE real product 9006403011408: Marillenbrand",
+  "ingredients": "Weißmohn (3 %), Marillenbrand (3 %), Magermilchpulver",
+  "expect": "haram"
+ },
+ {
+  "name": "DE real product 4019578003005: Weizenfeindestillat",
+  "ingredients": "Zucker, Eigelb, Wasser, Weizenfeindestillat, Eiweiß",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Doppelkorn",
+  "ingredients": "Zucker, Doppelkorn",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Weizenkorn as a spirit",
+  "ingredients": "Sahne, Zucker, Weizenkorn (5 %)",
+  "expect": "haram"
+ },
+ {
+  "name": "DE whole wheat grain (aus dem vollen Weizenkorn) stays clean",
+  "ingredients": "Weizenvollkornmehl (aus dem vollen Weizenkorn), Wasser, Salz, Hefe",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE vom vollen Weizenkorn stays clean",
+  "ingredients": "Weizenmehl vom vollen Weizenkorn, Roggenschrot",
+  "expect": "no_forbidden"
  }
 ]

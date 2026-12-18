@@ -273,7 +273,7 @@
     {
       "id": "alcoholic-drink-de",
       "level": "haram",
-      "pattern": "(?<![a-z0-9_])(?:pils(?=\\s*(?:[,;.:)(\\[%]|\\d|$))|(?:[a-z]+malz|malz|ingwer|gember)bier(?![a-z])|weinsprit[a-z]*|(?:birnen|korn|zwetschgen|kirsch|obst|apfel|trester|williams|himbeer|mirabellen|quitten|marillen|aprikosen|pflaumen)brand(?:e?s|wein)?(?![a-z])|(?:weizen|getreide|korn|obst|wein|kartoffel|agrar)(?:fein)?(?:destillat|brand)(?![a-z])|weizenkorn(?![a-z])|doppelkorn(?![a-z]))",
+      "pattern": "(?<![a-z0-9_])(?:pils(?=\\s*(?:[,;.:)(\\[%]|\\d|$))|(?:[a-z]+malz|malz|ingwer|gember)bier(?![a-z])|weinsprit[a-z]*|(?:birnen|korn|zwetschgen|kirsch|obst|apfel|trester|williams|himbeer|mirabellen|quitten|marillen|aprikosen|pflaumen)brand(?:e?s|wein)?(?![a-z])|(?:weizen|getreide|korn|obst|wein|kartoffel|agrar)(?:fein)?(?:destillat|brand)(?![a-z])|(?<!vollen )(?<!ganzen )(?<!vollem )(?<!ganzem )(?<!dem )(?<!vom )weizenkorn(?![a-z])|doppelkorn(?![a-z]))",
       "explanation": {
         "en": "Contains an alcoholic drink (wine, beer, spirits…) used as an ingredient: forbidden by consensus.",
         "fr": "Contient une boisson alcoolisée (vin, bière, alcool fort…) utilisée comme ingrédient : interdit par consensus.",

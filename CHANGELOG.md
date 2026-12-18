@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- German fruit brandies and grain spirits (*Marillenbrand*, *Pflaumenbrand*, *Kornbrand*, *Weizenfeindestillat*, *Getreidedestillat*, *Doppelkorn*…) are alcoholic drinks; *Brandteig*, *Branntweinessig* and aromatic distillates stay clean, and *aus dem vollen Weizenkorn* (whole wheat grain) is not read as a spirit (issue #80), thanks to @garima72 (#134).
 - Dutch wine compounds (*wijnextract*, *wijnpoeder*, *wijnreductie*, *wijnmarinade*, *wijnalcohol*) are found as wine; *wijnazijn*, *wijnsteenzuur*, vine leaves, grapes and other wine look-alikes stay clean (issue #79).
 - Spanish *ginebra* (gin) and *Oporto* (port wine) are alcoholic drinks and Mexican *grenetina* is gelatin; *fabricado en Oporto* or *en Ginebra* (place of manufacture) stays clean (issue #84), thanks to @CoderSoham345 (#123).
 - French biscuits *fourrés à la crème de cacao* have a cocoa cream filling, not the liqueur; *crème de cacao* alone and biscuits soaked or flavoured with it (*imbibés*, *arrosés*, *parfumés*) stay haram (issue #91), thanks to @lakshyajain-dev (#121).
