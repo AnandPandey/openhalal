@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.3
 
 - The README shows how to check a product by its Open Food Facts barcode in Python and JavaScript, thanks to @suprio-dev (#139).
 - German *ganzen* (whole: *aus dem ganzen Korn*, *ganzen Mandeln*, *im Ganzen*, *beim Ganzen*) is no longer read as Dutch *ganzen* (geese); Dutch geese stay meat (doubtful), thanks to @Harini-S-19 (#141).

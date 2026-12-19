@@ -1,5 +1,5 @@
 {
-  "version": "0.4.2",
+  "version": "0.4.3",
   "about": "Ingredient rules for halal screening. Patterns are matched against text that was lower-cased and stripped of accents (see normalize in each implementation). A rule never says a product is halal: only a certification label can.",
   "levels": {
     "haram": "Forbidden ingredient found.",
