@@ -7335,5 +7335,34 @@
   "name": "DE vom vollen Weizenkorn stays clean",
   "ingredients": "Weizenmehl vom vollen Weizenkorn, Roggenschrot",
   "expect": "no_forbidden"
+ }, {
+  "name": "DE aus dem ganzen Korn stays clean",
+  "ingredients": "Haferflocken aus dem ganzen Korn",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE ganzen Mandeln stays clean",
+  "ingredients": "Zucker, ganzen Mandeln (20 %)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE vom ganzen Weizenkorn stays clean",
+  "ingredients": "Weizenmehl vom ganzen Weizenkorn, Roggenschrot",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL ganzen (geese) is meat",
+  "ingredients": "gebraden ganzen, zout",
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL ganzenvet is fat",
+  "ingredients": "ganzenvet, zout",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Gänseschmalz",
+  "ingredients": "Gänseschmalz, Zwiebeln",
+  "expect": "doubtful"
  }
 ]
