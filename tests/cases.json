@@ -7335,7 +7335,8 @@
   "name": "DE vom vollen Weizenkorn stays clean",
   "ingredients": "Weizenmehl vom vollen Weizenkorn, Roggenschrot",
   "expect": "no_forbidden"
- }, {
+ },
+ {
   "name": "DE aus dem ganzen Korn stays clean",
   "ingredients": "Haferflocken aus dem ganzen Korn",
   "expect": "no_forbidden"
@@ -7364,5 +7365,486 @@
   "name": "DE Gänseschmalz",
   "ingredients": "Gänseschmalz, Zwiebeln",
   "expect": "doubtful"
+ },
+ {
+  "name": "NL schuim ganzen is still geese (the dem/vom/im/zum guard needs a whole word)",
+  "ingredients": "suiker, schuim ganzen, zout",
+  "found": [
+   "ganzen"
+  ],
+  "rules": [
+   "meat"
+  ],
+  "expect": "doubtful"
+ },
+ {
+  "name": "NL bodem ganzen is still geese",
+  "ingredients": "deeg, bodem ganzen, zout",
+  "found": [
+   "ganzen"
+  ],
+  "rules": [
+   "meat"
+  ],
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Pfirsiche im Ganzen stays clean",
+  "ingredients": "Pfirsiche im Ganzen, Wasser, Zucker",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE real product 9006403018001: Zwetschkenbrand",
+  "ingredients": "Rohrohrzucker, Kakaobutter, Vollmilch, Reissirup, Zwetschkenbrand, Vollmilchpulver, Magermilchpulver",
+  "found": [
+   "zwetschkenbrand"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "DE real product 4000956133063: Williams-Birnen-Brand",
+  "ingredients": "Zucker, Kakaomasse, Williams-Birnen-Brand (18,5% in der Füllung), Kakaobutter, Emulgator: Lecithine",
+  "expect": "haram"
+ },
+ {
+  "name": "DE real product 4059239360139: Aprikosengeist",
+  "ingredients": "Weizenmehl, Aprikosen (12%), Wasser, Ei, Butter, Zucker, Mandeln, Aprikosengeist, Hefe, Vollmilch",
+  "found": [
+   "aprikosengeist"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "DE real product 4012371689506: Wacholdergeist",
+  "ingredients": "Salz, Glukosesirup, Zucker, Pfeffer, Wacholderbeeren (0,2%), Wacholdergeist (0,1%), Knoblauch",
+  "found": [
+   "wacholdergeist"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "AT Vogelbeerbrand",
+  "ingredients": "Zucker, Kakaobutter, Vogelbeerbrand (4 %), Vollmilchpulver",
+  "found": [
+   "vogelbeerbrand"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "DE Schlehenbrand",
+  "ingredients": "Zucker, Schlehen, Schlehenbrand (2 %), Geliermittel: Pektine",
+  "expect": "haram"
+ },
+ {
+  "name": "AT Enzianbrand",
+  "ingredients": "Zucker, Kakaomasse, Enzianbrand (3 %), Kakaobutter",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Holunderbrand",
+  "ingredients": "Holunderbeeren, Zucker, Holunderbrand (5 %)",
+  "expect": "haram"
+ },
+ {
+  "name": "AT Weichselbrand",
+  "ingredients": "Weichseln (60 %), Zucker, Weichselbrand (4 %)",
+  "expect": "haram"
+ },
+ {
+  "name": "AT Kriecherlbrand",
+  "ingredients": "Zucker, Kakaobutter, Kriecherlbrand (3 %), Vollmilchpulver",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Johannisbeerbrand",
+  "ingredients": "Schwarze Johannisbeeren, Zucker, Johannisbeerbrand (3 %)",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Hagebuttenbrand",
+  "ingredients": "Hagebuttenmark, Zucker, Hagebuttenbrand (2 %)",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Haselnussbrand",
+  "ingredients": "Zucker, Haselnüsse, Kakaobutter, Haselnussbrand (2 %)",
+  "found": [
+   "haselnussbrand"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "AT Edelbrand",
+  "ingredients": "Zucker, Kakaomasse, Edelbrand (2 %), Kakaobutter",
+  "expect": "haram"
+ },
+ {
+  "name": "AT Edelbrand aus Marillen",
+  "ingredients": "Marillen, Zucker, Edelbrand aus Marillen (3 %)",
+  "found": [
+   "edelbrand"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "AT Marillenedelbrand",
+  "ingredients": "Zucker, Kakaobutter, Marillenedelbrand (5 %), Vollmilchpulver",
+  "expect": "haram"
+ },
+ {
+  "name": "AT Marillen-Edelbrand",
+  "ingredients": "Zucker, Kakaobutter, Marillen-Edelbrand (5 %), Vollmilchpulver",
+  "expect": "haram"
+ },
+ {
+  "name": "AT Marillen-Brand",
+  "ingredients": "Zucker, Kakaobutter, Marillen-Brand (5 %), Vollmilchpulver",
+  "found": [
+   "marillen-brand"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "AT Marillen Brand with a space",
+  "ingredients": "Zucker, Kakaobutter, Marillen Brand (5 %), Vollmilchpulver",
+  "expect": "haram"
+ },
+ {
+  "name": "DE plural Obstbrände",
+  "ingredients": "Zucker, Kakaomasse, Obstbrände (5 %), Kakaobutter",
+  "found": [
+   "obstbrande"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "DE plural Marillenbrände",
+  "ingredients": "Zucker, Marillenbrände (4 %), Kakaobutter",
+  "expect": "haram"
+ },
+ {
+  "name": "DE plural Kirschbraende (ae spelling)",
+  "ingredients": "Zucker, Kirschbraende 3%, Kakaomasse",
+  "expect": "haram"
+ },
+ {
+  "name": "AT Marillengeist",
+  "ingredients": "Zucker, Kakaobutter, Marillengeist (3 %)",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Pflaumengeist",
+  "ingredients": "Pflaumen, Zucker, Pflaumengeist (2 %)",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Marillenbrandaroma is an alcohol flavouring",
+  "ingredients": "Zucker, Glukosesirup, Marillenbrandaroma, Säuerungsmittel: Citronensäure",
+  "found": [
+   "marillenbrand flavouring"
+  ],
+  "rules": [
+   "alcohol-flavouring"
+  ],
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Himbeergeistaroma is an alcohol flavouring",
+  "ingredients": "Zucker, Himbeeren, Himbeergeistaroma",
+  "found": [
+   "himbeergeist flavouring"
+  ],
+  "rules": [
+   "alcohol-flavouring"
+  ],
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Brandteig (choux pastry) stays clean",
+  "ingredients": "Windbeutel aus Brandteig (Weizenmehl, Eier, Butter, Wasser), Sahne, Zucker",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Brandenburger stays clean",
+  "ingredients": "Brandenburger Kartoffeln (85 %), Zwiebeln, Salz",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE begeistert stays clean",
+  "ingredients": "Weizenmehl, Zucker, Salz. Unsere Kunden sind begeistert!",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Hildebrand (a name) stays clean",
+  "ingredients": "Zucker, Salz. Hildebrand GmbH, Berlin",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL lichtgebrande koffie stays clean",
+  "ingredients": "lichtgebrande koffiebonen (100 %)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN store brand names stay clean",
+  "ingredients": "corn, salt. Distributed by Snackbrands, www.homebrand.com",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Weingeist stays an alcohol doubt, not a fruit spirit",
+  "ingredients": "Wasser, Weingeist, Zucker",
+  "found": [
+   "weingeist"
+  ],
+  "rules": [
+   "alcohol"
+  ],
+  "expect": "doubtful"
+ },
+ {
+  "name": "AT Zwetschenbrand (spelled without g or k)",
+  "ingredients": "Zucker, Kakaobutter, Zwetschenbrand (4 %), Vollmilchpulver",
+  "found": [
+   "zwetschenbrand"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "DE Birnbrand (birn without -en)",
+  "ingredients": "Zucker, Birnen (40 %), Birnbrand (3 %), Geliermittel: Pektine",
+  "found": [
+   "birnbrand"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "DE Sanddorngeist",
+  "ingredients": "Zucker, Sanddornmark, Sanddorngeist (2 %)",
+  "found": [
+   "sanddorngeist"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "AT Ringlottenbrand",
+  "ingredients": "Ringlotten, Zucker, Ringlottenbrand (3 %)",
+  "expect": "haram"
+ },
+ {
+  "name": "AT Dirndlbrand",
+  "ingredients": "Zucker, Kakaobutter, Dirndlbrand (2 %), Vollmilchpulver",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Treberbrand",
+  "ingredients": "Zucker, Kakaomasse, Treberbrand (3 %)",
+  "expect": "haram"
+ },
+ {
+  "name": "AT Marillen – Brand (spaced dash)",
+  "ingredients": "Zucker, Kakaobutter, Marillen – Brand (5 %), Vollmilchpulver",
+  "found": [
+   "marillen – brand"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "AT Marillen  Brand (double space)",
+  "ingredients": "Zucker, Kakaobutter, Marillen  Brand (5 %), Vollmilchpulver",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Wein - Brand (spaced hyphen, real label style)",
+  "ingredients": "Zucker, Kakaobutter, Wein - Brand (8%), Maltodextrin",
+  "found": [
+   "wein - brand"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "AT Edel-Brand",
+  "ingredients": "Zucker, Kakaomasse, Edel-Brand (2 %), Kakaobutter",
+  "found": [
+   "edel-brand"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "AT Obst-Edel-Brand",
+  "ingredients": "Zucker, Kakaomasse, Obst-Edel-Brand (2 %), Kakaobutter",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Williams-Christ-Brand",
+  "ingredients": "Zucker, Kakaobutter, Williams-Christ-Brand (5 %), Vollmilchpulver",
+  "found": [
+   "williams-christ-brand"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "DE Marillenbrandfüllung",
+  "ingredients": "Zucker, Kakaomasse, Marillenbrandfüllung (40 %), Kakaobutter",
+  "found": [
+   "marillenbrandfullung"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "DE Kirschbrandpralinen",
+  "ingredients": "Kirschbrandpralinen (Zucker, Kakaomasse, Kirschen), Kakaobutter",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Obstbranntwein",
+  "ingredients": "Zucker, Obstbranntwein (3 %), Kakaobutter",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Spirituose",
+  "ingredients": "Zucker, Kakaobutter, Spirituose (4 %), Vollmilchpulver",
+  "found": [
+   "spirituose"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "AT Inländerrum",
+  "ingredients": "Zucker, Rosinen, Inländerrum (3 %), Kakaobutter",
+  "found": [
+   "inlanderrum"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "DE Kirschwasser",
+  "ingredients": "Sahne, Zucker, Kirschen, Kirschwasser (2 %)",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Mirabellenwasser (fruit spirit, not water)",
+  "ingredients": "Zucker, Mirabellen, Mirabellenwasser (2 %)",
+  "found": [
+   "mirabellenwasser"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "CH Chriesiwasser",
+  "ingredients": "Zucker, Kakaobutter, Chriesiwasser (3 %)",
+  "expect": "haram"
+ },
+ {
+  "name": "DE Sliwowitz",
+  "ingredients": "Pflaumen, Zucker, Sliwowitz (3 %)",
+  "found": [
+   "sliwowitz"
+  ],
+  "rules": [
+   "alcoholic-drink-de"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "DE Kirschbrandaromen (plural flavouring)",
+  "ingredients": "Zucker, Glukosesirup, Kirschbrandaromen, Säuerungsmittel: Citronensäure",
+  "found": [
+   "kirschbrand flavouring"
+  ],
+  "rules": [
+   "alcohol-flavouring"
+  ],
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Pfirsiche beim Ganzen stays clean",
+  "ingredients": "Pfirsiche beim Ganzen, Wasser, Zucker",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE in jedem ganzen Stück stays clean",
+  "ingredients": "Haselnüsse in jedem ganzen Stück, Zucker",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Branntweinessig in a list stays clean",
+  "ingredients": "Wasser, Branntweinessig, Zucker, Salz",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE OCR Branntweines sig (vinegar) stays clean",
+  "ingredients": "Wasser, Branntweines sig, Zucker, Salz",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Brandteig with its own ingredient list stays clean",
+  "ingredients": "Brandteig (Weizenmehl, Eier, Butter), Sahne, Zucker",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Mineralwasser stays clean",
+  "ingredients": "Mineralwasser, Zucker, Zitronensaft",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Bananenchips stay clean",
+  "ingredients": "Bananenchips, Datteln, Zucker",
+  "expect": "no_forbidden"
  }
 ]

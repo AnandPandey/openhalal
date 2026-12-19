@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- The README shows how to check a product by its Open Food Facts barcode in Python and JavaScript, thanks to @suprio-dev (#139).
+- German *ganzen* (whole: *aus dem ganzen Korn*, *ganzen Mandeln*, *im Ganzen*, *beim Ganzen*) is no longer read as Dutch *ganzen* (geese); Dutch geese stay meat (doubtful), thanks to @Harini-S-19 (#141).
+- More German and Austrian fruit spirits are alcoholic drinks: fruit brandies and *Geist* (*Zwetschkenbrand*, *Birnbrand*, *Vogelbeerbrand*, *Edelbrand*, *Marillen-Brand*, *Williams-Christ-Brand*, *Marillenbrandfüllung*, *Aprikosengeist*, *Sanddorngeist*), *Spirituose*, *Inländerrum*, fruit *Wasser* (*Mirabellenwasser*, *Chriesiwasser*) and *Sliwowitz*; *Marillenbrandaroma* and *Kirschbrandaromen* are alcohol flavourings (doubtful). *Brandteig*, *Branntweinessig*, *Mineralwasser* and *begeistert* stay clean (follow-up to #134).
 - German fruit brandies and grain spirits (*Marillenbrand*, *Pflaumenbrand*, *Kornbrand*, *Weizenfeindestillat*, *Getreidedestillat*, *Doppelkorn*…) are alcoholic drinks; *Brandteig*, *Branntweinessig* and aromatic distillates stay clean, and *aus dem vollen Weizenkorn* (whole wheat grain) is not read as a spirit (issue #80), thanks to @garima72 (#134).
 - Dutch wine compounds (*wijnextract*, *wijnpoeder*, *wijnreductie*, *wijnmarinade*, *wijnalcohol*) are found as wine; *wijnazijn*, *wijnsteenzuur*, vine leaves, grapes and other wine look-alikes stay clean (issue #79).
 - Spanish *ginebra* (gin) and *Oporto* (port wine) are alcoholic drinks and Mexican *grenetina* is gelatin; *fabricado en Oporto* or *en Ginebra* (place of manufacture) stays clean (issue #84), thanks to @CoderSoham345 (#123).

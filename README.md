@@ -227,6 +227,10 @@ Thank you to everyone who improved OpenHalal:
 - [@assemsabry](https://github.com/assemsabry): Arabic negation لا يوجد and stricter يحتوي … على (#108)
 - [@saptarsijana8](https://github.com/saptarsijana8): Bengali pork, gelatin and alcohol words (#124)
 - [@CoderSoham345](https://github.com/CoderSoham345): Spanish *ginebra*, *Oporto* and *grenetina* (#123)
+- [@AdityaxDeore](https://github.com/AdityaxDeore): Hindi (Devanagari) rules for pork, gelatin, alcohol and fat (#133)
+- [@garima72](https://github.com/garima72): German fruit brandies such as *Marillenbrand* (#134)
+- [@suprio-dev](https://github.com/suprio-dev): Python and JavaScript Open Food Facts barcode examples in the README (#139)
+- [@Harini-S-19](https://github.com/Harini-S-19): German *ganzen* (whole) is not Dutch geese (#141)
 
 Your name goes here with your first merged pull request.
 
