@@ -70,6 +70,55 @@ check('water, red wine vinegar, sugar').verdict;   // 'no_forbidden'
 check('chicken breast, salt', { labels: ['en:halal'] }).verdict;   // 'halal_certified'
 ```
 
+**Check a real product by barcode**
+
+Fetch a product from Open Food Facts and print the verdict and the words found. Barcode `9006403011408` contains Marillenbrand (apricot brandy), so it is a good demo.
+
+Python (3.10+, standard library only):
+
+```python
+import json, urllib.request
+from openhalal import check
+
+url = ("https://world.openfoodfacts.org/api/v2/product/9006403011408.json"
+       "?fields=ingredients_text,labels_tags")
+req = urllib.request.Request(url, headers={
+    "User-Agent": "openhalal-readme-example/1.0 (https://github.com/sTUNTOW/openhalal)"})
+p = json.load(urllib.request.urlopen(req))["product"]
+
+r = check(p["ingredients_text"], labels=p.get("labels_tags", []))
+print(r.verdict)
+print([x.found for x in r.reasons])
+```
+
+```text
+haram
+['marillenbrand']
+```
+
+JavaScript (Node 18+):
+
+```js
+const { check } = require('openhalal');
+
+(async () => {
+  const url = 'https://world.openfoodfacts.org/api/v2/product/9006403011408.json' +
+    '?fields=ingredients_text,labels_tags';
+  const res = await fetch(url, { headers: {
+    'User-Agent': 'openhalal-readme-example/1.0 (https://github.com/sTUNTOW/openhalal)' } });
+  const p = (await res.json()).product;
+
+  const r = check(p.ingredients_text, { labels: p.labels_tags || [] });
+  console.log(r.verdict);
+  console.log(r.reasons.map(x => x.found));
+})();
+```
+
+```text
+haram
+[ 'marillenbrand' ]
+```
+
 **With [Open Food Facts](https://world.openfoodfacts.org)** (3 million products, open data)
 
 ```bash
