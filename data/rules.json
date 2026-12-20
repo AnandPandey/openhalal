@@ -1012,6 +1012,11 @@
       "why": "Korean \"no added pork / alcohol\" (무첨가, 없음, 미함유, 불포함, 미사용 after the word)."
     },
     {
+      "id": "negation-hi",
+      "pattern": "(?<![\\u0900-\\u0963\\u0971-\\u097F])(?:(?:सूअर|सुअर)(?: (?:का|की|के) (?:मांस|चरबी|चर्बी|जिलेट[िी]न))?|पोर्क|बेकन|लार्ड|हैम|शराब|मदिरा|अल्कोहल|इथेनॉल|एथेनॉल|वाइन|रम|बीयर|बियर|जिलेट[िी]न|चरबी|चर्बी)(?:(?: और | व | एवं | या )(?:(?:सूअर|सुअर)(?: (?:का|की|के) (?:मांस|चरबी|चर्बी|जिलेट[िी]न))?|पोर्क|बेकन|लार्ड|हैम|शराब|मदिरा|अल्कोहल|इथेनॉल|एथेनॉल|वाइन|रम|बीयर|बियर|जिलेट[िी]न|चरबी|चर्बी)){0,3}(?: से)?[- ]?(?:रहित|मुक्त)(?![\\u0900-\\u0963\\u0971-\\u097F])(?! *नहीं)",
+      "why": "Hindi \"free of\": X रहित, X मुक्त, X से मुक्त, also written X-मुक्त, for up to four pork, alcohol or gelatin words joined by और, व, एवं or या. As in Korean and Turkish the negation follows the noun. A comma ends it, so शराब, रंग रहित keeps the alcohol, and रहित नहीं (\"not free of\") is not a negation."
+    },
+    {
       "id": "negation-zh",
       "pattern": "(?<!不是)(?<!并非)(?<!並非)(?:不含有?|不添加|未添加|未使用|没有|沒有)(?:添加)? ?(?:任何 ?)?(?![^、，。,;；\\s]{0,6}?(?:以外|之外))(?:(?:猪|豬)[源肉油骨皮]?(?:成分)?|酒精(?!度|含量|浓度|濃度)|明胶|明膠|吉利丁)|零 ?酒精(?!度|含量|浓度|濃度)",
       "why": "Chinese \"contains no ... at all\" (不含任何), \"not added\" (未添加), \"not used\" (未使用) and \"zero alcohol\" (零酒精). Only pork, alcohol and gelatin are erased, and not when 以外/之外 (\"other than\") follows, so 不含任何猪肉以外的肉 keeps its pork. 零添加 (\"zero additives\") is a marketing claim and is not a negation of the next word."

@@ -7375,6 +7375,101 @@
   "animal-fat-hi"
  ],
  "expect": "doubtful"
+},
+{
+ "name": "HI negation: alcohol-free flavouring (रहित)",
+ "ingredients": "चीनी, पानी, अल्कोहल रहित फ्लेवर",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: alcohol-free drink (मुक्त)",
+ "ingredients": "शराब मुक्त पेय",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: hyphenated शराब-मुक्त",
+ "ingredients": "शराब-मुक्त पेय",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: free of alcohol (से मुक्त)",
+ "ingredients": "चीनी, अल्कोहल से मुक्त",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: alcohol and pork free (और)",
+ "ingredients": "शराब और सूअर रहित",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: free of pork meat (से मुक्त)",
+ "ingredients": "सूअर के मांस से मुक्त",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: gelatin-free",
+ "ingredients": "जिलेटिन रहित कैंडी",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation before a danda",
+ "ingredients": "चीनी, शराब मुक्त।",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation of another item keeps the alcohol",
+ "ingredients": "शराब, रंग रहित",
+ "found": [
+  "शराब"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI alcohol-free flavouring then rum keeps the rum",
+ "ingredients": "अल्कोहल रहित फ्लेवर, रम",
+ "found": [
+  "रम"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI रहित नहीं (not free of) is not a negation",
+ "ingredients": "शराब रहित नहीं",
+ "found": [
+  "शराब"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI sugar-free wine is still wine",
+ "ingredients": "चीनी मुक्त शराब",
+ "found": [
+  "शराब"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI colour-free then pork keeps the pork",
+ "ingredients": "रंग रहित, सूअर का मांस",
+ "found": [
+  "सूअर का मांस"
+ ],
+ "rules": [
+  "pork-hi"
+ ],
+ "expect": "haram"
 }
  ,
  {
