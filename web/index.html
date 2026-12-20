@@ -41,6 +41,18 @@
   .help ul { margin:0; padding-left:20px; }
   .help li { margin:4px 0; }
   .help a { color:var(--ink); }
+  .tc-panel { margin-top:22px; padding:18px 20px; border:1px solid var(--line); border-radius:6px; background:var(--card); }
+  .tc-panel h2 { font-size:16px; margin:0 0 12px; }
+  .tc-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  @media (max-width:560px) { .tc-grid { grid-template-columns:1fr; } }
+  .tc-panel select { width:100%; padding:12px 14px; color:var(--ink); }
+  .tc-hint { font-size:13px; color:var(--muted); margin:4px 0 0; }
+  .tc-actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:14px; }
+  .tc-actions a { color:var(--ink); font-size:14px; font-weight:600; }
+  .tc-status { font-size:14px; margin:10px 0 0; min-height:1.4em; }
+  .tc-status.ok { color:var(--ok); }
+  .tc-status.err { color:var(--haram); }
+  .tc-fallback { margin-top:10px; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:13px; }
 </style>
 </head>
 <body>
@@ -66,6 +78,29 @@
 
   <section id="out" aria-live="polite"></section>
 
+  <section id="tc-panel" class="tc-panel" hidden>
+    <h2 id="tc-heading"></h2>
+    <form id="tc-form" novalidate>
+      <div class="tc-grid">
+        <div>
+          <label for="tc-name" id="tc-name-label"></label>
+          <input id="tc-name" type="text" aria-describedby="tc-name-hint">
+          <p id="tc-name-hint" class="tc-hint"></p>
+        </div>
+        <div>
+          <label for="tc-expect" id="tc-expect-label"></label>
+          <select id="tc-expect"></select>
+        </div>
+      </div>
+      <div class="tc-actions">
+        <button id="tc-copy" type="submit" class="ghost"></button>
+        <a id="tc-report" href="https://github.com/sTUNTOW/openhalal/issues/new" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+      <p id="tc-status" class="tc-status" role="status" aria-live="polite"></p>
+      <textarea id="tc-fallback" class="tc-fallback" readonly hidden></textarea>
+    </form>
+  </section>
+
   <section class="help" id="contribute">
     <h2>Help make it better (open source, beginner-friendly)</h2>
     <ul>
@@ -83,6 +118,7 @@
   </footer>
 </main>
 <script src="engine.js"></script>
+<script src="testcase.js"></script>
 <script>
 (async function () {
   const RULES = await (await fetch('rules.json')).json();
@@ -97,8 +133,184 @@
     fr: { no_forbidden: 'Non certifié : rien d’interdit ni de douteux dans la liste, c’est tout.', unknown: 'Pas de liste d’ingrédients : impossible de vérifier.', halal_certified: 'Le produit porte un label de certification halal.' },
   };
   const LEVEL = { en: { haram: 'haram', doubtful: 'doubtful' }, fr: { haram: 'haram', doubtful: 'douteux' } };
+  const TEST_CASE_TEXT = {
+    heading: 'Test case & feedback',
+    nameLabel: 'Test-case name',
+    namePlaceholder: 'e.g. AR pork fat',
+    nameHint: 'Suggested from the script when unambiguous; edit freely.',
+    expectLabel: 'Expected verdict',
+    expectPlaceholder: 'Select expected verdict…',
+    verdictOptions: [
+      { value: 'haram', label: 'haram — Forbidden ingredient' },
+      { value: 'doubtful', label: 'doubtful — Uncertain origin' },
+      { value: 'no_forbidden', label: 'no_forbidden — Nothing forbidden found' },
+      { value: 'halal_certified', label: 'halal_certified — Carries halal label' },
+      { value: 'unknown', label: 'unknown — No ingredient list' },
+    ],
+    copyButton: 'Copy as test case',
+    reportLink: 'Report a wrong verdict on GitHub',
+    copySuccess: 'Copied JSON test case to clipboard.',
+    errEmptyIngredients: 'Enter an ingredient list before copying a test case.',
+    errEmptyName: 'Enter a test-case name before copying.',
+    errMissingExpect: 'Select an expected verdict before copying.',
+    errBuildFailed: 'Could not build test case JSON. Check your inputs and try again.',
+    errCopyFailed: 'Automatic copy failed. Copy the JSON below manually:',
+    fallbackLabel: 'Generated test case JSON',
+    issueTitlePrefix: 'Wrong verdict:',
+    issueBodyIntro: 'The ingredient checker may have returned an incorrect result.',
+    issueBodyCheckerVerdict: 'Checker verdict:',
+    issueBodyTestCaseHeading: 'Proposed test case for tests/cases.json:',
+    issueBodyExpectHint: 'Please replace <expected_verdict> with haram, doubtful, no_forbidden, halal_certified, or unknown before submitting.',
+  };
+  const VALID_VERDICTS = new Set(TEST_CASE_TEXT.verdictOptions.map((o) => o.value));
+  const ISSUE_BASE_URL = 'https://github.com/sTUNTOW/openhalal/issues/new';
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   let last = null;
+  let nameDirty = false;
+
+  function initTestCaseUI() {
+    $('tc-heading').textContent = TEST_CASE_TEXT.heading;
+    $('tc-name-label').textContent = TEST_CASE_TEXT.nameLabel;
+    $('tc-name').placeholder = TEST_CASE_TEXT.namePlaceholder;
+    $('tc-name-hint').textContent = TEST_CASE_TEXT.nameHint;
+    $('tc-expect-label').textContent = TEST_CASE_TEXT.expectLabel;
+    $('tc-copy').textContent = TEST_CASE_TEXT.copyButton;
+    $('tc-report').textContent = TEST_CASE_TEXT.reportLink;
+    $('tc-fallback').setAttribute('aria-label', TEST_CASE_TEXT.fallbackLabel);
+
+    const select = $('tc-expect');
+    const placeholder = document.createElement('option');
+    placeholder.value = '';
+    placeholder.textContent = TEST_CASE_TEXT.expectPlaceholder;
+    select.appendChild(placeholder);
+    for (const opt of TEST_CASE_TEXT.verdictOptions) {
+      const el = document.createElement('option');
+      el.value = opt.value;
+      el.textContent = opt.label;
+      select.appendChild(el);
+    }
+  }
+
+  function detectScriptPrefix(text) {
+    if (/[\u3040-\u309f\u30a0-\u30ff]/.test(text)) return 'JA';
+    if (/[\uac00-\ud7af\u1100-\u11ff\u3130-\u318f]/.test(text)) return 'KO';
+    if (/[\u4e00-\u9fff]/.test(text)) return 'ZH';
+    if (/[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]/.test(text)) return 'AR';
+    if (/[\u0900-\u097f]/.test(text)) return 'HI';
+    if (/[\u0980-\u09ff]/.test(text)) return 'BN';
+    if (/[\u0e00-\u0e7f]/.test(text)) return 'TH';
+    return '';
+  }
+
+  function suggestTestCaseName(text, product) {
+    const source = (product || text || '').replace(/\s+/g, ' ').trim();
+    if (!source) return '';
+    const maxLen = 40;
+    const snippet = source.length > maxLen ? source.slice(0, maxLen).trimEnd() + '…' : source;
+    const prefix = detectScriptPrefix(text || source);
+    return prefix ? `${prefix} ${snippet}` : snippet;
+  }
+
+  function readHashText() {
+    const raw = location.hash.startsWith('#') ? location.hash.slice(1) : location.hash;
+    if (!raw) return null;
+    for (const part of raw.split('&')) {
+      const eq = part.indexOf('=');
+      if (eq === -1) continue;
+      if (part.slice(0, eq) === 'text') {
+        try {
+          return decodeURIComponent(part.slice(eq + 1));
+        } catch (_) {
+          return null;
+        }
+      }
+    }
+    return null;
+  }
+
+  function syncHash(text) {
+    const base = location.pathname + location.search;
+    if (text && text.trim()) {
+      history.replaceState(null, '', `${base}#text=${encodeURIComponent(text)}`);
+    } else if (location.hash) {
+      const raw = location.hash.slice(1);
+      if (raw === 'text' || raw.split('&').some((p) => p === 'text' || p.startsWith('text='))) {
+        history.replaceState(null, '', base);
+      }
+    }
+  }
+
+  function setStatus(message, kind) {
+    const el = $('tc-status');
+    el.textContent = message;
+    el.className = kind ? `tc-status ${kind}` : 'tc-status';
+  }
+
+  function clearCopyFeedback() {
+    $('tc-fallback').value = '';
+    $('tc-fallback').hidden = true;
+    setStatus('', '');
+  }
+
+  function hideTestCasePanel() {
+    $('tc-panel').hidden = true;
+    $('tc-name').value = '';
+    $('tc-expect').value = '';
+    clearCopyFeedback();
+  }
+
+  function updateReportLink() {
+    const ingredients = $('ing').value;
+    const product = last ? last[1] : undefined;
+    const name = $('tc-name').value.trim() || suggestTestCaseName(ingredients, product) || 'test case';
+    const expect = $('tc-expect').value;
+    const hasValidExpect = VALID_VERDICTS.has(expect);
+    const title = `${TEST_CASE_TEXT.issueTitlePrefix} ${name}`;
+
+    let jsonBlock = '';
+    if (ingredients.trim() || expect === 'unknown') {
+      const json = hasValidExpect
+        ? buildTestCase({ name, ingredients, expect })
+        : JSON.stringify({ name, ingredients, expect: '<expected_verdict>' }, null, 2);
+      jsonBlock = `\n\n${TEST_CASE_TEXT.issueBodyTestCaseHeading}\n\`\`\`json\n${json}\n\`\`\``;
+      if (!hasValidExpect) jsonBlock += `\n\n${TEST_CASE_TEXT.issueBodyExpectHint}`;
+    }
+
+    const checkerLine = last ? `\n${TEST_CASE_TEXT.issueBodyCheckerVerdict} \`${last[0].verdict}\`` : '';
+    const body = `${TEST_CASE_TEXT.issueBodyIntro}${checkerLine}${jsonBlock}`;
+    const url = new URL(ISSUE_BASE_URL);
+    url.search = new URLSearchParams({ title, body }).toString();
+    $('tc-report').href = url.toString();
+  }
+
+  async function copyText(text) {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch (_) {
+        // Fall through to execCommand fallback.
+      }
+    }
+    let ta;
+    try {
+      ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      ta.style.top = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      const ok = typeof document.execCommand === 'function' && document.execCommand('copy');
+      return Boolean(ok);
+    } catch (_) {
+      return false;
+    } finally {
+      if (ta && ta.parentNode) ta.parentNode.removeChild(ta);
+    }
+  }
 
   function show(r, product) {
     last = [r, product];
@@ -109,32 +321,132 @@
       `<p class="verdict ${r.verdict}">${TITLES[L][r.verdict]}</p>` +
       (sub ? `<p class="sub">${sub}</p>` : '') +
       `<ul class="reasons">${r.reasons.map((x) => `<li><span class="tag ${x.level}">${LEVEL[L][x.level]}</span><b>${esc(x.found)}</b>: ${esc(x.explanation[L] || x.explanation.en)}</li>`).join('')}</ul>`;
+    if (!nameDirty) $('tc-name').value = suggestTestCaseName($('ing').value, product);
+    $('tc-panel').hidden = false;
+    updateReportLink();
   }
 
   function fromText() {
     const t = $('ing').value;
-    if (t.trim()) show(oh.check(t)); else $('out').innerHTML = '';
+    syncHash(t);
+    if (t.trim()) {
+      show(oh.check(t));
+    } else {
+      $('out').innerHTML = '';
+      last = null;
+      nameDirty = false;
+      hideTestCasePanel();
+    }
   }
 
   async function fromBarcode() {
     const code = $('ean').value.replace(/\D/g, '');
     if (!code) return fromText();
     $('out').textContent = '…';
+    last = null;
+    nameDirty = false;
+    hideTestCasePanel();
     try {
       const url = `https://world.openfoodfacts.org/api/v2/product/${code}.json?fields=product_name,ingredients_text,labels_tags,additives_tags,ingredients_tags`;
       const d = await (await fetch(url)).json();
       if (d.status !== 1) { $('out').textContent = 'Product not found on Open Food Facts.'; return; }
       const p = d.product;
-      $('ing').value = p.ingredients_text || '';
-      show(oh.check(p.ingredients_text || '', { labels: p.labels_tags || [], additives: p.additives_tags || [], tags: p.ingredients_tags || [] }), p.product_name || code);
+      const text = p.ingredients_text || '';
+      $('ing').value = text;
+      syncHash(text);
+      show(oh.check(text, { labels: p.labels_tags || [], additives: p.additives_tags || [], tags: p.ingredients_tags || [] }), p.product_name || code);
     } catch (e) { $('out').textContent = 'Open Food Facts could not be reached.'; }
   }
 
-  $('ing').addEventListener('input', fromText);
+  initTestCaseUI();
+
+  $('ing').addEventListener('input', () => {
+    clearCopyFeedback();
+    fromText();
+  });
   $('go').addEventListener('click', fromBarcode);
   $('ean').addEventListener('keydown', (e) => { if (e.key === 'Enter') fromBarcode(); });
   $('lang').addEventListener('change', () => last && show(...last));
-  document.querySelectorAll('[data-x]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); $('ean').value = ''; $('ing').value = a.dataset.x; fromText(); }));
+  document.querySelectorAll('[data-x]').forEach((a) => a.addEventListener('click', (e) => {
+    e.preventDefault();
+    $('ean').value = '';
+    $('ing').value = a.dataset.x;
+    nameDirty = false;
+    $('tc-expect').value = '';
+    clearCopyFeedback();
+    fromText();
+  }));
+
+  $('tc-name').addEventListener('input', () => {
+    nameDirty = true;
+    clearCopyFeedback();
+    updateReportLink();
+  });
+  $('tc-expect').addEventListener('change', () => {
+    clearCopyFeedback();
+    updateReportLink();
+  });
+  $('tc-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    $('tc-fallback').hidden = true;
+    $('tc-fallback').value = '';
+
+    const ingredients = $('ing').value;
+    const name = $('tc-name').value;
+    const expect = $('tc-expect').value;
+
+    if (!ingredients.trim() && expect !== 'unknown') {
+      setStatus(TEST_CASE_TEXT.errEmptyIngredients, 'err');
+      $('ing').focus();
+      return;
+    }
+    if (!name.trim()) {
+      setStatus(TEST_CASE_TEXT.errEmptyName, 'err');
+      $('tc-name').focus();
+      return;
+    }
+    if (!VALID_VERDICTS.has(expect)) {
+      setStatus(TEST_CASE_TEXT.errMissingExpect, 'err');
+      $('tc-expect').focus();
+      return;
+    }
+
+    let json;
+    try {
+      json = buildTestCase({ name, ingredients, expect });
+    } catch (_) {
+      setStatus(TEST_CASE_TEXT.errBuildFailed, 'err');
+      return;
+    }
+
+    const copied = await copyText(json);
+    if (copied) {
+      setStatus(TEST_CASE_TEXT.copySuccess, 'ok');
+    } else {
+      setStatus(TEST_CASE_TEXT.errCopyFailed, 'err');
+      $('tc-fallback').value = json;
+      $('tc-fallback').hidden = false;
+      $('tc-fallback').focus();
+      $('tc-fallback').select();
+    }
+  });
+
+  window.addEventListener('hashchange', () => {
+    const shared = readHashText();
+    if (shared !== null && shared !== $('ing').value) {
+      $('ean').value = '';
+      $('ing').value = shared;
+      nameDirty = false;
+      $('tc-expect').value = '';
+      fromText();
+    }
+  });
+
+  const initialText = readHashText();
+  if (initialText !== null) {
+    $('ing').value = initialText;
+    fromText();
+  }
 })();
 </script>
 </body>

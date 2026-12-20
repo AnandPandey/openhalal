@@ -15,7 +15,7 @@ jobs:
       url: ${{ steps.d.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: mkdir _site && cp web/index.html _site/ && cp -r web/app _site/ && cp js/engine.js data/rules.json _site/
+      - run: mkdir _site && cp web/index.html web/testcase.js _site/ && cp -r web/app _site/ && cp js/engine.js data/rules.json _site/
       - uses: actions/upload-pages-artifact@v4
       - id: d
         uses: actions/deploy-pages@v4
