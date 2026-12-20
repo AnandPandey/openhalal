@@ -8003,4 +8003,32 @@
   "ingredients": "Bananenchips, Datteln, Zucker",
   "expect": "no_forbidden"
  }
+,
+ {
+  "name": "EN collagen casing of unstated origin",
+  "ingredients": "Chicken sausage, collagen casing",
+  "expect": "doubtful"
+ },
+ {
+  "name": "FR bovine collagen of unstated halal status",
+  "ingredients": "Collag\u00e8ne bovin",
+  "expect": "doubtful"
+ },
+ {
+  "name": "EN marine collagen is excepted",
+  "ingredients": "Marine collagen",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "EN pork collagen casing is haram",
+  "ingredients": "Pork collagen casing",
+  "expect": "haram",
+  "reasons": 1
+ },
+ {
+  "name": "Real product 5027615046358: pork sausage with beef collagen casing",
+  "ingredients": "Water, Pork (29%), Rusk (Wheat Flour, Salt), Pork Rind, Beef (3%), Salt, Pork Fat, Dextrose, Yeast Extract, Stabiliser (Triphosphates), Sugar, Spices (Black Pepper, Ginger, Nutmeg), Preservative (Sodium Sulphite), Spice Extracts (Coriander, Nutmeg, Pepper), Antioxidant (Sodium Ascorbate), Herb Extract (Sage). Beef Collagen Casings (Collagen, Water, Cellulose).",
+  "expect": "haram"
+ }
+
 ]

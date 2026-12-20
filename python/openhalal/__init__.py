@@ -202,6 +202,9 @@ def _tidy(reasons: list[Reason]) -> list[Reason]:
     # "pork gelatin" found as haram: drop the plain "gelatin" doubt.
     if any(r.level == "haram" and _GELATIN_WORD.search(r.found) for r in reasons):
         reasons = [r for r in reasons if not (r.level == "doubtful" and r.rule == "gelatin")]
+    # A pork collagen casing is already classified by its specific haram rule.
+    if any(r.level == "haram" and r.rule == "pork-collagen-casing" for r in reasons):
+        reasons = [r for r in reasons if not (r.level == "doubtful" and r.rule == "collagen")]
     # "porc" inside "gelatine de porc": keep only the most precise mention.
     # One substring test per reason against the joined longer findings of the same level, so a list with
     # thousands of findings is not quadratic in Python code.

@@ -122,6 +122,10 @@
       if (reasons.some((r) => r.level === 'haram' && GELATIN_WORD.test(r.found))) {
         reasons = reasons.filter((r) => !(r.level === 'doubtful' && r.rule === 'gelatin'));
       }
+      // A pork collagen casing is one precise haram finding, not a second collagen doubt.
+      if (reasons.some((r) => r.level === 'haram' && r.rule === 'pork-collagen-casing' && r.found.includes('collagen') && r.found.includes('casing'))) {
+        reasons = reasons.filter((r) => !(r.level === 'doubtful' && r.rule === 'collagen'));
+      }
       // "porc" inside "gelatine de porc": keep only the most precise mention.
       return reasons.filter((r) => !reasons.some((o) => o !== r && o.level === r.level && o.found.length > r.found.length && o.found.includes(r.found)));
     }
