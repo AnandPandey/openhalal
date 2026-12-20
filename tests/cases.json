@@ -8069,5 +8069,20 @@
   "name": "ML artificial colour is clean",
   "ingredients": "കൃത്രിമ നിറം",
   "expect": "no_forbidden"
+ },
+ {
+   "name": "EN sugar with E1517",
+   "ingredients": "sugar, E1517",
+   "expect": "doubtful"
+ },
+ {
+   "name": "EN sugar with humectant E1517",
+   "ingredients": "sugar, humectant (E1517)",
+   "expect": "doubtful"
+ },
+ {
+   "name": "EN sugar with E1505",
+   "ingredients": "sugar, E1505",
+   "expect": "no_forbidden"
  }
 ]
