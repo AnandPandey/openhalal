@@ -147,6 +147,16 @@
       }
     },
     {
+      "id": "pork-ml",
+      "level": "haram",
+      "pattern": "(?<![ഀ-ൿ])(?:പന്നി(?:യിറച്ചി|മാംസം)?|പന്നിക്കൊഴുപ്പ്)(?![ഀ-ൿ])",
+      "explanation": {
+        "en": "Pork meat or fat.",
+        "fr": "Viande ou graisse de porc.",
+        "ml": "പന്നിയിറച്ചിയോ പന്നിക്കൊഴുപ്പോ."
+      }
+    },
+    {
       "id": "pork-gelatin-ps",
       "level": "haram",
       "pattern": "جیلاتین (?:د )?خو[ګکگك]|(?:د )?خو[ګکگك] (?:د )?جیلاتین",
@@ -378,6 +388,16 @@
       }
     },
     {
+      "id": "alcoholic-drink-ml",
+      "level": "haram",
+      "pattern": "(?<![ഀ-ൿ])(?:മദ്യം|വൈൻ|ബിയർ|റം|വിസ്കി|ബ്രാണ്ടി|കള്ള്)(?![ഀ-ൿ])",
+      "explanation": {
+        "en": "Contains an alcoholic drink used as an ingredient: forbidden by consensus.",
+        "fr": "Contient une boisson alcoolisée utilisée comme ingrédient : interdit par consensus.",
+        "ml": "മദ്യപാനീയങ്ങൾ ചേരുവയായി അടങ്ങിയിരിക്കുന്നു."
+      }
+    },
+    {
       "id": "alcoholic-drink-so",
       "level": "haram",
       "pattern": "(?<!soo )(?<!ku )(?<!gu )\\bbiir(?:ka|ar[a-z]*)?\\b",
@@ -427,6 +447,16 @@
         "fr": "Contient de l’alcool (éthanol) d’origine non précisée. L’alcool de vin ou de datte est interdit ; pour un autre éthanol en petite quantité non enivrante (comme dans les arômes), les avis divergent (école hanafite, MUI, MUIS l’autorisent). Vérifiez l’origine.",
         "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Aalkolada laga sameeyay khamri ama timir waa xaaraan; ethanol kale oo yar oo aan sakhraamin (sida dhadhanka), culimadu way kala duwan yihiin (madh-habka Hanafi, MUI, MUIS way oggol yihiin). Hubi isha.",
         "ps": "الکول."
+      }
+    },
+    {
+      "id": "alcohol-ml",
+      "level": "doubtful",
+      "pattern": "(?<![ഀ-ൿ])(?:ആൽക്കഹോൾ|എഥനോൾ)(?![ഀ-ൿ])",
+      "explanation": {
+        "en": "Contains alcohol (ethanol) of unstated origin. Check the source.",
+        "fr": "Contient de l’alcool (éthanol) d’origine non précisée. Vérifiez l’origine.",
+        "ml": "ഉറവിടം വ്യക്തമാക്കാത്ത ആൽക്കഹോൾ (എഥനോൾ) അടങ്ങിയിരിക്കുന്നു. ഉറവിടം പരിശോധിക്കുക."
       }
     },
     {
@@ -485,7 +515,7 @@
     {
       "id": "gelatin",
       "level": "doubtful",
-      "pattern": "gelatine[a-z]*|\\b(?:gelatin[ae]?|grenetina)\\b|\\b(?:jelatin[a-z]*|j[ae]latiin|zelatyn[a-z]*|liivate[a-z]*|liivatte[a-z]*|(?:e|ins(?: no\\.?)?)[ .\\-–]{0,2}441|gelling agents?\\s?:?\\s?441)\\b|(?<![a-zа-яё])е[ .\\-–]{0,2}441\\b|(?:(?<=\\()|(?<=, )|(?<=,))441(?=\\s*[,)])|جيلاتين|ژلاتین|ژلاتين|(?<![а-яё])желатин[а-яё]*|(?<![α-ω])ζελατιν[α-ω]*|ゼラチン|젤라틴|جیلاتین|\\bj[ae]laa?tiin(?:ka|ku)?\\b|(?<![a-z])[a-z]*(?<!kala)(?<!kalan)liivat+e[a-z]*|জেলাটিন|जिलेट[िी]न",
+      "pattern": "gelatine[a-z]*|\\b(?:gelatin[ae]?|grenetina)\\b|\\b(?:jelatin[a-z]*|j[ae]latiin|zelatyn[a-z]*|liivate[a-z]*|liivatte[a-z]*|(?:e|ins(?: no\\.?)?)[ .\\-–]{0,2}441|gelling agents?\\s?:?\\s?441)\\b|(?<![a-zа-яё])е[ .\\-–]{0,2}441\\b|(?:(?<=\\()|(?<=, )|(?<=,))441(?=\\s*[,)])|جيلاتين|ژلاتین|ژلاتين|(?<![а-яё])желатин[а-яё]*|(?<![α-ω])ζελατιν[α-ω]*|ゼラチン|젤라틴|جیلاتین|\\bj[ae]laa?tiin(?:ka|ku)?\\b|(?<![a-z])[a-z]*(?<!kala)(?<!kalan)liivat+e[a-z]*|জেলাটিন|जिलेट[िी]न|ജെലാറ്റി(?:ൻ|ന്‍|ന്)",
       "explanation": {
         "en": "Gelatin of unstated origin: often pork in Europe, unless it says halal beef or fish.",
         "fr": "Gélatine d’origine non précisée : souvent de porc en Europe, sauf mention bœuf halal ou poisson.",

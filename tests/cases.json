@@ -8029,6 +8029,45 @@
   "name": "Real product 5027615046358: pork sausage with beef collagen casing",
   "ingredients": "Water, Pork (29%), Rusk (Wheat Flour, Salt), Pork Rind, Beef (3%), Salt, Pork Fat, Dextrose, Yeast Extract, Stabiliser (Triphosphates), Sugar, Spices (Black Pepper, Ginger, Nutmeg), Preservative (Sodium Sulphite), Spice Extracts (Coriander, Nutmeg, Pepper), Antioxidant (Sodium Ascorbate), Herb Extract (Sage). Beef Collagen Casings (Collagen, Water, Cellulose).",
   "expect": "haram"
+ },
+ {
+  "name": "ML pork meat",
+  "ingredients": "പന്നിയിറച്ചി",
+  "expect": "haram"
+ },
+ {
+  "name": "ML pork fat",
+  "ingredients": "പന്നിക്കൊഴുപ്പ്",
+  "expect": "haram"
+ },
+ {
+  "name": "ML gelatin",
+  "ingredients": "ജെലാറ്റിൻ",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ML gelatin older chillu form",
+  "ingredients": "ജെലാറ്റിന്‍",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ML alcoholic drink",
+  "ingredients": "മദ്യം",
+  "expect": "haram"
+ },
+ {
+  "name": "ML rum",
+  "ingredients": "റം",
+  "expect": "haram"
+ },
+ {
+  "name": "ML ethanol",
+  "ingredients": "എഥനോൾ",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ML artificial colour is clean",
+  "ingredients": "കൃത്രിമ നിറം",
+  "expect": "no_forbidden"
  }
-
 ]
