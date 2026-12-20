@@ -169,7 +169,7 @@
     {
       "id": "pork-hi",
       "level": "haram",
-      "pattern": "सूअर का मांस|सुअर का मांस|सूअर की चरबी|सुअर की चरबी|सूअर की चर्बी|सुअर की चर्बी|पोर्क|(?:सूअर|सुअर)(?! का जिलेटिन| की जिलेटिन| जिलेटिन| का जिलेटीन| जिलेटीन)",
+      "pattern": "सूअर का मांस|सुअर का मांस|सूअर की चरबी|सुअर की चरबी|सूअर की चर्बी|सुअर की चर्बी|पोर्क|(?:सूअर|सुअर)(?! का जिलेटिन| की जिलेटिन| जिलेटिन| का जिलेटीन| जिलेटीन)|(?<![\\u0900-\\u0963\\u0971-\\u097F])(?:बेकन|लार्ड|हैम)(?![\\u0900-\\u0963\\u0971-\\u097F])",
       "explanation": {
         "en": "Pork meat or fat.",
         "fr": "Viande ou graisse de porc.",
@@ -390,7 +390,7 @@
     {
       "id": "alcoholic-drink-hi",
       "level": "haram",
-      "pattern": "शराब|मदिरा",
+      "pattern": "शराब|मदिरा|(?<![\\u0900-\\u0963\\u0971-\\u097F])(?:वाइन|रम|बीयर|बियर)(?![\\u0900-\\u0963\\u0971-\\u097F])",
       "explanation": {
         "en": "Contains an alcoholic drink (wine, beer, spirits…) used as an ingredient: forbidden by consensus.",
         "fr": "Contient une boisson alcoolisée (vin, bière, alcool fort…) utilisée comme ingrédient : interdit par consensus.",
@@ -881,6 +881,11 @@
       "id": "wine-vinegar-de-nl",
       "pattern": "\\b(?![a-z]*schwein)[a-z]*wein[- ]essig\\b|\\b(?![a-z]*zwijn)[a-z]*wijn[- ]azijn\\b|\\b[a-z]*viini[- ]etikk[a-z]*|\\bessig \\((?:rot|weiss)?wein\\)|\\bazijn \\((?:rode |witte )?wijn\\)",
       "why": "Wine vinegar written with a hyphen or a space (\"Rotwein-Essig\", \"wijn-azijn\") is vinegar, not wine."
+    },
+    {
+      "id": "wine-vinegar-hi",
+      "pattern": "(?<![\\u0900-\\u0963\\u0971-\\u097F])(?:रेड |व्हाइट )?वाइन[- ](?:सिरका|विनेगर)(?![\\u0900-\\u0963\\u0971-\\u097F])",
+      "why": "Hindi wine vinegar (वाइन सिरका, वाइन विनेगर) is vinegar, not wine."
     },
     {
       "id": "vinegar-ps",

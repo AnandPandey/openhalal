@@ -7199,6 +7199,162 @@
  "expect": "haram"
 },
 {
+ "name": "HI bacon",
+ "ingredients": "आटा, बेकन, नमक",
+ "found": [
+  "बेकन"
+ ],
+ "rules": [
+  "pork-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI lard",
+ "ingredients": "मैदा, लार्ड, नमक",
+ "found": [
+  "लार्ड"
+ ],
+ "rules": [
+  "pork-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI ham",
+ "ingredients": "हैम, ब्रेड",
+ "found": [
+  "हैम"
+ ],
+ "rules": [
+  "pork-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI ham does not fire inside hamburger",
+ "ingredients": "हैमबर्गर, नमक",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI wine",
+ "ingredients": "अंगूर, वाइन, चीनी",
+ "found": [
+  "वाइन"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI rum",
+ "ingredients": "चीनी, रम, किशमिश",
+ "found": [
+  "रम"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI beer",
+ "ingredients": "बीयर, नमक",
+ "found": [
+  "बीयर"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI beer (biyar spelling)",
+ "ingredients": "बियर, नमक",
+ "found": [
+  "बियर"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI garam masala is not rum",
+ "ingredients": "गरम मसाला, नमक",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI naram is not rum",
+ "ingredients": "नरम आटा, चीनी",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI ramzan is not rum",
+ "ingredients": "रमज़ान खजूर",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI wine vinegar is vinegar",
+ "ingredients": "वाइन सिरका, पानी",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI wine and vinegar listed separately",
+ "ingredients": "वाइन, सिरका",
+ "found": [
+  "वाइन"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI rum before a danda",
+ "ingredients": "चीनी, रम।",
+ "found": [
+  "रम"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI wine before a danda",
+ "ingredients": "चीनी, वाइन।",
+ "found": [
+  "वाइन"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI bacon before a danda",
+ "ingredients": "नमक, बेकन।",
+ "found": [
+  "बेकन"
+ ],
+ "rules": [
+  "pork-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI garam masala before a danda is not rum",
+ "ingredients": "नमक, गरम मसाला।",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI wine vinegar before a danda is vinegar",
+ "ingredients": "पानी, वाइन सिरका।",
+ "expect": "no_forbidden"
+},
+{
  "name": "HI ethanol of unstated origin",
  "ingredients": "पानी, अल्कोहल, स्वाद",
  "found": [
