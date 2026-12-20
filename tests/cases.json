@@ -8179,5 +8179,16 @@
    "name": "EN sugar with E1505",
    "ingredients": "sugar, E1505",
    "expect": "no_forbidden"
- }
+ },
+ {"name": "EL wine sauce (genitive)", "ingredients": "σάλτσα κρασιού", "found": ["κρασιου"], "expect": "haram"},
+ {"name": "EL alcoholic drinks", "ingredients": "οινοπνευματώδη ποτά", "expect": "haram"},
+ {"name": "EL ethanol", "ingredients": "αιθανόλη", "found": ["αιθανολη"], "expect": "doubtful"},
+ {"name": "EL οινόπνευμα is ethanol, not wine", "ingredients": "οινόπνευμα", "found": ["οινοπνευμα"], "expect": "doubtful"},
+ {"name": "EL wine vinegar is not wine", "ingredients": "ξίδι κρασιού", "expect": "no_forbidden"},
+ {"name": "EL wine vinegar (οίνου)", "ingredients": "ξύδι οίνου", "expect": "no_forbidden"},
+ {"name": "EL turkey ham", "ingredients": "ζαμπόν γαλοπούλα", "expect": "doubtful"},
+ {"name": "EL turkey ham (genitive)", "ingredients": "ζαμπόν γαλοπούλας", "expect": "doubtful"},
+ {"name": "EL turkey bacon", "ingredients": "μπέικον γαλοπούλας", "expect": "doubtful"},
+ {"name": "EL turkey ham, animal first", "ingredients": "γαλοπούλα ζαμπόν", "expect": "doubtful"},
+ {"name": "EL plain ham stays haram", "ingredients": "ζαμπόν", "expect": "haram"}
 ]
