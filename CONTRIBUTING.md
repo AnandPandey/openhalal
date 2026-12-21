@@ -33,9 +33,10 @@ Use plain alternatives as in `pork-ar` (`خنزير|بيكون|جامبون|خن
 ```bash
 cd python && pip install pytest && python -m pytest tests     # Python
 cd js && npm test                                             # JavaScript
+cd kotlin && ./gradlew test                                   # Kotlin / Java
 ```
 
-Both implementations must pass the same cases.
+Every implementation must pass the same cases.
 
 Validate changes to the shared rule structure and regular expressions from the repository root:
 
