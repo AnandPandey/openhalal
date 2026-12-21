@@ -8211,5 +8211,10 @@
  {"name": "EL turkey ham (genitive)", "ingredients": "ζαμπόν γαλοπούλας", "expect": "doubtful"},
  {"name": "EL turkey bacon", "ingredients": "μπέικον γαλοπούλας", "expect": "doubtful"},
  {"name": "EL turkey ham, animal first", "ingredients": "γαλοπούλα ζαμπόν", "expect": "doubtful"},
- {"name": "EL plain ham stays haram", "ingredients": "ζαμπόν", "expect": "haram"}
+ {"name": "EL plain ham stays haram", "ingredients": "ζαμπόν", "expect": "haram"},
+ {"name": "CS real product 20000233: lecitiny (obsahují sóju)", "ingredients": "Kakaová hmota, cukr, kakaové máslo, emulgátor: lecitiny (obsahují sóju).", "expect": "no_forbidden"},
+ {"name": "CS rye sourdough", "ingredients": "žitná mouka, voda, žitný kvas, sůl", "expect": "no_forbidden"},
+ {"name": "CS dried wheat sourdough", "ingredients": "pšeničná mouka, sušený pšeničný kvas, sůl", "expect": "no_forbidden"},
+ {"name": "CS chlebovy kvas stays doubtful", "ingredients": "chlebovy kvas", "expect": "doubtful"},
+ {"name": "KR soju stays haram", "ingredients": "soju, sugar", "expect": "haram"}
 ]
