@@ -30,3 +30,12 @@ jobs:
         with:
           node-version: 22
       - run: cd js && npm test
+  dart:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: stable
+      - run: python3 scripts/sync.py
+      - run: cd dart && dart pub get && dart analyze --fatal-warnings && dart test

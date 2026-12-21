@@ -39,13 +39,14 @@ OpenHalal is the opposite:
 | `unknown` | No ingredient list. |
 
 - **Multilingual.** English, French, German, Dutch, Turkish, Spanish, Italian, Arabic, Somali and Bengali. Wine vinegar, alcohol-free, sugar alcohols, cocoa butter, fish gelatin and porcini mushrooms are handled as the false alarms they are.
-- **Same answer everywhere.** Python and JavaScript read the same rules and pass the same [test cases](tests/cases.json).
+- **Same answer everywhere.** Python, JavaScript and Dart read the same rules and pass the same [test cases](tests/cases.json).
 
 ## Install
 
 ```bash
 pip install openhalal        # Python 3.10+
 npm install openhalal        # Node 18+ and browsers
+dart pub add openhalal       # Dart 3+ and Flutter
 ```
 
 ## Use
@@ -69,6 +70,17 @@ const { check } = require('openhalal');
 check('water, red wine vinegar, sugar').verdict;   // 'no_forbidden'
 check('chicken breast, salt', { labels: ['en:halal'] }).verdict;   // 'halal_certified'
 ```
+
+**Dart / Flutter**
+
+```dart
+import 'package:openhalal/openhalal.dart';
+
+check('water, red wine vinegar, sugar').verdict;   // 'no_forbidden'
+check('chicken breast, salt', labels: ['en:halal']).verdict;   // 'halal_certified'
+```
+
+Flutter apps load the shared `rules.json` as an asset (`OpenHalal.useRulesJson(...)`) so the engine does not need `dart:io`. See [`dart/README.md`](dart/README.md).
 
 **Check a real product by barcode**
 
