@@ -8211,5 +8211,11 @@
  {"name": "EL turkey ham (genitive)", "ingredients": "ζαμπόν γαλοπούλας", "expect": "doubtful"},
  {"name": "EL turkey bacon", "ingredients": "μπέικον γαλοπούλας", "expect": "doubtful"},
  {"name": "EL turkey ham, animal first", "ingredients": "γαλοπούλα ζαμπόν", "expect": "doubtful"},
- {"name": "EL plain ham stays haram", "ingredients": "ζαμπόν", "expect": "haram"}
+ {"name": "EL plain ham stays haram", "ingredients": "ζαμπόν", "expect": "haram"},
+ {"name": "EN triacetin (E1518 name) is doubtful (issue #147)", "ingredients": "triacetin, water", "found": ["triacetin"], "rules": ["animal-origin-additive"], "expect": "doubtful"},
+ {"name": "EN diacetin (E1518 name) is doubtful (issue #147)", "ingredients": "diacetin, water", "found": ["diacetin"], "rules": ["animal-origin-additive"], "expect": "doubtful"},
+ {"name": "EN monoacetin (E1518 name) is doubtful (issue #147)", "ingredients": "monoacetin, water", "found": ["monoacetin"], "rules": ["animal-origin-additive"], "expect": "doubtful"},
+ {"name": "EN glyceryl triacetate (E1518 name) is doubtful (issue #147)", "ingredients": "glyceryl triacetate, water", "found": ["glyceryl triacetate"], "rules": ["animal-origin-additive"], "expect": "doubtful"},
+ {"name": "EN glyceryl diacetate (E1518 name) is doubtful (issue #147)", "ingredients": "glyceryl diacetate, water", "found": ["glyceryl diacetate"], "rules": ["animal-origin-additive"], "expect": "doubtful"},
+ {"name": "EN E1518 stays doubtful, names match code (issue #147)", "ingredients": "E1518, water", "found": ["e1518"], "expect": "doubtful"}
 ]
