@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Dart / Flutter package in `dart/`: the same `rules.json` pipeline as the JavaScript engine, with `tests/cases.json` run by `dart test`. Flutter apps can load the rules from a JSON string or map, without `dart:io`.
+
 ## 0.4.3
 
 - The README shows how to check a product by its Open Food Facts barcode in Python and JavaScript, thanks to @suprio-dev (#139).

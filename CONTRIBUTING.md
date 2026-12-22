@@ -33,9 +33,10 @@ Use plain alternatives as in `pork-ar` (`خنزير|بيكون|جامبون|خن
 ```bash
 cd python && pip install pytest && python -m pytest tests     # Python
 cd js && npm test                                             # JavaScript
+cd dart && dart pub get && dart test                          # Dart
 ```
 
-Both implementations must pass the same cases.
+Every implementation must pass the same cases.
 
 Validate changes to the shared rule structure and regular expressions from the repository root:
 
@@ -60,7 +61,7 @@ the same check with Python 3.13 and Node.js 22.
 
 ## Code changes
 
-- Python lives in `python/openhalal/`, JavaScript in `js/engine.js`. Keep them in step: a change to one needs the same change to the other.
+- Python lives in `python/openhalal/`, JavaScript in `js/engine.js`, Dart in `dart/`. Keep them in step: a change to one needs the same change to the others.
 - No runtime dependencies, no network calls in the engine.
 - Keep `rules.json` the single source of truth. `npm test` copies it into the JS package; CI copies it into the web demo.
 
@@ -69,7 +70,7 @@ the same check with Python 3.13 and Node.js 22.
 You may use AI coding assistants, with three conditions:
 
 1. **You understand and stand behind every line.** You can explain in the pull request why each word or pattern is right, and you checked it against a real label, a dictionary or a certifier, not only against the assistant's answer.
-2. **You ran the tests yourself** (`python -m pytest`, `npm test`) and say so in the pull request.
+2. **You ran the tests yourself** (`python -m pytest`, `npm test`, `dart test`) and say so in the pull request.
 3. **No bulk or automated pull requests.** One person, one claimed issue, one focused pull request at a time. Pull requests opened in bulk by a bot or an agent without a human claiming the issue first are closed.
 
 Language knowledge matters more than tooling here: a wrong "no forbidden ingredient" misleads people about what they eat.
