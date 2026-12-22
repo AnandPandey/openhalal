@@ -8217,5 +8217,10 @@
  {"name": "EN monoacetin (E1518 name) is doubtful (issue #147)", "ingredients": "monoacetin, water", "found": ["monoacetin"], "rules": ["animal-origin-additive"], "expect": "doubtful"},
  {"name": "EN glyceryl triacetate (E1518 name) is doubtful (issue #147)", "ingredients": "glyceryl triacetate, water", "found": ["glyceryl triacetate"], "rules": ["animal-origin-additive"], "expect": "doubtful"},
  {"name": "EN glyceryl diacetate (E1518 name) is doubtful (issue #147)", "ingredients": "glyceryl diacetate, water", "found": ["glyceryl diacetate"], "rules": ["animal-origin-additive"], "expect": "doubtful"},
- {"name": "EN E1518 stays doubtful, names match code (issue #147)", "ingredients": "E1518, water", "found": ["e1518"], "expect": "doubtful"}
+ {"name": "EN E1518 stays doubtful, names match code (issue #147)", "ingredients": "E1518, water", "found": ["e1518"], "expect": "doubtful"},
+ {"name": "CS real product 20000233: lecitiny (obsahují sóju)", "ingredients": "Kakaová hmota, cukr, kakaové máslo, emulgátor: lecitiny (obsahují sóju).", "expect": "no_forbidden"},
+ {"name": "CS rye sourdough", "ingredients": "žitná mouka, voda, žitný kvas, sůl", "expect": "no_forbidden"},
+ {"name": "CS dried wheat sourdough", "ingredients": "pšeničná mouka, sušený pšeničný kvas, sůl", "expect": "no_forbidden"},
+ {"name": "CS chlebovy kvas stays doubtful", "ingredients": "chlebovy kvas", "expect": "doubtful"},
+ {"name": "KR soju stays haram", "ingredients": "soju, sugar", "expect": "haram"}
 ]

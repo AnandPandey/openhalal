@@ -1140,6 +1140,16 @@
       "id": "yeast",
       "pattern": "\\blevures? de biere\\b|\\blievito di birra\\b|\\bbrewer'?s yeast\\b|\\bbeer yeast\\b|\\bbierhefe\\b|\\bbiergist\\b|\\blevadura de cerveza\\b|\\bbira mayasi\\b|\\blevadura de cerveja\\b|啤酒酵母|啤酒花(?=$|[、,;:()\\[\\]\\s。/.]|提取|萃取|浸膏|颗粒|顆粒|粉|精油|油|苦|酸|素|制品|製品)|ビール酵母|맥주 ?효모|خميرة\\s+(?:ال)?بير[ةه]",
       "why": "Brewer's yeast (in Italian and Spanish, plain baker's yeast) contains no alcohol."
+    },
+    {
+      "id": "czech-soju-soy",
+      "pattern": "obsah\\w*\\s+soju\\b|\\ba\\s+soju\\b",
+      "why": "Czech 'soju' is the accusative of 'sója' (soy, a plant ingredient), not Korean soju. In a Czech label it follows 'obsahuji/obsahovat/obsahuje' (contains) or the conjunction 'a' (and), as in 'lecitiny (obsahuji soju)' or 'a soju'. A bare 'soju' is Korean and stays haram."
+    },
+    {
+      "id": "czech-kvas-sourdough",
+      "pattern": "(?:zitn|psenicn|susen|stabilizov|tekut)[a-z]*\\s+kvas\\b",
+      "why": "Czech 'kvas' after 'zitny' (rye), 'psenicny' (wheat), 'suseny' (dried), 'stabilizovany' or 'tekuty' (liquid) is a sourdough starter, not kvass the drink: 'zitny kvas', 'psenicny kvas', 'suseny psenicny kvas'. The drink 'chlebovy kvas' (chlebovy is not listed) and the Russian 'квас' are not matched and stay doubtful."
     }
   ],
   "flavourings": [
