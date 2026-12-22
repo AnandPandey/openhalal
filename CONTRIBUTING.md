@@ -34,6 +34,7 @@ Use plain alternatives as in `pork-ar` (`خنزير|بيكون|جامبون|خن
 cd python && pip install pytest && python -m pytest tests     # Python
 cd js && npm test                                             # JavaScript
 cd dart && dart pub get && dart test                          # Dart
+cd kotlin && ./gradlew test                                   # Kotlin / Java
 ```
 
 Every implementation must pass the same cases.

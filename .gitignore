@@ -15,3 +15,7 @@ js/README.md
 dart/.dart_tool/
 dart/rules.json
 dart/pubspec.lock
+kotlin/.gradle/
+kotlin/build/
+kotlin/.kotlin/
+
