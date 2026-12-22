@@ -9,18 +9,18 @@ A product is only ever called halal when it carries a halal certification label.
 
 ## Install
 
-```bash
-dart pub add openhalal
+The package is not on pub.dev yet. Until then, add it from GitHub:
+
+```yaml
+dependencies:
+  openhalal:
+    git:
+      url: https://github.com/sTUNTOW/openhalal.git
+      path: dart
 ```
 
-Flutter:
-
-```bash
-flutter pub add openhalal
-```
-
-Copy [`data/rules.json`](../data/rules.json) into your app assets (the published
-package also ships `rules.json` at its root after `python scripts/sync.py`).
+Copy [`data/rules.json`](../data/rules.json) into your app assets (`python scripts/sync.py`
+also writes a copy to `dart/rules.json`).
 
 ## Dart
 

@@ -39,14 +39,13 @@ OpenHalal is the opposite:
 | `unknown` | No ingredient list. |
 
 - **Multilingual.** English, French, German, Dutch, Turkish, Spanish, Italian, Arabic, Somali and Bengali. Wine vinegar, alcohol-free, sugar alcohols, cocoa butter, fish gelatin and porcini mushrooms are handled as the false alarms they are.
-- **Same answer everywhere.** Python, JavaScript and Dart read the same rules and pass the same [test cases](tests/cases.json).
+- **Same answer everywhere.** Python, JavaScript, [Dart](dart/README.md) and [Kotlin](kotlin/README.md) read the same rules and pass the same [test cases](tests/cases.json).
 
 ## Install
 
 ```bash
 pip install openhalal        # Python 3.10+
 npm install openhalal        # Node 18+ and browsers
-dart pub add openhalal       # Dart 3+ and Flutter
 ```
 
 ## Use
@@ -243,6 +242,15 @@ Thank you to everyone who improved OpenHalal:
 - [@garima72](https://github.com/garima72): German fruit brandies such as *Marillenbrand* (#134)
 - [@suprio-dev](https://github.com/suprio-dev): Python and JavaScript Open Food Facts barcode examples in the README (#139)
 - [@Harini-S-19](https://github.com/Harini-S-19): German *ganzen* (whole) is not Dutch geese (#141)
+- [@agrheanna-cmd](https://github.com/agrheanna-cmd): Malayalam: pork, alcohol and gelatin (#140)
+- [@Ashwandhika-R](https://github.com/Ashwandhika-R): collagen of unstated origin is doubtful, fish collagen stays clean (#143)
+- [@Anushri488](https://github.com/Anushri488): Hindi: more pork and alcohol words, and *free of* negations (#145, #150)
+- [@AnandPandey](https://github.com/AnandPandey): E1517 is doubtful like E1518 (#151)
+- [@hemant2186](https://github.com/hemant2186): shareable links and one-click test cases in the web demo (#149)
+- [@Susheyyy](https://github.com/Susheyyy): independent findings are no longer merged (#152)
+- [@mdabydeen](https://github.com/mdabydeen): Czech *sóju* and *kvas* false alarms, and the names of E1518 (#153, #156)
+- [@nikithabharath11-collab](https://github.com/nikithabharath11-collab): the Kotlin / Java and Dart / Flutter ports (#154, #155)
+- [@cxi09l](https://github.com/cxi09l): the web demo in French and Arabic (#157)
 
 Your name goes here with your first merged pull request.
 

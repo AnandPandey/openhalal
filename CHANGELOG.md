@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Kotlin / Java port in `kotlin/` for JVM and Android apps, thanks to @nikithabharath11-collab (#154). Same verdicts and findings as the JavaScript engine on 4,766 extra probes.
+- The web demo is available in French and Arabic (right to left), thanks to @cxi09l (#157).
+- Czech *obsahuje sóju* and *mléko a sóju* (soy) are not Korean soju, and *žitný kvas* (sourdough) is not kvass; *in a soju glaze* stays haram (issue #81), thanks to @mdabydeen (#153).
+- *Triacetin*, *diacetin*, *monoacetin* and *glyceryl triacetate* are doubtful like the code E1518 (issue #147), thanks to @mdabydeen (#156).
 - Dart / Flutter package in `dart/`: the same `rules.json` pipeline as the JavaScript engine, with `tests/cases.json` run by `dart test`. Flutter apps can load the rules from a JSON string or map, without `dart:io`.
 
 ## 0.4.3
