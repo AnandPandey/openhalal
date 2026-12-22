@@ -8222,5 +8222,8 @@
  {"name": "CS rye sourdough", "ingredients": "žitná mouka, voda, žitný kvas, sůl", "expect": "no_forbidden"},
  {"name": "CS dried wheat sourdough", "ingredients": "pšeničná mouka, sušený pšeničný kvas, sůl", "expect": "no_forbidden"},
  {"name": "CS chlebovy kvas stays doubtful", "ingredients": "chlebovy kvas", "expect": "doubtful"},
- {"name": "KR soju stays haram", "ingredients": "soju, sugar", "expect": "haram"}
+ {"name": "KR soju stays haram", "ingredients": "soju, sugar", "expect": "haram"},
+ {"name": "EN in a soju glaze is not Czech 'and soy'", "ingredients": "chicken in a soju glaze, salt", "expect": "haram"},
+ {"name": "EN a soju and pepper reduction stays haram", "ingredients": "Glazed with a soju and pepper reduction", "expect": "haram"},
+ {"name": "CS může obsahovat ořechy a sóju stays clean", "ingredients": "Cukr, kakaové máslo. Může obsahovat ořechy a sóju.", "expect": "no_forbidden"}
 ]

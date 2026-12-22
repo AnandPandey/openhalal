@@ -1143,8 +1143,8 @@
     },
     {
       "id": "czech-soju-soy",
-      "pattern": "obsah\\w*\\s+soju\\b|\\ba\\s+soju\\b",
-      "why": "Czech 'soju' is the accusative of 'sója' (soy, a plant ingredient), not Korean soju. In a Czech label it follows 'obsahuji/obsahovat/obsahuje' (contains) or the conjunction 'a' (and), as in 'lecitiny (obsahuji soju)' or 'a soju'. A bare 'soju' is Korean and stays haram."
+      "pattern": "obsah\\w*\\s+soju\\b|\\b(?:mle?ko|mlieko|orechy|arasidy|mandle|vejce|vajcia|lepek|lepok|psenici|psenicu|zito|jecmen|oves|celer|zeler|sezam|horcici|horcicu|laktozu|lupinu|ryby)\\s+a\\s+soju\\b",
+      "why": "Czech 'soju' is the accusative of 'sója' (soy, a plant ingredient), not Korean soju. In a Czech label it follows 'obsahuji/obsahovat/obsahuje' (contains) or another allergen and the conjunction 'a' (and), as in 'lecitiny (obsahuji soju)' or 'mleko a soju'. A lone 'a soju' is not enough: 'in a soju glaze' is English and stays haram. A bare 'soju' is Korean and stays haram."
     },
     {
       "id": "czech-kvas-sourdough",
