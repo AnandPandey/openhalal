@@ -21,7 +21,9 @@
   button { font:inherit; font-weight:600; padding:12px 18px; border:1px solid var(--ink); border-radius:6px; background:var(--ink); color:#fff; cursor:pointer; }
   button.ghost { background:transparent; color:var(--ink); }
   .examples { font-size:14px; color:var(--muted); margin:8px 0 26px; }
-  .examples a { color:var(--ink); margin-right:12px; }
+  .examples label { display:inline; margin-inline-end:6px; }
+  .brand { white-space:nowrap; }
+  .examples a { display:inline-block; color:var(--ink); margin-inline-end:12px; }
   #out { border-top:1px solid var(--line); padding-top:22px; min-height:60px; }
   .verdict { font-size:22px; font-weight:700; margin:0 0 4px; }
   .haram { color:var(--haram); } .doubtful { color:var(--doubt); } .no_forbidden { color:var(--ok); } .halal_certified { color:var(--cert); } .unknown { color:var(--muted); }
@@ -29,7 +31,7 @@
   ul.reasons { list-style:none; padding:0; margin:0; }
   ul.reasons li { padding:10px 0; border-bottom:1px solid var(--line); }
   ul.reasons b { font-weight:600; }
-  .tag { display:inline-block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; margin-right:8px; }
+  .tag { display:inline-block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; margin-inline-end:8px; }
   .product { font-weight:600; margin:0 0 10px; }
   footer { margin-top:40px; font-size:14px; color:var(--muted); }
   footer a { color:var(--ink); }
@@ -38,7 +40,7 @@
   .top a.btn { font-size:14px; font-weight:600; color:var(--ink); border:1px solid var(--ink); border-radius:6px; padding:6px 12px; text-decoration:none; white-space:nowrap; }
   .help { margin-top:34px; padding:18px 20px; border:1px solid var(--line); border-radius:6px; background:var(--card); }
   .help h2 { font-size:18px; margin:0 0 8px; }
-  .help ul { margin:0; padding-left:20px; }
+  .help ul { margin:0; padding-inline-start:20px; }
   .help li { margin:4px 0; }
   .help a { color:var(--ink); }
   .tc-panel { margin-top:22px; padding:18px 20px; border:1px solid var(--line); border-radius:6px; background:var(--card); }
@@ -57,24 +59,25 @@
 </head>
 <body>
 <main>
-  <div class="top"><h1>OpenHalal</h1><a class="btn" href="#contribute">Contribute</a></div>
-  <p class="lead">Paste an ingredient list, in English, French, German, Dutch, Turkish, Spanish, Italian, Arabic or Somali. It finds pork, alcohol and doubtful additives, and tells you why. It never says “halal” unless the product is certified.</p>
+  <div class="top"><h1>OpenHalal</h1><a data-ui="contribute" class="btn" href="#contribute">Contribute</a></div>
+  <p data-ui="lead" class="lead">Paste an ingredient list, in English, French, German, Dutch, Turkish, Spanish, Italian, Arabic or Somali. It finds pork, alcohol and doubtful additives, and tells you why. It never says “halal” unless the product is certified.</p>
 
-  <label for="ing">Ingredient list</label>
-  <textarea id="ing" placeholder="sugar, glucose syrup, gelatin, citric acid, flavouring"></textarea>
-  <div class="examples">Try:
-    <a href="#" data-x="Sucre, sirop de glucose, gélatine de porc, arôme naturel de rhum">French sweets</a>
-    <a href="#" data-x="Zucker, Glukosesirup, Schweinegelatine, Säuerungsmittel">German gummies</a>
-    <a href="#" data-x="water, red wine vinegar, sugar, salt">Wine vinegar</a>
-    <a href="#" data-x="دهن خنزير، ملح">Arabic</a>
+  <label data-ui="ingredients" for="ing">Ingredient list</label>
+  <textarea dir="auto" data-ui-placeholder="ingredientPlaceholder" id="ing" placeholder="sugar, glucose syrup, gelatin, citric acid, flavouring"></textarea>
+  <div class="examples"><span data-ui="try">Try:</span>
+    <a data-ui="frenchSweets" href="#" data-x="Sucre, sirop de glucose, gélatine de porc, arôme naturel de rhum">French sweets</a>
+    <a data-ui="germanGummies" href="#" data-x="Zucker, Glukosesirup, Schweinegelatine, Säuerungsmittel">German gummies</a>
+    <a data-ui="wineVinegar" href="#" data-x="water, red wine vinegar, sugar, salt">Wine vinegar</a>
+    <a data-ui="arabicExample" href="#" data-x="دهن خنزير، ملح">Arabic</a>
   </div>
 
-  <label for="ean">Or a barcode (Open Food Facts)</label>
+  <label for="ean"><span data-ui="barcode">Or a barcode</span> <bdi class="brand">(Open Food Facts)</bdi></label>
   <div class="row">
-    <input id="ean" inputmode="numeric" placeholder="3103220009208">
-    <button id="go">Check</button>
+    <input dir="ltr" id="ean" inputmode="numeric" placeholder="3103220009208">
+    <button data-ui="check" id="go">Check</button>
   </div>
-  <p class="examples">Explanations in <select id="lang"><option value="en">English</option><option value="fr">Français</option></select></p>
+  <p class="examples"><label for="lang" data-ui="language">Interface and explanations</label>
+    <select id="lang"><option value="en" lang="en">English</option><option value="fr" lang="fr">Français</option><option value="ar" lang="ar" dir="rtl">العربية</option></select></p>
 
   <section id="out" aria-live="polite"></section>
 
@@ -97,24 +100,24 @@
         <a id="tc-report" href="https://github.com/sTUNTOW/openhalal/issues/new" target="_blank" rel="noopener noreferrer"></a>
       </div>
       <p id="tc-status" class="tc-status" role="status" aria-live="polite"></p>
-      <textarea id="tc-fallback" class="tc-fallback" readonly hidden></textarea>
+      <textarea dir="ltr" id="tc-fallback" class="tc-fallback" readonly hidden></textarea>
     </form>
   </section>
 
   <section class="help" id="contribute">
-    <h2>Help make it better (open source, beginner-friendly)</h2>
+    <h2 data-ui="help">Help make it better (open source, beginner-friendly)</h2>
     <ul>
-      <li><b>Is your language missing?</b> Adding it is mostly a list of words plus a few real labels: <a href="https://github.com/sTUNTOW/openhalal#contribute">pick your language</a> (Indonesian, Urdu, Bengali, Portuguese, Japanese, Korean, Swahili…).</li>
-      <li><b>Got a wrong verdict?</b> <a href="https://github.com/sTUNTOW/openhalal/issues/new?template=wrong-verdict.yml">Report the product</a>: every real false alarm becomes a test case.</li>
-      <li><b>Developer?</b> Port the same rules and tests to <a href="https://github.com/sTUNTOW/openhalal/issues/22">Kotlin</a>, <a href="https://github.com/sTUNTOW/openhalal/issues/23">Swift</a>, <a href="https://github.com/sTUNTOW/openhalal/issues/32">Go</a> or <a href="https://github.com/sTUNTOW/openhalal/issues/33">PHP</a>, or build the <a href="https://github.com/sTUNTOW/openhalal/issues/34">Telegram bot</a>.</li>
+      <li><b><span data-ui="missing">Is your language missing?</span></b> <span data-ui="adding">Adding it is mostly a list of words plus a few real labels:</span> <a href="https://github.com/sTUNTOW/openhalal#contribute"><span data-ui="pick">pick your language</span></a> <span data-ui="languages">(Indonesian, Urdu, Bengali, Portuguese, Japanese, Korean, Swahili…).</span></li>
+      <li><b><span data-ui="wrong">Got a wrong verdict?</span></b> <a href="https://github.com/sTUNTOW/openhalal/issues/new?template=wrong-verdict.yml"><span data-ui="report">Report the product</span></a><span data-ui="realCase">: every real false alarm becomes a test case.</span></li>
+      <li><b><span data-ui="developer">Developer?</span></b> <span data-ui="port">Port the same rules and tests to</span> <a href="https://github.com/sTUNTOW/openhalal/issues/22">Kotlin</a><span data-ui="swiftSep">,</span> <a href="https://github.com/sTUNTOW/openhalal/issues/23">Swift</a><span data-ui="goSep">,</span> <a href="https://github.com/sTUNTOW/openhalal/issues/32">Go</a> <span data-ui="phpSep">or</span> <a href="https://github.com/sTUNTOW/openhalal/issues/33">PHP</a><span data-ui="botSep">, or build the</span> <a href="https://github.com/sTUNTOW/openhalal/issues/34"><span data-ui="bot">Telegram bot</span></a><span data-ui="end">.</span></li>
     </ul>
-    <p class="sub" style="margin:10px 0 0">New contributors are reviewed the same day and credited in the README.</p>
+    <p data-ui="review" class="sub" style="margin:10px 0 0">New contributors are reviewed the same day and credited in the README.</p>
   </section>
 
   <footer>
-    Open source, MIT licence. Rules and tests: <a href="https://github.com/sTUNTOW/openhalal">github.com/sTUNTOW/openhalal</a>.
-    Product data from <a href="https://world.openfoodfacts.org">Open Food Facts</a> (ODbL).
-    This is a screening aid, not a religious ruling: when in doubt, ask the manufacturer or a certifier.
+    <span data-ui="openSource">Open source, MIT licence. Rules and tests:</span> <a href="https://github.com/sTUNTOW/openhalal">github.com/sTUNTOW/openhalal</a><span data-ui="end">.</span>
+    <span data-ui="dataFrom">Product data from</span> <a href="https://world.openfoodfacts.org">Open Food Facts</a> <span data-ui="license">(ODbL).</span>
+    <span data-ui="notice">This is a screening aid, not a religious ruling: when in doubt, ask the manufacturer or a certifier.</span>
   </footer>
 </main>
 <script src="engine.js"></script>
@@ -127,12 +130,14 @@
   const TITLES = {
     en: { haram: 'Haram', doubtful: 'Doubtful', no_forbidden: 'No forbidden ingredient found', halal_certified: 'Halal certified', unknown: 'Unknown' },
     fr: { haram: 'Haram', doubtful: 'Douteux', no_forbidden: 'Aucun ingrédient interdit trouvé', halal_certified: 'Certifié halal', unknown: 'Inconnu' },
+    ar: { haram: 'محرّم', doubtful: 'مشتبه فيه', no_forbidden: 'لم يُعثر على مكوّن محرّم', halal_certified: 'معتمد حلال', unknown: 'غير معروف' },
   };
   const SUBS = {
     en: { no_forbidden: 'Not certified: this only means nothing on the list is forbidden or doubtful.', unknown: 'No ingredient list: impossible to check.', halal_certified: 'The product carries a halal certification label.' },
     fr: { no_forbidden: 'Non certifié : rien d’interdit ni de douteux dans la liste, c’est tout.', unknown: 'Pas de liste d’ingrédients : impossible de vérifier.', halal_certified: 'Le produit porte un label de certification halal.' },
+    ar: { no_forbidden: 'غير معتمد: تعني النتيجة فقط أن القائمة لا تتضمّن مكوّنًا محرّمًا أو مشتبهًا فيه.', unknown: 'لا توجد قائمة مكوّنات، لذا يتعذّر التحقّق.', halal_certified: 'يحمل المنتج ملصق اعتماد حلال.' },
   };
-  const LEVEL = { en: { haram: 'haram', doubtful: 'doubtful' }, fr: { haram: 'haram', doubtful: 'douteux' } };
+  const LEVEL = { en: { haram: 'haram', doubtful: 'doubtful' }, fr: { haram: 'haram', doubtful: 'douteux' }, ar: { haram: 'محرّم', doubtful: 'مشتبه فيه' } };
   const TEST_CASE_TEXT = {
     heading: 'Test case & feedback',
     nameLabel: 'Test-case name',
@@ -162,6 +167,190 @@
     issueBodyTestCaseHeading: 'Proposed test case for tests/cases.json:',
     issueBodyExpectHint: 'Please replace <expected_verdict> with haram, doubtful, no_forbidden, halal_certified, or unknown before submitting.',
   };
+  const UI = {
+  "fr": {
+    "title": "OpenHalal : vérifier une liste d’ingrédients",
+    "contribute": "Contribuer",
+    "lead": "Collez une liste d’ingrédients en anglais, français, allemand, néerlandais, turc, espagnol, italien, arabe ou somali. L’outil repère le porc, l’alcool et les additifs douteux et explique pourquoi. Il n’indique jamais qu’un produit est halal sans certification.",
+    "ingredients": "Liste d’ingrédients",
+    "ingredientPlaceholder": "sucre, sirop de glucose, gélatine, acide citrique, arôme",
+    "try": "Exemples :",
+    "frenchSweets": "Bonbons français",
+    "germanGummies": "Bonbons gélifiés allemands",
+    "wineVinegar": "Vinaigre de vin",
+    "arabicExample": "Exemple en arabe",
+    "barcode": "Ou un code-barres",
+    "check": "Vérifier",
+    "language": "Interface et explications",
+    "help": "Contribuer au projet libre (accessible aux débutants)",
+    "missing": "Votre langue manque ?",
+    "adding": "Pour l’ajouter, il suffit principalement de lister des mots et de fournir quelques étiquettes de produits :",
+    "pick": "choisissez votre langue",
+    "languages": "(indonésien, ourdou, bengali, portugais, japonais, coréen, swahili…).",
+    "wrong": "Un résultat vous semble incorrect ?",
+    "report": "Signalez le produit",
+    "realCase": ": chaque faux positif confirmé devient un cas de test.",
+    "developer": "Vous développez ?",
+    "port": "Portez les mêmes règles et tests vers",
+    "swiftSep": ",",
+    "goSep": ",",
+    "phpSep": "ou",
+    "botSep": ", ou créez le",
+    "bot": "bot Telegram",
+    "end": ".",
+    "review": "Les premières contributions sont examinées le jour même, et leurs auteurs sont cités dans le README.",
+    "openSource": "Code source ouvert, licence MIT. Règles et tests :",
+    "dataFrom": "Données produits fournies par",
+    "license": "(ODbL).",
+    "notice": "Cet outil aide à examiner les ingrédients ; il ne rend pas d’avis religieux. En cas de doute, contactez le fabricant ou un organisme de certification.",
+    "notFound": "Produit introuvable dans Open Food Facts.",
+    "unavailable": "Impossible de joindre Open Food Facts."
+  },
+  "ar": {
+    "title": "OpenHalal: التحقق من قائمة المكوّنات",
+    "contribute": "ساهم في المشروع",
+    "lead": "ألصق قائمة مكوّنات بالإنجليزية أو الفرنسية أو الألمانية أو الهولندية أو التركية أو الإسبانية أو الإيطالية أو العربية أو الصومالية. تكشف الأداة عن لحم الخنزير والكحول والإضافات المشتبه فيها وتوضح السبب. ولا تصف أي منتج بأنه حلال ما لم يكن معتمدًا.",
+    "ingredients": "قائمة المكوّنات",
+    "ingredientPlaceholder": "سكر، شراب الغلوكوز، جيلاتين، حمض الستريك، منكّهات",
+    "try": "جرّب هذه الأمثلة:",
+    "frenchSweets": "حلوى فرنسية",
+    "germanGummies": "حلوى هلامية ألمانية",
+    "wineVinegar": "خلّ النبيذ",
+    "arabicExample": "مثال بالعربية",
+    "barcode": "أو أدخل الرمز الشريطي",
+    "check": "تحقّق",
+    "language": "لغة الواجهة والتوضيحات",
+    "help": "ساهم في تحسين المشروع (مفتوح المصدر ويرحّب بالمبتدئين)",
+    "missing": "لغتك غير موجودة؟",
+    "adding": "تحتاج إضافتها عادةً إلى قائمة كلمات وبضعة أمثلة من ملصقات منتجات حقيقية:",
+    "pick": "اختر لغتك",
+    "languages": "(الإندونيسية، الأردية، البنغالية، البرتغالية، اليابانية، الكورية، السواحيلية…).",
+    "wrong": "هل ظهرت نتيجة غير صحيحة؟",
+    "report": "أبلغ عن المنتج",
+    "realCase": "؛ كل إنذار خاطئ مؤكّد يصبح حالة اختبار.",
+    "developer": "هل أنت مطوّر؟",
+    "port": "انقل القواعد والاختبارات نفسها إلى",
+    "swiftSep": "،",
+    "goSep": "،",
+    "phpSep": "أو",
+    "botSep": "، أو طوّر",
+    "bot": "روبوت تيليغرام",
+    "end": ".",
+    "review": "تُراجع مساهمات المساهمين الجدد في اليوم نفسه، وتُذكر أسماء المساهمين في ملف README.",
+    "openSource": "مشروع مفتوح المصدر بترخيص MIT. القواعد والاختبارات:",
+    "dataFrom": "بيانات المنتجات من",
+    "license": "(ODbL).",
+    "notice": "هذه الأداة تساعدك على مراجعة المكوّنات ولا تقدّم فتوى. عند الشك، اسأل الشركة المصنّعة أو جهة الاعتماد.",
+    "notFound": "لم يُعثر على المنتج في Open Food Facts.",
+    "unavailable": "تعذّر الاتصال بخدمة Open Food Facts."
+  }
+};
+  const LOCAL_TEST_CASE_TEXT = {
+  "fr": {
+    "heading": "Cas de test et signalement",
+    "nameLabel": "Nom du cas de test",
+    "namePlaceholder": "p. ex. graisse de porc",
+    "nameHint": "Une suggestion s’affiche si l’écriture est identifiable. Vous pouvez la modifier.",
+    "expectLabel": "Résultat attendu",
+    "expectPlaceholder": "Choisir un résultat attendu…",
+    "copyButton": "Copier le cas de test",
+    "reportLink": "Signaler un résultat incorrect sur GitHub",
+    "copySuccess": "Cas de test JSON copié dans le presse-papiers.",
+    "errEmptyIngredients": "Saisissez une liste d’ingrédients avant de copier.",
+    "errEmptyName": "Saisissez le nom du cas de test avant de copier.",
+    "errMissingExpect": "Choisissez le résultat attendu avant de copier.",
+    "errBuildFailed": "Impossible de créer le JSON du cas de test. Vérifiez votre saisie et réessayez.",
+    "errCopyFailed": "La copie automatique a échoué. Copiez le JSON ci-dessous :",
+    "fallbackLabel": "Cas de test JSON généré",
+    "verdictOptions": [
+      {
+        "value": "haram",
+        "label": "Ingrédient interdit"
+      },
+      {
+        "value": "doubtful",
+        "label": "Origine incertaine"
+      },
+      {
+        "value": "no_forbidden",
+        "label": "Aucun ingrédient interdit trouvé"
+      },
+      {
+        "value": "halal_certified",
+        "label": "Porte une certification halal"
+      },
+      {
+        "value": "unknown",
+        "label": "Aucune liste d’ingrédients"
+      }
+    ]
+  },
+  "ar": {
+    "heading": "حالة الاختبار والإبلاغ",
+    "nameLabel": "اسم حالة الاختبار",
+    "namePlaceholder": "مثال: دهن الخنزير",
+    "nameHint": "تظهر تسمية مقترحة عند التعرّف على نظام الكتابة. يمكنك تعديلها.",
+    "expectLabel": "النتيجة المتوقّعة",
+    "expectPlaceholder": "اختر النتيجة المتوقّعة…",
+    "copyButton": "انسخ حالة الاختبار",
+    "reportLink": "أبلغ عن نتيجة خاطئة في GitHub",
+    "copySuccess": "نُسخت حالة الاختبار بصيغة JSON إلى الحافظة.",
+    "errEmptyIngredients": "أدخل قائمة المكوّنات قبل النسخ.",
+    "errEmptyName": "أدخل اسم حالة الاختبار قبل النسخ.",
+    "errMissingExpect": "اختر النتيجة المتوقّعة قبل النسخ.",
+    "errBuildFailed": "تعذّر إنشاء حالة الاختبار بصيغة JSON. راجع المدخلات وحاول مجددًا.",
+    "errCopyFailed": "تعذّر النسخ التلقائي. انسخ نص JSON أدناه يدويًا:",
+    "fallbackLabel": "حالة الاختبار بصيغة JSON",
+    "verdictOptions": [
+      {
+        "value": "haram",
+        "label": "مكوّن محرّم"
+      },
+      {
+        "value": "doubtful",
+        "label": "مصدر المكوّن غير مؤكد"
+      },
+      {
+        "value": "no_forbidden",
+        "label": "لم يُعثر على مكوّن محرّم"
+      },
+      {
+        "value": "halal_certified",
+        "label": "يحمل شهادة اعتماد حلال"
+      },
+      {
+        "value": "unknown",
+        "label": "لا توجد قائمة مكوّنات"
+      }
+    ]
+  }
+};
+  const englishUI = new Map();
+  const englishTitle = document.title;
+  const uiText = (key, fallback) => UI[$('lang').value]?.[key] ?? fallback;
+  const testCaseText = () => ({ ...TEST_CASE_TEXT, ...LOCAL_TEST_CASE_TEXT[$('lang').value] });
+
+  function applyLanguage() {
+    const language = $('lang').value;
+    document.documentElement.lang = language;
+    document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr';
+    document.title = uiText('title', englishTitle);
+    document.querySelectorAll('[data-ui], [data-ui-placeholder]').forEach((el) => {
+      const field = el.dataset.ui ? 'textContent' : 'placeholder';
+      if (!englishUI.has(el)) englishUI.set(el, el[field]);
+      el[field] = uiText(el.dataset.ui || el.dataset.uiPlaceholder, englishUI.get(el));
+    });
+    initTestCaseUI();
+  }
+
+  function preferredLanguage() {
+    try {
+      const saved = localStorage.getItem('openhalal-ui-language');
+      if (['en', 'fr', 'ar'].includes(saved)) return saved;
+    } catch (_) { /* storage can be unavailable */ }
+    const languages = navigator.languages?.length ? navigator.languages : [navigator.language || 'en'];
+    return languages.map((tag) => tag.toLowerCase().split('-')[0]).find((tag) => ['en', 'fr', 'ar'].includes(tag)) || 'en';
+  }
   const VALID_VERDICTS = new Set(TEST_CASE_TEXT.verdictOptions.map((o) => o.value));
   const ISSUE_BASE_URL = 'https://github.com/sTUNTOW/openhalal/issues/new';
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -169,26 +358,30 @@
   let nameDirty = false;
 
   function initTestCaseUI() {
-    $('tc-heading').textContent = TEST_CASE_TEXT.heading;
-    $('tc-name-label').textContent = TEST_CASE_TEXT.nameLabel;
-    $('tc-name').placeholder = TEST_CASE_TEXT.namePlaceholder;
-    $('tc-name-hint').textContent = TEST_CASE_TEXT.nameHint;
-    $('tc-expect-label').textContent = TEST_CASE_TEXT.expectLabel;
-    $('tc-copy').textContent = TEST_CASE_TEXT.copyButton;
-    $('tc-report').textContent = TEST_CASE_TEXT.reportLink;
-    $('tc-fallback').setAttribute('aria-label', TEST_CASE_TEXT.fallbackLabel);
+    const text = testCaseText();
+    $('tc-heading').textContent = text.heading;
+    $('tc-name-label').textContent = text.nameLabel;
+    $('tc-name').placeholder = text.namePlaceholder;
+    $('tc-name-hint').textContent = text.nameHint;
+    $('tc-expect-label').textContent = text.expectLabel;
+    $('tc-copy').textContent = text.copyButton;
+    $('tc-report').textContent = text.reportLink;
+    $('tc-fallback').setAttribute('aria-label', text.fallbackLabel);
 
     const select = $('tc-expect');
+    const selected = select.value;
+    select.replaceChildren();
     const placeholder = document.createElement('option');
     placeholder.value = '';
-    placeholder.textContent = TEST_CASE_TEXT.expectPlaceholder;
+    placeholder.textContent = text.expectPlaceholder;
     select.appendChild(placeholder);
-    for (const opt of TEST_CASE_TEXT.verdictOptions) {
+    for (const opt of text.verdictOptions) {
       const el = document.createElement('option');
       el.value = opt.value;
       el.textContent = opt.label;
       select.appendChild(el);
     }
+    select.value = selected;
   }
 
   function detectScriptPrefix(text) {
@@ -320,7 +513,7 @@
       (product ? `<p class="product">${esc(product)}</p>` : '') +
       `<p class="verdict ${r.verdict}">${TITLES[L][r.verdict]}</p>` +
       (sub ? `<p class="sub">${sub}</p>` : '') +
-      `<ul class="reasons">${r.reasons.map((x) => `<li><span class="tag ${x.level}">${LEVEL[L][x.level]}</span><b>${esc(x.found)}</b>: ${esc(x.explanation[L] || x.explanation.en)}</li>`).join('')}</ul>`;
+      `<ul class="reasons">${r.reasons.map((x) => `<li><span class="tag ${x.level}">${LEVEL[L][x.level]}</span><b>${esc(x.found)}</b>: <bdi lang="${x.explanation[L] ? L : 'en'}">${esc(x.explanation[L] || x.explanation.en)}</bdi></li>`).join('')}</ul>`;
     if (!nameDirty) $('tc-name').value = suggestTestCaseName($('ing').value, product);
     $('tc-panel').hidden = false;
     updateReportLink();
@@ -349,16 +542,17 @@
     try {
       const url = `https://world.openfoodfacts.org/api/v2/product/${code}.json?fields=product_name,ingredients_text,labels_tags,additives_tags,ingredients_tags`;
       const d = await (await fetch(url)).json();
-      if (d.status !== 1) { $('out').textContent = 'Product not found on Open Food Facts.'; return; }
+      if (d.status !== 1) { $('out').textContent = uiText('notFound', 'Product not found on Open Food Facts.'); return; }
       const p = d.product;
       const text = p.ingredients_text || '';
       $('ing').value = text;
       syncHash(text);
       show(oh.check(text, { labels: p.labels_tags || [], additives: p.additives_tags || [], tags: p.ingredients_tags || [] }), p.product_name || code);
-    } catch (e) { $('out').textContent = 'Open Food Facts could not be reached.'; }
+    } catch (e) { $('out').textContent = uiText('unavailable', 'Open Food Facts could not be reached.'); }
   }
 
-  initTestCaseUI();
+  $('lang').value = preferredLanguage();
+  applyLanguage();
 
   $('ing').addEventListener('input', () => {
     clearCopyFeedback();
@@ -366,7 +560,12 @@
   });
   $('go').addEventListener('click', fromBarcode);
   $('ean').addEventListener('keydown', (e) => { if (e.key === 'Enter') fromBarcode(); });
-  $('lang').addEventListener('change', () => last && show(...last));
+  $('lang').addEventListener('change', () => {
+    try { localStorage.setItem('openhalal-ui-language', $('lang').value); } catch (_) { /* optional */ }
+    applyLanguage();
+    clearCopyFeedback();
+    if (last) show(...last);
+  });
   document.querySelectorAll('[data-x]').forEach((a) => a.addEventListener('click', (e) => {
     e.preventDefault();
     $('ean').value = '';
@@ -396,17 +595,17 @@
     const expect = $('tc-expect').value;
 
     if (!ingredients.trim() && expect !== 'unknown') {
-      setStatus(TEST_CASE_TEXT.errEmptyIngredients, 'err');
+      setStatus(testCaseText().errEmptyIngredients, 'err');
       $('ing').focus();
       return;
     }
     if (!name.trim()) {
-      setStatus(TEST_CASE_TEXT.errEmptyName, 'err');
+      setStatus(testCaseText().errEmptyName, 'err');
       $('tc-name').focus();
       return;
     }
     if (!VALID_VERDICTS.has(expect)) {
-      setStatus(TEST_CASE_TEXT.errMissingExpect, 'err');
+      setStatus(testCaseText().errMissingExpect, 'err');
       $('tc-expect').focus();
       return;
     }
@@ -415,15 +614,15 @@
     try {
       json = buildTestCase({ name, ingredients, expect });
     } catch (_) {
-      setStatus(TEST_CASE_TEXT.errBuildFailed, 'err');
+      setStatus(testCaseText().errBuildFailed, 'err');
       return;
     }
 
     const copied = await copyText(json);
     if (copied) {
-      setStatus(TEST_CASE_TEXT.copySuccess, 'ok');
+      setStatus(testCaseText().copySuccess, 'ok');
     } else {
-      setStatus(TEST_CASE_TEXT.errCopyFailed, 'err');
+      setStatus(testCaseText().errCopyFailed, 'err');
       $('tc-fallback').value = json;
       $('tc-fallback').hidden = false;
       $('tc-fallback').focus();
