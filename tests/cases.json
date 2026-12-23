@@ -7691,6 +7691,253 @@
   "pork-hi"
  ],
  "expect": "haram"
+},
+{
+ "name": "HI meat (मांस)",
+ "ingredients": "मैदा, मांस, नमक",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI meat (गोश्त)",
+ "ingredients": "गोश्त, प्याज़, नमक",
+ "found": [
+  "गोश्त"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI beef (गोमांस)",
+ "ingredients": "गोमांस, नमक",
+ "found": [
+  "गोमांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI pork meat is pork, not also meat",
+ "ingredients": "चीनी, सूअर का मांस, नमक",
+ "found": [
+  "सूअर का मांस"
+ ],
+ "rules": [
+  "pork-hi"
+ ],
+ "expect": "haram",
+ "reasons": 1
+},
+{
+ "name": "HI fish meat is not doubtful meat",
+ "ingredients": "मछली का मांस, नमक",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI chicken ham is meat, not pork",
+ "ingredients": "चिकन हैम, ब्रेड",
+ "found": [
+  "चिकन हैम"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI turkey ham is meat, not pork",
+ "ingredients": "टर्की हैम, ब्रेड",
+ "found": [
+  "टर्की हैम"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI plain ham stays pork",
+ "ingredients": "हैम, ब्रेड",
+ "found": [
+  "हैम"
+ ],
+ "rules": [
+  "pork-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI chicken masala (a spice mix) is not meat",
+ "ingredients": "चिकन मसाला, नमक",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI blood (खून)",
+ "ingredients": "खून, नमक",
+ "found": [
+  "खून"
+ ],
+ "rules": [
+  "blood-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI blood (रक्त)",
+ "ingredients": "रक्त, नमक",
+ "found": [
+  "रक्त"
+ ],
+ "rules": [
+  "blood-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI blood pressure claim is not blood",
+ "ingredients": "रक्तचाप के लिए अच्छा",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI blood sugar claim is not blood",
+ "ingredients": "रक्त शर्करा के लिए",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI red sandalwood is not blood",
+ "ingredients": "रक्तचंदन पाउडर",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI blood before a danda",
+ "ingredients": "चावल, खून।",
+ "found": [
+  "खून"
+ ],
+ "rules": [
+  "blood-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI rennet",
+ "ingredients": "दूध, नमक, रेनेट",
+ "found": [
+  "रेनेट"
+ ],
+ "rules": [
+  "rennet-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI microbial rennet",
+ "ingredients": "दूध, नमक, माइक्रोबियल रेनेट",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI plant rennet",
+ "ingredients": "दूध, वनस्पति रेनेट",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI rennet (microbial) in brackets",
+ "ingredients": "दूध, रेनेट (माइक्रोबियल)",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI microbial or animal rennet stays doubtful",
+ "ingredients": "दूध, माइक्रोबियल या पशु रेनेट",
+ "found": [
+  "रेनेट"
+ ],
+ "rules": [
+  "rennet-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI microbial rennet or animal rennet stays doubtful",
+ "ingredients": "दूध, माइक्रोबियल रेनेट या पशु रेनेट",
+ "expect": "doubtful"
+},
+{
+ "name": "HI carmine",
+ "ingredients": "चीनी, कारमाइन, पानी",
+ "found": [
+  "कारमाइन"
+ ],
+ "rules": [
+  "carmine-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI cochineal",
+ "ingredients": "चीनी, कोचिनियल रंग",
+ "found": [
+  "कोचिनियल"
+ ],
+ "rules": [
+  "carmine-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI red sandalwood written as two words is not blood",
+ "ingredients": "रक्त चंदन",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI blood sugar level claim is not blood",
+ "ingredients": "रक्त में शर्करा का स्तर",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI blood flow claim is not blood",
+ "ingredients": "रक्त के प्रवाह के लिए",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI hyphenated blood sugar claim is not blood",
+ "ingredients": "रक्त-शर्करा",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI anaemia claim is not blood",
+ "ingredients": "रक्त अल्पता",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI blood plasma stays haram",
+ "ingredients": "रक्त प्लाज्मा",
+ "found": [
+  "रक्त"
+ ],
+ "rules": [
+  "blood-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI blood and sugar as two items stays haram",
+ "ingredients": "रक्त, शर्करा",
+ "found": [
+  "रक्त"
+ ],
+ "rules": [
+  "blood-hi"
+ ],
+ "expect": "haram"
 }
  ,
  {

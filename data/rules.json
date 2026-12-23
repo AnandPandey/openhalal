@@ -199,7 +199,7 @@
     {
       "id": "pork-hi",
       "level": "haram",
-      "pattern": "सूअर का मांस|सुअर का मांस|सूअर की चरबी|सुअर की चरबी|सूअर की चर्बी|सुअर की चर्बी|पोर्क|(?:सूअर|सुअर)(?! का जिलेटिन| की जिलेटिन| जिलेटिन| का जिलेटीन| जिलेटीन)|(?<![\\u0900-\\u0963\\u0971-\\u097F])(?:बेकन|लार्ड|हैम)(?![\\u0900-\\u0963\\u0971-\\u097F])",
+      "pattern": "सूअर का मांस|सुअर का मांस|सूअर की चरबी|सुअर की चरबी|सूअर की चर्बी|सुअर की चर्बी|पोर्क|(?:सूअर|सुअर)(?! का जिलेटिन| की जिलेटिन| जिलेटिन| का जिलेटीन| जिलेटीन)|(?<![\\u0900-\\u0963\\u0971-\\u097F])(?:बेकन|लार्ड|(?<!चिकन )(?<!टर्की )हैम)(?![\\u0900-\\u0963\\u0971-\\u097F])",
       "explanation": {
         "en": "Pork meat or fat.",
         "fr": "Viande ou graisse de porc.",
@@ -287,6 +287,17 @@
         "en": "Blood (blood sausage, black pudding, blood tofu): forbidden whatever the animal.",
         "fr": "Sang (boudin noir, morcilla, tofu de sang) : interdit quel que soit l’animal.",
         "so": "Dhiig: waa xaaraan."
+      }
+    },
+    {
+      "id": "blood-hi",
+      "level": "haram",
+      "pattern": "(?<![\\u0900-\\u0963\\u0971-\\u097F])(?:खून|रक्त)(?![\\u0900-\\u0963\\u0971-\\u097F])(?![- ](?:(?:में|के|की|का) )?(?:शर्करा|चाप|संचार|प्रवाह|कोशिका|कोशिकाओं|समूह|स्तर|शुद्धि|शोधक|वर्धक|अल्पता|चंदन|कमी|साफ|बढ़ाने|बढ़ाए)(?![\\u0900-\\u0963\\u0971-\\u097F]))",
+      "explanation": {
+        "en": "Blood (blood sausage, black pudding, blood tofu): forbidden whatever the animal.",
+        "fr": "Sang (boudin noir, morcilla, tofu de sang) : interdit quel que soit l’animal.",
+        "so": "Dhiig: waa xaaraan.",
+        "hi": "खून (रक्त): किसी भी जानवर का हो, हराम है।"
       }
     },
     {
@@ -616,6 +627,17 @@
       }
     },
     {
+      "id": "carmine-hi",
+      "level": "doubtful",
+      "pattern": "(?<![\\u0900-\\u0963\\u0971-\\u097F])(?:कारमाइन|कार्माइन|कारमिन|कोचिनियल|कोचीनियल)(?![\\u0900-\\u0963\\u0971-\\u097F])",
+      "explanation": {
+        "en": "Carmine (E120), a colouring made from insects: scholars disagree.",
+        "fr": "Carmin (E120), colorant fait à partir d’insectes : avis divergents.",
+        "so": "Carmine (E120), midab laga sameeyay xasharaad: culimadu way kala duwan yihiin.",
+        "hi": "कारमाइन (E120), कीड़ों से बना रंग: विद्वानों में मतभेद है।"
+      }
+    },
+    {
       "id": "rennet",
       "level": "doubtful",
       "pattern": "\\b(?:presures?|rennets?|lab(?![- ]tested)|labferment[a-z]*|(?:kalber|kaelber|kalbs|rinder|tier|natur)lab|cuajos?|caglio|coalho|cheag|chymosin[a-z]*|pepsin[a-z]*|enzymes? coagulantes?|(?:animal|calf|kid|lamb) (?:lipases?|enzymes?)|(?<!microbial )(?<!fungal )lipases?|podpuszczk[a-z]*|lope(?! de)|lobe|juoksete|juoksute|syridl[a-z]*|oltoenzim[a-z]*|lipases? animales?)\\b|(?:enzymes?|coagulants?|coagulating enzymes?) \\((?:animal[a-z]*|calf|calves|veal|kid|lamb|bovine|ovine|caprine|porcine)\\)|(?:\\b(?:cheese,? )?cultures?,? (?:salt,? |calcium chloride,? )*(?:and )?enzymes?\\b|\\bsalt,? (?:cheese )?cultures?,? (?:and )?enzymes?\\b|\\b(?:cheese|cheddar|mozzarella|monterey jack|colby|swiss|parmesan|provolone|gouda)\\b[^()\\[\\]\\n]{0,80}\\([^()\\n]{0,120}\\b(?:cultured [^()\\n]{0,40}milk|cheese cultures?|cultures?|calcium chloride|salt)[^()\\n]{0,60},\\s*(?:and )?enzymes?\\b)(?! ?\\((?:microbial|vegetable|vegetarian|non[- ]animal|fungal)\\b)|(?:(?<=sel, )|(?<=salt, )|(?<=salz, )|(?<=sale, )|(?<=sal, ))coagulants?\\b(?! ?\\(| (?:microbiens?|microbial|mikrobiell\\w*|vegetal\\w*|vegetable|fongiques?|fungal|non[- ]animal)\\b)|πυτι[αά]|сычужн[а-яё]* фермент[а-яё]*|stremsel\\b|peynir mayasi|sirden mayasi|hayvansal maya[a-z]*",
@@ -658,6 +680,17 @@
         "fr": "Présure : peut venir d’un animal non abattu selon le rite.",
         "so": "Rennet: waxaa laga yaabaa inuu ka yimid xayawaan aan lagu gowracin sida shareecada.",
         "ps": "رینټ (پنیر جوړولو ماده): ممکن له هغه حیوان څخه وي چې د شریعت سره سم نه وي حلال یوځای شوی."
+      }
+    },
+    {
+      "id": "rennet-hi",
+      "level": "doubtful",
+      "pattern": "(?<![\\u0900-\\u0963\\u0971-\\u097F])(?:रेनेट|रेनिट)(?![\\u0900-\\u0963\\u0971-\\u097F])",
+      "explanation": {
+        "en": "Rennet: may come from an animal not slaughtered according to the rite.",
+        "fr": "Présure : peut venir d’un animal non abattu selon le rite.",
+        "so": "Rennet: waxaa laga yaabaa inuu ka yimid xayawaan aan lagu gowracin sida shareecada.",
+        "hi": "रेनेट: ऐसे जानवर से आ सकता है जिसे शरीअत के अनुसार ज़बह नहीं किया गया।"
       }
     },
     {
@@ -870,6 +903,17 @@
         "fr": "Contient de la viande : sans certification halal, l’abattage n’est pas garanti.",
         "so": "Waxaa ku jira hilib: la'aanta shahaadada xalaal, gowraca lama dammaanad qaadin.",
         "ps": "غوښه لري: پرته له حلال سند، ذبیحه یې تضمین نه ده."
+      }
+    },
+    {
+      "id": "meat-hi",
+      "level": "doubtful",
+      "pattern": "(?<![\\u0900-\\u0963\\u0971-\\u097F])(?:(?<!सूअर का )(?<!सुअर का )(?<!सूअर के )(?<!सुअर के )(?<!मछली का )(?<!मछली के )मांस|गोमांस|गोश्त|(?:चिकन|टर्की) हैम)(?![\\u0900-\\u0963\\u0971-\\u097F])",
+      "explanation": {
+        "en": "Contains meat: without halal certification, the slaughter is not guaranteed.",
+        "fr": "Contient de la viande : sans certification halal, l’abattage n’est pas garanti.",
+        "so": "Waxaa ku jira hilib: la'aanta shahaadada xalaal, gowraca lama dammaanad qaadin.",
+        "hi": "मांस है: हलाल प्रमाणन के बिना यह पक्का नहीं कि जानवर शरीअत के अनुसार ज़बह किया गया।"
       }
     },
     {
@@ -1164,6 +1208,11 @@
       "id": "plant-rennet-ar",
       "pattern": "(?<![ء-ي])(?:[وف]?(?:بال|لل|ال)|[وفب])?(?:[إأا]|م)نفح[ةه](?:[ \\t]*\\([ \\t]*|[ \\t]+)(?:من[ \\t]+)?(?:مصدر[ \\t]+)?(?:ال)?(?:نباتي[ةه]?|ميكروبي[ةه]?|جرثومي[ةه]?|غير[ \\t]+حيواني[ةه]?)(?![ء-ي])[ \\t]*\\)?(?![^،,;؛:\\[\\]\\n]{0,40}?(?:حيوان|عجل|عجول|بقر|خنزير|خنازير|ماعز|غنم|ضأن|حملان|(?<![ء-ي])(?:أو|او)(?![ء-ي])))",
       "why": "Arabic rennet (إنفحة, منفحة) that the label says is plant, microbial or non-animal, right after the word: \"إنفحة نباتية\", \"إنفحة (ميكروبية)\". Not when an animal source or أو (or) follows in the same item (\"إنفحة نباتية أو حيوانية\"): then the rennet stays doubtful."
+    },
+    {
+      "id": "plant-rennet-hi",
+      "pattern": "(?<![\\u0900-\\u0963\\u0971-\\u097F])(?:(?:माइक्रोबियल|सूक्ष्मजीवी|वनस्पति)[- ](?:रेनेट|रेनिट)(?![\\u0900-\\u0963\\u0971-\\u097F])(?!(?: +(?:या|और|व|एवं)(?![\\u0900-\\u0963\\u0971-\\u097F])| */))|(?:रेनेट|रेनिट) *\\( *(?:माइक्रोबियल|सूक्ष्मजीवी|वनस्पति) *\\))",
+      "why": "Hindi microbial or plant rennet (माइक्रोबियल रेनेट, सूक्ष्मजीवी रेनेट, वनस्पति रेनेट, रेनेट (माइक्रोबियल)) is not from an animal. Not when या, और, व, एवं or / follows, so a second, animal rennet stays doubtful."
     },
     {
       "id": "plant-emulsifier",
