@@ -8822,5 +8822,21 @@
   "name": "VI vegetarian beef (thịt bò chay)",
   "ingredients": "Thịt bò chay",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "Greek wine in capitals is haram (final sigma)",
+  "ingredients": "ΛΕΥΚΟΣ ΟΙΝΟΣ, ΝΕΡΟ",
+  "expect": "haram",
+  "rules": [
+   "alcoholic-drink"
+  ]
+ },
+ {
+  "name": "Greek wine with a non-final sigma is haram",
+  "ingredients": "ξηρός οίνοσ, νερό",
+  "expect": "haram",
+  "rules": [
+   "alcoholic-drink"
+  ]
  }
 ]
