@@ -251,6 +251,7 @@ Thank you to everyone who improved OpenHalal:
 - [@mdabydeen](https://github.com/mdabydeen): Czech *sóju* and *kvas* false alarms, and the names of E1518 (#153, #156)
 - [@nikithabharath11-collab](https://github.com/nikithabharath11-collab): the Kotlin / Java and Dart / Flutter ports (#154, #155)
 - [@cxi09l](https://github.com/cxi09l): the web demo in French and Arabic (#157)
+- [@SharanyaVermaRaj](https://github.com/SharanyaVermaRaj): microbial rennet in Czech, Polish and German (#158)
 
 Your name goes here with your first merged pull request.
 

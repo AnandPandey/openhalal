@@ -1134,18 +1134,19 @@
   "name": "DE Labferment",
   "ingredients": "Käse (Milch, Speisesalz, Labferment)",
   "expect": "doubtful"
- },{
+ },
+ {
   "name": "DE microbial rennet (dative)",
   "ingredients": "hergestellt mit mikrobiellem Lab",
   "expect": "no_forbidden"
  },
  {
-  "name": "DE microbial rennet (accusative)",
+  "name": "DE microbial rennet (mikrobiellen Lab, seen on real labels)",
   "ingredients": "mikrobiellen Lab",
   "expect": "no_forbidden"
  },
  {
-  "name": "DE microbial rennet (nominative)",
+  "name": "DE microbial rennet (mikrobieller Lab, seen on real labels)",
   "ingredients": "mikrobieller Lab",
   "expect": "no_forbidden"
  },
@@ -1155,7 +1156,7 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "CZ microbial rennet",
+  "name": "CS microbial rennet",
   "ingredients": "mikrobiální syřidlo",
   "expect": "no_forbidden"
  },
@@ -1172,6 +1173,56 @@
  {
   "name": "DE animal rennet remains doubtful",
   "ingredients": "tierisches Lab",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE real product 4016993012698: mit mikrobiellem Lab",
+  "ingredients": "Milch, Salz, hergestellt mit mikrobiellem Lab",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "CS real product 20108281: mikrobiální syřidlo",
+  "ingredients": "Mléko, jedlá sůl, mlékařské kultury, mikrobiální syřidlo. Skladujte při teplotě od +2°C do +8°C.",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PL real product 4056489715276: podpuszczka mikrobiologiczna",
+  "ingredients": "mleko pasteryzowane, sól, bakterie fermentacji kwasu mlekowego (zawierają mleko), podpuszczka mikrobiologiczna.",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE real product 21336393: tierischem und mikrobiellem Lab stays doubtful",
+  "ingredients": "Wasser, Gouda 24%, Speisesalz. Hergestellt mit tierischem und mikrobiellem Lab.",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE tierischem, pflanzlichem oder mikrobiellem Lab stays doubtful",
+  "ingredients": "Käse (Milch, Salz, hergestellt mit tierischem, pflanzlichem oder mikrobiellem Lab)",
+  "expect": "doubtful"
+ },
+ {
+  "name": "CS telecí a mikrobiální syřidlo stays doubtful",
+  "ingredients": "mléko, sůl, telecí a mikrobiální syřidlo",
+  "expect": "doubtful"
+ },
+ {
+  "name": "CS mikrobiální syřidlo, telecí stays doubtful",
+  "ingredients": "mléko, sůl, mikrobiální syřidlo, telecí",
+  "expect": "doubtful"
+ },
+ {
+  "name": "CS není mikrobiální syřidlo stays doubtful",
+  "ingredients": "mléko, sůl, není mikrobiální syřidlo",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PL podpuszczka mikrobiologiczna i zwierzęca stays doubtful",
+  "ingredients": "mleko, sól, podpuszczka mikrobiologiczna i zwierzęca",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PL podpuszczka mikrobiologiczna, zwierzęca stays doubtful",
+  "ingredients": "ser (mleko, sól, podpuszczka mikrobiologiczna, zwierzęca)",
   "expect": "doubtful"
  },
  {
@@ -8374,5 +8425,20 @@
  {"name": "KR soju stays haram", "ingredients": "soju, sugar", "expect": "haram"},
  {"name": "EN in a soju glaze is not Czech 'and soy'", "ingredients": "chicken in a soju glaze, salt", "expect": "haram"},
  {"name": "EN a soju and pepper reduction stays haram", "ingredients": "Glazed with a soju and pepper reduction", "expect": "haram"},
- {"name": "CS může obsahovat ořechy a sóju stays clean", "ingredients": "Cukr, kakaové máslo. Může obsahovat ořechy a sóju.", "expect": "no_forbidden"}
+ {"name": "CS může obsahovat ořechy a sóju stays clean", "ingredients": "Cukr, kakaové máslo. Může obsahovat ořechy a sóju.", "expect": "no_forbidden"},
+ {
+  "name": "CS gelatin (zelatina)",
+  "ingredients": "glukózový sirup, cukr, želatina, kyselina citronová",
+  "expect": "doubtful"
+ },
+ {
+  "name": "HR gelatin (zelatina)",
+  "ingredients": "šećer, glukozni sirup, želatina, limunska kiselina",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE Naturlab is animal rennet",
+  "ingredients": "Milch, Speisesalz, Naturlab, Säuerungskulturen",
+  "expect": "doubtful"
+ }
 ]
