@@ -8440,5 +8440,55 @@
   "name": "DE Naturlab is animal rennet",
   "ingredients": "Milch, Speisesalz, Naturlab, Säuerungskulturen",
   "expect": "doubtful"
- }
+ },
+{
+ "name": "VI pork bones",
+ "ingredients": "Xương heo, nước, muối",
+ "expect": "haram"
+},
+{
+ "name": "VI lard",
+ "ingredients": "Mỡ lợn, bột mì",
+ "expect": "haram"
+},
+{
+ "name": "VI ham",
+ "ingredients": "Giăm bông, bánh mì",
+ "expect": "haram"
+},
+{
+ "name": "VI gelatin",
+ "ingredients": "Đường, gelatin, hương dâu",
+ "expect": "doubtful"
+},
+{
+ "name": "VI gelatin from pork skin",
+ "ingredients": "Gelatin (da heo), đường",
+ "expect": "haram"
+},
+{
+ "name": "VI dark beer",
+ "ingredients": "Bia đen, đường",
+ "expect": "haram"
+},
+{
+ "name": "VI food alcohol",
+ "ingredients": "Cồn thực phẩm, nước, đường",
+ "expect": "doubtful"
+},
+{
+ "name": "VI men bia is brewer's yeast",
+ "ingredients": "Men bia, muối",
+ "expect": "no_forbidden"
+},
+{
+ "name": "VI lon is a can, not pork",
+ "ingredients": "Nước ngọt đóng lon: nước, đường, CO2",
+ "expect": "no_forbidden"
+},
+{
+ "name": "VI tôm con is not cồn",
+ "ingredients": "Tôm con, muối, ớt",
+ "expect": "no_forbidden"
+}
 ]
