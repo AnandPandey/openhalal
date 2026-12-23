@@ -6,7 +6,14 @@ import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-for dest in ("python/openhalal/rules.json", "js/rules.json", "web/rules.json", "dart/rules.json"):
+for dest in (
+    "python/openhalal/rules.json",
+    "js/rules.json",
+    "web/rules.json",
+    "dart/rules.json",
+    "swift/Sources/OpenHalal/Resources/rules.json",
+):
+    Path(ROOT / dest).parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(ROOT / "data/rules.json", ROOT / dest)
 shutil.copyfile(ROOT / "js/engine.js", ROOT / "web/engine.js")
 shutil.copyfile(ROOT / "README.md", ROOT / "python/README.md")
