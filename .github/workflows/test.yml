@@ -13,13 +13,13 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: pip install pytest jsonschema
+      # validate_rules.py also compiles and runs every pattern in Node.js.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
       - run: python scripts/validate_rules.py
       - run: python -m unittest scripts/test_validate_rules.py
       - run: cd python && python -m pytest -q tests
-      - uses: actions/setup-node@v4
-        if: matrix.python == '3.13'
-        with:
-          node-version: 22
       - run: python scripts/audit_patterns.py
         if: matrix.python == '3.13'
   js:
@@ -30,3 +30,21 @@ jobs:
         with:
           node-version: 22
       - run: cd js && npm test
+  dart:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: stable
+      - run: python3 scripts/sync.py
+      - run: cd dart && dart pub get && dart analyze --fatal-warnings && dart test
+  kotlin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: cd kotlin && ./gradlew test --no-daemon

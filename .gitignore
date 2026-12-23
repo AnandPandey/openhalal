@@ -11,3 +11,11 @@ python/README.md
 web/engine.js
 web/rules.json
 js/README.md
+.dart_tool/
+dart/.dart_tool/
+dart/rules.json
+dart/pubspec.lock
+kotlin/.gradle/
+kotlin/build/
+kotlin/.kotlin/
+

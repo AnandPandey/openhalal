@@ -19,7 +19,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 __all__ = ["check", "normalize", "Reason", "Result", "RULES", "VERDICTS"]
-__version__ = "0.3.2"
+__version__ = "0.4.3"
 
 VERDICTS = ("halal_certified", "no_forbidden", "doubtful", "haram", "unknown")
 
@@ -57,7 +57,14 @@ _BLANK = re.compile(r"[\s\x1c-\x1f\x85\u00ad\u180e\u200b-\u200f\u202a-\u202e\u20
 _MARKERS = [(re.compile(r"^arome_(?:alcool|viande)_(\w+)$"), r"\1 flavouring"), (re.compile(r"^levure_biere$"), "brewer's yeast"),
             (re.compile(r"^(root|birch|ginger)_beer$"), r"\1 beer"), (re.compile(r"^(malz|ingwer|gember)_bier$"), r"\1bier")]
 _LABELS = set(RULES["halal_labels"])
-_GELATIN_WORD = re.compile("gelatin|j[ae]latii?n|جيلاتين|젤라틴")
+_GELATIN_WORD = re.compile("gelatin|j[ae]latii?n|جيلاتين|젤라틴|جیلاتین|জেলাটিন|जिलेट[िी]न")
+# An emulsifier the ingredient list itself names (E471, E 472e, INS 471, or "mono- and diglycerides" for E471)
+# is judged from the list, where the label may say it is of plant origin. The Open Food Facts additive and
+# ingredient tags with the same code would otherwise flag it again, so they are not added. The JavaScript
+# engine uses the same two patterns. Both only match what the animal-origin-additive rule itself flags in the
+# text, so a tag is never dropped for a wording the text rule would miss ("mono og diglycerider").
+_NAMED_CODE = re.compile(r"(?<![a-z0-9])(?:e|ins(?: no\.?)?)[ .\-–]{0,2}(472[a-f]|47[1-7]|48[1-3]|49[1-5]|57[02])(?![0-9a-z])")
+_NAMED_E471 = re.compile(r"(?<![a-z0-9_])mono[- ]*(?:(?:et|and|und|en|y|e|ve|ja|og|och|a|es|i|or|&)[- ]*)?di-?gl[iy][cs]eri[dt]")
 
 
 @dataclass(frozen=True)
@@ -97,8 +104,24 @@ def normalize(text: str) -> str:
     text = "".join(_ACCENTS.get(c, c) for c in text)
     text = unicodedata.normalize("NFKC", text).replace("İ", "i").lower()
     text = "".join(_ACCENTS.get(c, c) for c in text)
+    # Open Food Facts marks allergens as _word_ ("_vin_ rouge", "_Schweinefleisch_"): an underscore is a space here,
+    # and the markers the engine makes later (arome_alcool_0, root_beer) cannot be forged from the input.
+    text = text.replace("_", " ")
+    text = _ARABIC_E.sub("e", text)
     return _MIXED.sub(_unmix, text)
 
+
+# The letter E spelled in Arabic before an E-number ("إي 471", "اي ١٢٠", "إى 120", Persian "ای") is written as a
+# Latin e. The letters that make it part of a longer word are listed explicitly, and the JavaScript engine uses the
+# same list: \w (Python) and \p{L} (JavaScript) follow different Unicode versions. A number followed by a unit is a
+# quantity, not an E-number: "(أي 120 غرام)" means "that is 120 grams".
+_ARABIC_E = re.compile(
+    r"(?<![0-9a-zªµºÀ-ÖØ-öø-ɏͰ-ϿЀ-ԯ"
+    r"ؠ-ؿف-ي٠-٩ٮ-ۓەۮ-ۿݐ-ݿࡰ-ࣿ\u00ad\u200b-\u200f])"
+    r"[إأا][يىی][ .\-–]{0,2}(?=[0-9])"
+    r"(?![0-9]+(?:[.,][0-9]+)?[ \t]*(?:%|(?:كيلو|سعر|کیلو|کالری|میلی|لیتر|درصد|عدد)|(?:غ|غم|غرام|جم|جرام|مغ|ملغ|مل|ملل|كغ|كجم|لتر|ل|گرم|گ)"
+    r"(?![ء-يٮ-ۓەۺ-ۿݐ-ݿ])|(?:g|mg|ml|kg|kcal|cal|l)(?![a-z])))"
+)
 
 # A word that mixes Latin and Cyrillic look-alikes ("pоrk" with a Cyrillic о) is written in the script of
 # most of its letters. Words in one script are left alone.
@@ -162,16 +185,28 @@ def _scan(text: str, additives: list[str]) -> list[Reason]:
     codes = " ".join(a.replace("en:", "").replace("fr:", "") for a in additives)
     target = f"{text} {normalize(codes)}"
 
-    reasons: list[Reason] = []
-    seen = set()
+    matches = []
     for rid, level, rx, expl in _RULES:
         for m in rx.finditer(target):
             word = m.group(0).strip()
             for mk, shown in _MARKERS:
                 word = mk.sub(shown, word)
-            if (level, word) not in seen:
-                seen.add((level, word))
-                reasons.append(Reason(level, word, rid, expl))
+            matches.append((m.start(), m.end(), Reason(level, word, rid, expl)))
+
+    # Resolve containment within this reading before merging repeated words in rule order.
+    furthest = {}
+    keep = set()
+    for start, end, reason in sorted(matches, key=lambda item: (item[0], -item[1])):
+        if end > furthest.get(reason.level, -1):
+            furthest[reason.level] = end
+            keep.add((reason.level, reason.found))
+
+    reasons = []
+    for _, _, reason in matches:
+        key = (reason.level, reason.found)
+        if key in keep:
+            keep.remove(key)
+            reasons.append(reason)
     return reasons
 
 
@@ -179,17 +214,22 @@ def _tidy(reasons: list[Reason]) -> list[Reason]:
     # "pork gelatin" found as haram: drop the plain "gelatin" doubt.
     if any(r.level == "haram" and _GELATIN_WORD.search(r.found) for r in reasons):
         reasons = [r for r in reasons if not (r.level == "doubtful" and r.rule == "gelatin")]
-    # "porc" inside "gelatine de porc": keep only the most precise mention.
-    # One substring test per reason against the joined longer findings of the same level, so a list with
-    # thousands of findings is not quadratic in Python code.
-    longer: dict = {}
-    keep = set()
-    for r in sorted(reasons, key=lambda x: -len(x.found)):
-        bucket = longer.setdefault(r.level, {})
-        if not any(r.found in joined for n, joined in bucket.items() if n > len(r.found)):
-            keep.add(id(r))
-        bucket[len(r.found)] = bucket.get(len(r.found), "") + "\x00" + r.found
-    return [r for r in reasons if id(r) in keep]
+    # A pork collagen casing is already classified by its specific haram rule.
+    if any(r.level == "haram" and r.rule == "pork-collagen-casing" for r in reasons):
+        reasons = [r for r in reasons if not (r.level == "doubtful" and r.rule == "collagen")]
+    return reasons
+
+
+def _named_codes(ingredients: str) -> set:
+    text = normalize(ingredients)
+    named = {"e" + c for c in _NAMED_CODE.findall(text)}
+    if _NAMED_E471.search(text):
+        named.add("e471")
+    return named
+
+
+def _tag_code(tag) -> str:
+    return str(tag).split(":", 1)[-1].strip().lower()
 
 
 def check(ingredients: str = "", labels=(), additives=(), tags=()) -> Result:
@@ -200,6 +240,10 @@ def check(ingredients: str = "", labels=(), additives=(), tags=()) -> Result:
     additives: additive tags, e.g. ["en:e471"].
     tags: Open Food Facts normalized ingredient tags, e.g. ["en:pork-gelatin"].
     """
+    named = _named_codes(ingredients or "")
+    if named:
+        additives = [a for a in additives if _tag_code(a) not in named]
+        tags = [t for t in tags if _tag_code(t) not in named]
     reasons = _search(ingredients or "", list(additives))
     if tags:
         t = ", ".join(x.split(":", 1)[-1].replace("-", " ") for x in tags)

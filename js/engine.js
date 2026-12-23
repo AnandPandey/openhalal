@@ -6,7 +6,7 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
   const VERDICTS = ['halal_certified', 'no_forbidden', 'doubtful', 'haram', 'unknown'];
-  const GELATIN_WORD = /gelatin|j[ae]latii?n|جيلاتين|젤라틴/;
+  const GELATIN_WORD = /gelatin|j[ae]latii?n|جيلاتين|젤라틴|جیلاتین|জেলাটিন|जिलेट[िी]न/;
   // An empty list is one made only of these characters: whitespace for Python str.strip() and for JavaScript
   // trim() alike, plus the invisible characters below. The Python engine uses the same class.
   const BLANK = /[\s\x1c-\x1f\x85\u00ad\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g;
@@ -29,9 +29,17 @@
       for (const c of String(text).replace(ENTITY, entity)) pre += ACCENTS[c] ?? c;
       let out = '';
       for (const c of pre.normalize('NFKC').replace(/İ/g, 'i').toLowerCase()) out += ACCENTS[c] ?? c;
-      return out.replace(MIXED, unmix);
+      // Open Food Facts marks allergens as _word_ ("_vin_ rouge", "_Schweinefleisch_"): an underscore is a space here,
+      // and the markers the engine makes later (arome_alcool_0, root_beer) cannot be forged from the input.
+      return out.replace(/_/g, ' ').replace(ARABIC_E, 'e').replace(MIXED, unmix);
     }
 
+    // The letter E spelled in Arabic before an E-number ("إي 471", "اي ١٢٠", "إى 120", Persian "ای") is written as a
+    // Latin e. The letters that make it part of a longer word are listed explicitly, and the Python engine uses the
+    // same list: \p{L} (JavaScript) and \w (Python) follow different Unicode versions. A number followed by a unit is a
+    // quantity, not an E-number: "(أي 120 غرام)" means "that is 120 grams".
+    const ARABIC_E = /(?<![0-9a-zªµºÀ-ÖØ-öø-ɏͰ-ϿЀ-ԯؠ-ؿف-ي٠-٩ٮ-ۓەۮ-ۿݐ-ݿࡰ-ࣿ\u00ad\u200b-\u200f])[إأا][يىی][ .\-–]{0,2}(?=[0-9])(?![0-9]+(?:[.,][0-9]+)?[ \t]*(?:%|(?:كيلو|سعر|کیلو|کالری|میلی|لیتر|درصد|عدد)|(?:غ|غم|غرام|جم|جرام|مغ|ملغ|مل|ملل|كغ|كجم|لتر|ل|گرم|گ)(?![ء-يٮ-ۓەۺ-ۿݐ-ݿ])|(?:g|mg|ml|kg|kcal|cal|l)(?![a-z])))/gu;
+    
     // A word that mixes Latin and Cyrillic look-alikes ("pоrk" with a Cyrillic о) is written in the script of
     // most of its letters. Words in one script are left alone.
     const MIXED = /[a-zа-яёіјѕ]+/g;
@@ -93,18 +101,29 @@
       const codes = additives.map((a) => a.replace('en:', '').replace('fr:', '')).join(' ');
       const target = `${text} ${normalize(codes)}`;
 
-      const reasons = [];
-      const seen = new Set();
+      const matches = [];
       for (const r of rules) {
         for (const m of target.matchAll(r.rx)) {
           let found = m[0].trim();
           for (const [mk, shown] of MARKERS) found = found.replace(mk, shown);
-          const key = r.level + ':' + found;
-          if (!seen.has(key)) {
-            seen.add(key);
-            reasons.push({ level: r.level, found, rule: r.id, explanation: r.explanation });
-          }
+          const reason = { level: r.level, found, rule: r.id, explanation: r.explanation };
+          matches.push({ start: m.index, end: m.index + m[0].length, reason });
         }
+      }
+
+      // Resolve containment within this reading before merging repeated words in rule order.
+      const furthest = new Map();
+      const keep = new Set();
+      for (const { start, end, reason } of [...matches].sort((a, b) => a.start - b.start || b.end - a.end)) {
+        if (end > (furthest.get(reason.level) ?? -1)) {
+          furthest.set(reason.level, end);
+          keep.add(reason.level + ':' + reason.found);
+        }
+      }
+
+      const reasons = [];
+      for (const { reason } of matches) {
+        if (keep.delete(reason.level + ':' + reason.found)) reasons.push(reason);
       }
       return reasons;
     }
@@ -114,11 +133,34 @@
       if (reasons.some((r) => r.level === 'haram' && GELATIN_WORD.test(r.found))) {
         reasons = reasons.filter((r) => !(r.level === 'doubtful' && r.rule === 'gelatin'));
       }
-      // "porc" inside "gelatine de porc": keep only the most precise mention.
-      return reasons.filter((r) => !reasons.some((o) => o !== r && o.level === r.level && o.found.length > r.found.length && o.found.includes(r.found)));
+      // A pork collagen casing is one precise haram finding, not a second collagen doubt.
+      if (reasons.some((r) => r.level === 'haram' && r.rule === 'pork-collagen-casing' && r.found.includes('collagen') && r.found.includes('casing'))) {
+        reasons = reasons.filter((r) => !(r.level === 'doubtful' && r.rule === 'collagen'));
+      }
+      return reasons;
     }
 
+    // An emulsifier the ingredient list itself names (E471, E 472e, INS 471, or "mono- and diglycerides" for E471)
+    // is judged from the list, where the label may say it is of plant origin. The Open Food Facts additive and
+    // ingredient tags with the same code would otherwise flag it again, so they are not added. The Python
+    // engine uses the same two patterns. Both only match what the animal-origin-additive rule itself flags in the
+    // text, so a tag is never dropped for a wording the text rule would miss ("mono og diglycerider").
+    const NAMED_CODE = /(?<![a-z0-9])(?:e|ins(?: no\.?)?)[ .\-–]{0,2}(472[a-f]|47[1-7]|48[1-3]|49[1-5]|57[02])(?![0-9a-z])/g;
+    const NAMED_E471 = /(?<![a-z0-9_])mono[- ]*(?:(?:et|and|und|en|y|e|ve|ja|og|och|a|es|i|or|&)[- ]*)?di-?gl[iy][cs]eri[dt]/;
+    function namedCodes(ingredients) {
+      const text = normalize(ingredients);
+      const named = new Set([...text.matchAll(NAMED_CODE)].map((m) => 'e' + m[1]));
+      if (NAMED_E471.test(text)) named.add('e471');
+      return named;
+    }
+    const tagCode = (tag) => { const s = String(tag); return s.slice(s.indexOf(':') + 1).trim().toLowerCase(); };
+
     function check(ingredients = '', { labels: lbl = [], additives = [], tags = [] } = {}) {
+      const named = namedCodes(ingredients || '');
+      if (named.size) {
+        additives = additives.filter((a) => !named.has(tagCode(a)));
+        tags = tags.filter((t) => !named.has(tagCode(t)));
+      }
       const reasons = search(ingredients || '', additives);
       if (tags.length) {
         const t = tags.map((x) => (x.includes(':') ? x.slice(x.indexOf(':') + 1) : x).replace(/-/g, ' ')).join(', ');
