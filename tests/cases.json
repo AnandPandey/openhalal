@@ -8737,5 +8737,90 @@
  "name": "VI tôm con is not cồn",
  "ingredients": "Tôm con, muối, ớt",
  "expect": "no_forbidden"
-}
+},
+ {
+  "name": "VI pork cake name, no pork: bánh da lợn",
+  "ingredients": "Bánh da lợn: bột năng, đậu xanh, nước cốt dừa, lá dứa",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "VI pork skin as an ingredient stays haram",
+  "ingredients": "Bánh mì, da lợn",
+  "expect": "haram"
+ },
+ {
+  "name": "VI chicken ham is meat, not pork",
+  "ingredients": "Giăm bông gà, muối",
+  "expect": "doubtful"
+ },
+ {
+  "name": "VI beef ham is meat, not pork",
+  "ingredients": "Giăm bông bò",
+  "expect": "doubtful"
+ },
+ {
+  "name": "VI lạp xưởng is a pork sausage",
+  "ingredients": "Lạp xưởng, đường",
+  "expect": "haram"
+ },
+ {
+  "name": "VI vegetarian lạp xưởng",
+  "ingredients": "Lạp xưởng chay",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "VI lean pork (nạc heo)",
+  "ingredients": "Nạc heo, nước mắm",
+  "expect": "haram"
+ },
+ {
+  "name": "VI pork blood (tiết heo)",
+  "ingredients": "Tiết heo, sả",
+  "expect": "haram"
+ },
+ {
+  "name": "VI pork crackling (tóp mỡ)",
+  "ingredients": "Tóp mỡ, hành phi",
+  "expect": "haram"
+ },
+ {
+  "name": "VI opening the can is not lard: khi mở lon",
+  "ingredients": "Nước, đường. Lắc đều trước khi mở lon",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "VI cồn alone in a list",
+  "ingredients": "Đường, cồn, hương liệu",
+  "expect": "doubtful"
+ },
+ {
+  "name": "ES con (with) is not Vietnamese cồn",
+  "ingredients": "Leche con cacao, azúcar",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "VI alcohol-free tea",
+  "ingredients": "Trà không cồn, đường",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "VI wine vinegar (giấm rượu vang)",
+  "ingredients": "Đường, giấm rượu vang",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "VI wine next to vinegar stays haram",
+  "ingredients": "Giấm rượu vang, rượu vang",
+  "expect": "haram"
+ },
+ {
+  "name": "VI chicken meat",
+  "ingredients": "Thịt gà, muối",
+  "expect": "doubtful"
+ },
+ {
+  "name": "VI vegetarian beef (thịt bò chay)",
+  "ingredients": "Thịt bò chay",
+  "expect": "no_forbidden"
+ }
 ]

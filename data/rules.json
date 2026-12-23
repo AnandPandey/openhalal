@@ -9,7 +9,7 @@
     {
       "id": "pork-gelatin",
       "level": "haram",
-      "pattern": "gelatine (de )?porc|gelatine porcine|pork gelatine?|schweinegelatine|gelatine vom schwein|varkensgelatine|domuz jelatini|gelatina de cerdo|gelatina (?:di maiale|suina|porcina|de porco)|hog gelatine?|zelatyna wieprzowa|j[ae]latii?n(?:ka)? (?:ka )?doofaar(?:ka)?|돼지고기 ?젤라틴|돼지 ?젤라틴|돈피 ?젤라틴|gelatin \\\\(da (?:heo|lon)\\\\)",
+      "pattern": "gelatine (de )?porc|gelatine porcine|pork gelatine?|schweinegelatine|gelatine vom schwein|varkensgelatine|domuz jelatini|gelatina de cerdo|gelatina (?:di maiale|suina|porcina|de porco)|hog gelatine?|zelatyna wieprzowa|j[ae]latii?n(?:ka)? (?:ka )?doofaar(?:ka)?|돼지고기 ?젤라틴|돼지 ?젤라틴|돈피 ?젤라틴",
       "explanation": {
         "en": "Pork gelatin: forbidden for the large majority of scholars and halal certifiers (a minority, e.g. the 1995 IOMS seminar, accepted it on the basis of chemical transformation).",
         "fr": "Gélatine de porc : interdite pour la grande majorité des savants et des certificateurs halal (une minorité, comme le séminaire de l’IOMS en 1995, l’a acceptée au nom de la transformation chimique).",
@@ -51,7 +51,7 @@
     {
       "id": "pork",
       "level": "haram",
-      "pattern": "(?<![a-z0-9_])(?=[a-z])(?:porcs?|porcine?s?|(?<!fungo )(?<!hongo )(?<!funghi )(?<!hongos )porcin[oa]s?|porco|porcelets?|cochons?|cochonnailles?|pork(?:belly|loin|chops?|rinds?|mince)?|pigs?|pigskins?|hogskins?|piglets?|swine|hogs?|boars?|lard|lardo|saindoux|jambon(?:s|neaux?)?|bacon|lardons?|chorizos?|salamis?|salame(?! (?:di |al )?cioccolato)|pancett[ae]|panceta|coppa|mortadelle|mortadella|hams?|gammon|prosciutt[oi]|porchetta|cotechino|cotenna|zampone|guancial[ei]|pepperoni|tocinos?(?! de cielo)|salchichon|saucissons?|rillettes|sanglier|puercos?|chanchos?|jabali(?:es)?|cinghial[ei]|[a-z]*zwijn[a-z]*|chicharron(?:es)?(?! de pollo)|morcillas?|nduja|couennes?|eisbein|banha|rashers?|pate de campagne|marcassin|poitrine fumee|tonkotsu|char siu|lap cheong|[a-z]*schwein[a-z]*|[a-z]*schinken[a-z]*|[a-z]*speck(?!les?(?![a-z])|led(?![a-z])|s(?![a-z])|y(?![a-z]))[a-z]*|(?:grieben|schweine|braten)?schmalz|[a-z]*ferkel|[a-z]*varken[a-z]*|[a-z]*spek|[a-z]*spekjes|gerookte spekjes|ham(?:blokjes|reepjes|plakjes)|spek(?:blokjes|reepjes|plakjes|lapjes)|(?:achter|been|rauwe?|boeren|schouder|rook|kook)ham|reuzel|domuz[a-z]*|cerdos?|jamon(?:es)?|maial[a-z]*|capocollo|capicola|soppressata|sopressata|culatello|finocchiona|sobrasada|sobrassada|fuet|lacon|lechon kawali|lechon(?! manok)|kass?eler|saumagen|mett(?:wurst|enden)?|flaesk[a-z]*|flask(?:kott|sida|file|kotlett|bog|lagg)?(?!-)|skink[ae]|griskott|sian(?:liha|rasva)|kinkku|pekoni|szynk[a-z]*|sunk(?:a|y|ou|ova|ovy|ove)|sunca|slanin[a-z]*|sonka|szalonn[a-z]*|thit (?:heo|lon)|mo (?:heo|lon)|xuong (?:heo|lon)|giam bong|da (?:heo|lon)|suin[aeio]|strutto|wieprz[a-z]*|smalec|slonin[a-z]*|boczek|svin[a-z]*|babi|khinzir|toucinho|presuntos?|sertes[a-z]*|vepr[a-z]*|derri|doofaar[a-z]*|doonfaar[a-z]*|khaansiir[a-z]*)(?![a-z_])|돼지고기|돼지|돈지|돈육|돈골|돈피|삼겹살|오겹살|항정살|돈까스|돈가스|족발|순대|제육|베이컨|(?<!콜)라드|(?<!닭)(?<!닭가슴살)(?<!치킨)(?<!칠면조)(?<!어육)햄(?!버거|스터)|(?<![а-яё])(?:свин[а-яё]*|сало|ветчин[а-яё]*|бекон[а-яё]*|шпик[а-яё]*|окорок[а-яё]*|хамон|прошутто|панчетт[а-яё]*)(?![а-яё])|(?<![α-ω])(?:χοιρ[α-ω]*|μπεικον|ζαμπον|λαρδι)|หมู",
+      "pattern": "(?<![a-z0-9_])(?=[a-z])(?:porcs?|porcine?s?|(?<!fungo )(?<!hongo )(?<!funghi )(?<!hongos )porcin[oa]s?|porco|porcelets?|cochons?|cochonnailles?|pork(?:belly|loin|chops?|rinds?|mince)?|pigs?|pigskins?|hogskins?|piglets?|swine|hogs?|boars?|lard|lardo|saindoux|jambon(?:s|neaux?)?|bacon|lardons?|chorizos?|salamis?|salame(?! (?:di |al )?cioccolato)|pancett[ae]|panceta|coppa|mortadelle|mortadella|hams?|gammon|prosciutt[oi]|porchetta|cotechino|cotenna|zampone|guancial[ei]|pepperoni|tocinos?(?! de cielo)|salchichon|saucissons?|rillettes|sanglier|puercos?|chanchos?|jabali(?:es)?|cinghial[ei]|[a-z]*zwijn[a-z]*|chicharron(?:es)?(?! de pollo)|morcillas?|nduja|couennes?|eisbein|banha|rashers?|pate de campagne|marcassin|poitrine fumee|tonkotsu|char siu|lap cheong|[a-z]*schwein[a-z]*|[a-z]*schinken[a-z]*|[a-z]*speck(?!les?(?![a-z])|led(?![a-z])|s(?![a-z])|y(?![a-z]))[a-z]*|(?:grieben|schweine|braten)?schmalz|[a-z]*ferkel|[a-z]*varken[a-z]*|[a-z]*spek|[a-z]*spekjes|gerookte spekjes|ham(?:blokjes|reepjes|plakjes)|spek(?:blokjes|reepjes|plakjes|lapjes)|(?:achter|been|rauwe?|boeren|schouder|rook|kook)ham|reuzel|domuz[a-z]*|cerdos?|jamon(?:es)?|maial[a-z]*|capocollo|capicola|soppressata|sopressata|culatello|finocchiona|sobrasada|sobrassada|fuet|lacon|lechon kawali|lechon(?! manok)|kass?eler|saumagen|mett(?:wurst|enden)?|flaesk[a-z]*|flask(?:kott|sida|file|kotlett|bog|lagg)?(?!-)|skink[ae]|griskott|sian(?:liha|rasva)|kinkku|pekoni|szynk[a-z]*|sunk(?:a|y|ou|ova|ovy|ove)|sunca|slanin[a-z]*|sonka|szalonn[a-z]*|thit (?:heo|lon)|(?<!khi )mo (?:heo|lon)|(?<!banh da )heo|(?:nac|bi|gan|tiet|huyet|suon|gio|xuc xich) lon|top mo(?! (?:ga|bo|vit|de|cuu|chay)(?![a-z]))|lap xuong(?! (?:ga|bo|vit|tom|ca|chay)(?![a-z]))|xuong (?:heo|lon)|giam bong(?! (?:ga|bo|vit|de|cuu|ca|tom|chay)(?![a-z]))|(?<!banh )da (?:heo|lon)|suin[aeio]|strutto|wieprz[a-z]*|smalec|slonin[a-z]*|boczek|svin[a-z]*|babi|khinzir|toucinho|presuntos?|sertes[a-z]*|vepr[a-z]*|derri|doofaar[a-z]*|doonfaar[a-z]*|khaansiir[a-z]*)(?![a-z_])|돼지고기|돼지|돈지|돈육|돈골|돈피|삼겹살|오겹살|항정살|돈까스|돈가스|족발|순대|제육|베이컨|(?<!콜)라드|(?<!닭)(?<!닭가슴살)(?<!치킨)(?<!칠면조)(?<!어육)햄(?!버거|스터)|(?<![а-яё])(?:свин[а-яё]*|сало|ветчин[а-яё]*|бекон[а-яё]*|шпик[а-яё]*|окорок[а-яё]*|хамон|прошутто|панчетт[а-яё]*)(?![а-яё])|(?<![α-ω])(?:χοιρ[α-ω]*|μπεικον|ζαμπον|λαρδι)|หมู",
       "explanation": {
         "en": "Pork meat or fat.",
         "fr": "Viande ou graisse de porc.",
@@ -1000,17 +1000,30 @@
     {
       "id": "alcohol-vi",
       "level": "doubtful",
-      "pattern": "\\bcon thuc pham\\b|\\bcon ethanol\\b",
+      "pattern": "\\bcon (?:thuc pham|ethanol)\\b|(?:^|(?<=[,;:(\\n])|(?<=[,;:(\\n] ))con(?=\\s*(?:[,;.)\\n]|$))",
       "explanation": {
-        "en": "Contains alcohol of unstated origin. Check the source.",
+        "en": "Contains alcohol (ethanol) of unstated origin. Alcohol from wine or dates is forbidden; for other ethanol in small, non-intoxicating amounts (as in flavourings), scholars differ (Hanafi school, MUI, MUIS allow it). Check the source.",
+        "fr": "Contient de l’alcool (éthanol) d’origine non précisée. L’alcool de vin ou de datte est interdit ; pour un autre éthanol en petite quantité non enivrante (comme dans les arômes), les avis divergent (école hanafite, MUI, MUIS l’autorisent). Vérifiez l’origine.",
+        "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Aalkolada laga sameeyay khamri ama timir waa xaaraan; ethanol kale oo yar oo aan sakhraamin (sida dhadhanka), culimadu way kala duwan yihiin (madh-habka Hanafi, MUI, MUIS way oggol yihiin). Hubi isha.",
         "vi": "Chứa cồn không rõ nguồn gốc. Hãy kiểm tra nguồn gốc."
+      }
+    },
+    {
+      "id": "meat-vi",
+      "level": "doubtful",
+      "pattern": "\\b(?:thit|giam bong|lap xuong|xuc xich) (?:ga|bo|vit|de|cuu|trau|ngan|ngong)\\b(?! chay\\b)",
+      "explanation": {
+        "en": "Contains meat: without halal certification, the slaughter is not guaranteed.",
+        "fr": "Contient de la viande : sans certification halal, l’abattage n’est pas garanti.",
+        "so": "Waxaa ku jira hilib: la'aanta shahaadada xalaal, gowraca lama dammaanad qaadin.",
+        "vi": "Có thịt: nếu không có chứng nhận halal thì không chắc con vật được giết mổ đúng luật Hồi giáo."
       }
     }
   ],
   "exceptions": [
     {
       "id": "vinegar",
-      "pattern": "vinaigre (?:de vin|de cidre|balsamique)|(?:red wine|white wine|wine|cider) vinegar|ξ[υι]δι (?:κρασιου|οινου)|weinessig|branntweinessig|wijnazijn|vinagre de vino|aceto (di vino|balsamico)|sarap sirkesi|uzum sirkesi|葡萄酒醋|와인 ?식초|포도 ?식초|vinaigre de (?:xeres|champagne|riz)|vinagre de (?:jerez|vinho)|(?:sherry|champagne|jerez|xeres|jerez[- ]xeres|prosecco|riesling) vinegar|wine (?:and|or|&) (?:cider|malt|rice|spirit|balsamic|sherry|red wine|white wine) vinegar|خل\\s*(?:ال)?نب[يی]ذ|خل\\s*(?:ال)?عنب|ワイン ?ビネガー|ワイン酢|[红紅白黄黃米]酒醋|포도주 ?식초|와인 ?비[네니]거",
+      "pattern": "vinaigre (?:de vin|de cidre|balsamique)|(?:red wine|white wine|wine|cider) vinegar|ξ[υι]δι (?:κρασιου|οινου)|weinessig|branntweinessig|wijnazijn|vinagre de vino|aceto (di vino|balsamico)|sarap sirkesi|uzum sirkesi|葡萄酒醋|와인 ?식초|포도 ?식초|vinaigre de (?:xeres|champagne|riz)|vinagre de (?:jerez|vinho)|(?:sherry|champagne|jerez|xeres|jerez[- ]xeres|prosecco|riesling) vinegar|wine (?:and|or|&) (?:cider|malt|rice|spirit|balsamic|sherry|red wine|white wine) vinegar|خل\\s*(?:ال)?نب[يی]ذ|خل\\s*(?:ال)?عنب|ワイン ?ビネガー|ワイン酢|[红紅白黄黃米]酒醋|포도주 ?식초|와인 ?비[네니]거|\\bgiam ruou(?: vang)?(?![a-z])",
       "why": "Vinegar made from wine is permitted by most scholars once the alcohol has turned into acid."
     },
     {

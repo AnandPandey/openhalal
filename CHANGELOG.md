@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Hindi: meat, blood, rennet and carmine are found; microbial or plant rennet and health phrases such as *blood pressure* (रक्तचाप) stay clean (issue #138), thanks to @Anushri488 (#160).
+- Vietnamese: pork cuts, skin, bones, blood and *lạp xưởng*, ham (*giăm bông*), dark and draught beer, *cồn* (alcohol) and meat are found; brewer's yeast (*men bia*), the cake *bánh da lợn*, vegetarian versions and wine vinegar stay clean (issue #72), thanks to @samrudhichattar-blip (#162).
 - HTTP API and Docker image in `server/` (issue #21): `POST /check`, `GET /check/{barcode}` and `GET /health`, standard library only, with the shared `tests/cases.json` run through the API in CI, thanks to @AnandPandey (#159).
 - Amharic: pork, alcoholic drinks (wine, beer, *tej*, *areke*), alcohol and gelatin are found; the colour purple (ወይን ጠጅ ቀለም), *alcohol-free* and lemongrass (ጠጅ ሳር) stay clean (issue #71), thanks to @flaviomartil (#146).
 - Kotlin / Java port in `kotlin/` for JVM and Android apps, thanks to @nikithabharath11-collab (#154). Same verdicts and findings as the JavaScript engine on 4,766 extra probes.
