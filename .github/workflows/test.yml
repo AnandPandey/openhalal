@@ -49,3 +49,9 @@ jobs:
           distribution: temurin
           java-version: 21
       - run: cd kotlin && ./gradlew test --no-daemon
+  swift:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/sync.py
+      - run: cd swift && swift test
