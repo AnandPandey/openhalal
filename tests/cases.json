@@ -1134,6 +1134,45 @@
   "name": "DE Labferment",
   "ingredients": "Käse (Milch, Speisesalz, Labferment)",
   "expect": "doubtful"
+ },{
+  "name": "DE microbial rennet (dative)",
+  "ingredients": "hergestellt mit mikrobiellem Lab",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE microbial rennet (accusative)",
+  "ingredients": "mikrobiellen Lab",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE microbial rennet (nominative)",
+  "ingredients": "mikrobieller Lab",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE microbial rennet (parenthetical)",
+  "ingredients": "Lab (mikrobiell)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "CZ microbial rennet",
+  "ingredients": "mikrobiální syřidlo",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PL microbial rennet",
+  "ingredients": "podpuszczka mikrobiologiczna",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE plain Lab remains doubtful",
+  "ingredients": "Lab",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE animal rennet remains doubtful",
+  "ingredients": "tierisches Lab",
+  "expect": "doubtful"
  },
  {
   "name": "EN rennet over a line break",
