@@ -81,6 +81,15 @@ check('chicken breast, salt', labels: ['en:halal']).verdict;   // 'halal_certifi
 
 Flutter apps load the shared `rules.json` as an asset (`OpenHalal.useRulesJson(...)`) so the engine does not need `dart:io`. See [`dart/README.md`](dart/README.md).
 
+**Any other language, over HTTP**
+
+```bash
+docker build -f server/Dockerfile -t openhalal-server . && docker run --rm -p 127.0.0.1:8000:8000 openhalal-server
+curl -s localhost:8000/check -d '{"ingredients": "sugar, pork gelatin"}'   # {"verdict": "haram", ...}
+```
+
+No Docker? `python server/openhalal_server.py` does the same. See [`server/README.md`](server/README.md).
+
 **Check a real product by barcode**
 
 Fetch a product from Open Food Facts and print the verdict and the words found. Barcode `9006403011408` contains Marillenbrand (apricot brandy), so it is a good demo.
@@ -206,7 +215,6 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), then pick an issue labelled **good firs
 [Dart / Flutter](https://github.com/sTUNTOW/openhalal/issues/7) ·
 [Go](https://github.com/sTUNTOW/openhalal/issues/32) ·
 [PHP / WooCommerce](https://github.com/sTUNTOW/openhalal/issues/33) ·
-[HTTP API + Docker](https://github.com/sTUNTOW/openhalal/issues/21) ·
 [Browser extension](https://github.com/sTUNTOW/openhalal/issues/20) ·
 [Telegram bot](https://github.com/sTUNTOW/openhalal/issues/34)
 
@@ -245,7 +253,7 @@ Thank you to everyone who improved OpenHalal:
 - [@agrheanna-cmd](https://github.com/agrheanna-cmd): Malayalam: pork, alcohol and gelatin (#140)
 - [@Ashwandhika-R](https://github.com/Ashwandhika-R): collagen of unstated origin is doubtful, fish collagen stays clean (#143)
 - [@Anushri488](https://github.com/Anushri488): Hindi: more pork and alcohol words, and *free of* negations (#145, #150)
-- [@AnandPandey](https://github.com/AnandPandey): E1517 is doubtful like E1518 (#151)
+- [@AnandPandey](https://github.com/AnandPandey): the HTTP API and Docker image, and E1517 is doubtful like E1518 (#151, #159)
 - [@hemant2186](https://github.com/hemant2186): shareable links and one-click test cases in the web demo (#149)
 - [@Susheyyy](https://github.com/Susheyyy): independent findings are no longer merged (#152)
 - [@mdabydeen](https://github.com/mdabydeen): Czech *sóju* and *kvas* false alarms, and the names of E1518 (#153, #156)

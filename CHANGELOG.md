@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- HTTP API and Docker image in `server/` (issue #21): `POST /check`, `GET /check/{barcode}` and `GET /health`, standard library only, with the shared `tests/cases.json` run through the API in CI, thanks to @AnandPandey.
+- HTTP API and Docker image in `server/` (issue #21): `POST /check`, `GET /check/{barcode}` and `GET /health`, standard library only, with the shared `tests/cases.json` run through the API in CI, thanks to @AnandPandey (#159).
 - Amharic: pork, alcoholic drinks (wine, beer, *tej*, *areke*), alcohol and gelatin are found; the colour purple (ወይን ጠጅ ቀለም), *alcohol-free* and lemongrass (ጠጅ ሳር) stay clean (issue #71), thanks to @flaviomartil (#146).
 - Kotlin / Java port in `kotlin/` for JVM and Android apps, thanks to @nikithabharath11-collab (#154). Same verdicts and findings as the JavaScript engine on 4,766 extra probes.
 - The web demo is available in French and Arabic (right to left), thanks to @cxi09l (#157).

@@ -78,8 +78,10 @@ Every error is JSON, `{"error": "..."}`.
 |---|---|
 | 400 | the body is not UTF-8 JSON, a field has the wrong type, a list has more than 1,000 items, `lang` is not a language code, or the barcode is not 8 to 14 digits |
 | 404 | unknown route, or the barcode is not on Open Food Facts |
-| 411 | `POST` without `Content-Length` |
-| 413 | the body is larger than 1,000,000 bytes |
+| 411 | `POST` without a valid `Content-Length` (chunked bodies are not supported) |
+| 408 | the body did not arrive within 30 seconds |
+| 413 | the body is larger than 100,000 bytes |
+| 501 | a method other than `GET` and `POST` |
 | 502 | Open Food Facts could not be reached |
 | 500 | an unexpected error; the response never contains details |
 

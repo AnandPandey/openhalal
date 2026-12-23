@@ -1,6 +1,7 @@
 """Run the shared cases of tests/cases.json through the HTTP API, and test the API's own rules."""
 import http.client
 import json
+import socket
 import threading
 import urllib.error
 from pathlib import Path
@@ -317,3 +318,70 @@ def test_server_listens_on_localhost_by_default(monkeypatch):
     with pytest.raises(SystemExit):
         srv.main([])
     assert seen == {"host": "127.0.0.1", "port": 8000}
+
+
+def raw_exchange(port, data):
+    """Send raw bytes and return everything the server answers until it closes the connection."""
+    received = b""
+    with socket.create_connection(("127.0.0.1", port), timeout=10) as connection:
+        connection.sendall(data)
+        while chunk := connection.recv(65536):
+            received += chunk
+    return received
+
+
+HIDDEN = b"GET /health HTTP/1.1\r\nHost: x\r\n\r\n"
+
+
+@pytest.mark.parametrize(
+    "first",
+    [
+        b"POST /nope HTTP/1.1\r\nHost: x\r\nContent-Length: %d\r\n\r\n" % len(HIDDEN),
+        b"GET /check/123 HTTP/1.1\r\nHost: x\r\nContent-Length: %d\r\n\r\n" % len(HIDDEN),
+        b"POST /check HTTP/1.1\r\nHost: x\r\nContent-Length: 2\r\nTransfer-Encoding: chunked\r\n\r\n",
+    ],
+    ids=["unknown route", "GET with a body", "chunked"],
+)
+def test_a_body_is_never_read_as_the_next_request(base, first):
+    answer = raw_exchange(base, first + HIDDEN)
+    assert answer.count(b"HTTP/1.1 ") == 1, answer
+    assert b'"status": "ok"' not in answer
+
+
+@pytest.mark.parametrize("length", [b"\xb2", b"-1", b"9" * 5000, b"1e3", b""])
+def test_odd_content_length_is_411(base, length):
+    answer = raw_exchange(base, b"POST /check HTTP/1.1\r\nHost: x\r\nContent-Length: " + length + b"\r\n\r\n")
+    assert answer.startswith(b"HTTP/1.1 411 "), answer
+
+
+def test_deeply_nested_json_is_400(conn):
+    status, _, data = call(conn, "POST", "/check", b"[" * 90_000)
+    assert status == 400 and "JSON" in data["error"]
+
+
+@pytest.mark.parametrize("method", ["PUT", "DELETE", "OPTIONS"])
+def test_other_methods_answer_in_json(base, method):
+    connection = http.client.HTTPConnection("127.0.0.1", base, timeout=10)
+    try:
+        status, response, data = call(connection, method, "/check")
+    finally:
+        connection.close()
+    assert status == 501 and method in data["error"]
+    assert response.getheader("Content-Type") == "application/json; charset=utf-8"
+
+
+def test_a_stalled_client_gives_its_thread_back(monkeypatch):
+    monkeypatch.setattr(srv, "CLIENT_TIMEOUT", 0.3)
+    server = srv.make_server("127.0.0.1", 0, fake_fetch)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    try:
+        answer = raw_exchange(
+            server.server_address[1],
+            b"POST /check HTTP/1.1\r\nHost: x\r\nContent-Length: 50\r\n\r\n{",
+        )
+    finally:
+        server.shutdown()
+        server.server_close()
+        thread.join(timeout=5)
+    assert answer.startswith(b"HTTP/1.1 408 "), answer

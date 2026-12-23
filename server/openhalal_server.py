@@ -36,9 +36,11 @@ except ImportError:  # run from a source checkout: python server/openhalal_serve
     from openhalal import __version__, check
 from openhalal.__main__ import from_barcode
 
-MAX_BODY_BYTES = 1_000_000
+MAX_BODY_BYTES = 100_000  # a printed ingredient list is far shorter; the engine needs about 2 s for this much text
 MAX_LIST_ITEMS = 1000
+CLIENT_TIMEOUT = 30  # seconds without a byte from the client before its thread is given back
 _BARCODE = re.compile(r"[0-9]{8,14}")
+_LENGTH = re.compile(r"[0-9]{1,18}")
 _LANG = re.compile(r"[A-Za-z]{2,3}(?:-[A-Za-z0-9]{2,8})?")
 
 Fetch = Callable[[str], "dict[str, Any] | None"]
@@ -137,6 +139,7 @@ def make_handler(fetch: Fetch = fetch_product) -> type[BaseHTTPRequestHandler]:
         protocol_version = "HTTP/1.1"
         wbufsize = 65536  # headers and body leave in one write; the server flushes after each request
         disable_nagle_algorithm = True
+        timeout = CLIENT_TIMEOUT
 
         def _send(self, status: HTTPStatus, payload: dict) -> None:
             data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
@@ -147,21 +150,37 @@ def make_handler(fetch: Fetch = fetch_product) -> type[BaseHTTPRequestHandler]:
             if self.close_connection:
                 self.send_header("Connection", "close")
             self.end_headers()
-            self.wfile.write(data)
+            if self.command != "HEAD":
+                self.wfile.write(data)
+
+        def send_error(self, code: int, message: str | None = None, explain: str | None = None) -> None:
+            """Errors of the standard library (unknown method, broken request line) are JSON as well."""
+            self.close_connection = True
+            status = HTTPStatus(code)
+            self._send(status, {"error": message or status.phrase})
+
+        def _drop_body(self) -> None:
+            """Close after a request whose body is not read: its bytes must not be taken for the next request."""
+            if self.headers.get("Content-Length", "0") != "0" or "Transfer-Encoding" in self.headers:
+                self.close_connection = True
 
         def _read_body(self) -> Any:
-            length_text = self.headers.get("Content-Length")
-            if length_text is None or not length_text.isdigit():
+            length_text = self.headers.get("Content-Length", "")
+            if not _LENGTH.fullmatch(length_text) or "Transfer-Encoding" in self.headers:
                 self.close_connection = True
                 raise ApiError(HTTPStatus.LENGTH_REQUIRED, "Send a Content-Length header.")
             length = int(length_text)
             if length > MAX_BODY_BYTES:
                 self.close_connection = True
                 raise ApiError(HTTPStatus.REQUEST_ENTITY_TOO_LARGE, f"The body is larger than {MAX_BODY_BYTES} bytes.")
-            raw = self.rfile.read(length)
+            try:
+                raw = self.rfile.read(length)
+            except TimeoutError as error:
+                self.close_connection = True
+                raise ApiError(HTTPStatus.REQUEST_TIMEOUT, "The body did not arrive in time.") from error
             try:
                 return json.loads(raw.decode("utf-8"))
-            except (UnicodeDecodeError, ValueError) as error:
+            except (UnicodeDecodeError, ValueError, RecursionError) as error:
                 raise ApiError(HTTPStatus.BAD_REQUEST, "The body is not valid UTF-8 JSON.") from error
 
         def _handle(self, action: Callable[[], dict]) -> None:
@@ -175,6 +194,7 @@ def make_handler(fetch: Fetch = fetch_product) -> type[BaseHTTPRequestHandler]:
                 self._send(HTTPStatus.INTERNAL_SERVER_ERROR, {"error": "Internal error."})
 
         def do_GET(self) -> None:
+            self._drop_body()
             parsed = urllib.parse.urlsplit(self.path)
             if parsed.path == "/health":
                 self._handle(lambda: {"status": "ok", "version": __version__})
@@ -189,6 +209,7 @@ def make_handler(fetch: Fetch = fetch_product) -> type[BaseHTTPRequestHandler]:
             if urllib.parse.urlsplit(self.path).path == "/check":
                 self._handle(lambda: check_from_body(self._read_body()))
             else:
+                self._drop_body()
                 self._send(HTTPStatus.NOT_FOUND, {"error": "Not found."})
 
         def log_message(self, format: str, *args: Any) -> None:
