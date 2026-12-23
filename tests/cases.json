@@ -1432,6 +1432,116 @@
   "expect": "no_forbidden"
  },
  {
+  "name": "AM pork",
+  "ingredients": "ግብዓቶች፡ ዱቄት፣ የአሳማ ሥጋ፣ ጨው",
+  "expect": "haram"
+ },
+ {
+  "name": "AM lard",
+  "ingredients": "የአሳማ ስብ",
+  "expect": "haram"
+ },
+ {
+  "name": "AM gelatin",
+  "ingredients": "ስኳር፣ ጄላቲን፣ ውሃ",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AM gelatin spelled with ጀ",
+  "ingredients": "ጀላቲን",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AM gelatin spelled with ል",
+  "ingredients": "ጄልቲን",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AM beer",
+  "ingredients": "ቢራ",
+  "expect": "haram"
+ },
+ {
+  "name": "AM butterfly is not beer",
+  "ingredients": "ቢራቢሮ",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AM wine",
+  "ingredients": "ወይን ጠጅ",
+  "expect": "haram"
+ },
+ {
+  "name": "AM red wine",
+  "ingredients": "ቀይ ወይን",
+  "expect": "haram"
+ },
+ {
+  "name": "AM white wine",
+  "ingredients": "ነጭ ወይን",
+  "expect": "haram"
+ },
+ {
+  "name": "AM tej",
+  "ingredients": "ጠጅ",
+  "expect": "haram"
+ },
+ {
+  "name": "AM areqe",
+  "ingredients": "አረቄ",
+  "expect": "haram"
+ },
+ {
+  "name": "AM ethanol",
+  "ingredients": "አልኮል",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AM ethanol spelled with ሆ",
+  "ingredients": "አልኮሆል",
+  "expect": "doubtful"
+ },
+ {
+  "name": "AM grape juice is not wine",
+  "ingredients": "ውሃ፣ ስኳር፣ የወይን ጭማቂ",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AM grape is not wine",
+  "ingredients": "ወይን",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AM purple colour is not wine",
+  "ingredients": "ወይን ጠጅ ቀለም",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AM alcohol-free",
+  "ingredients": "ከአልኮል ነፃ መጠጥ",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AM alcohol-free stops at the Ethiopic comma",
+  "ingredients": "ከአልኮል ነፃ፣ የአሳማ ሥጋ",
+  "expect": "haram"
+ },
+ {
+  "name": "AM alcohol-free stops at the Ethiopic full stop",
+  "ingredients": "ከአልኮል ነፃ። የአሳማ ሥጋ",
+  "expect": "haram"
+ },
+ {
+  "name": "AM lemongrass is not tej",
+  "ingredients": "ውሃ፣ ጠጅ ሳር፣ ዝንጅብል",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "AM lemongrass does not hide tej",
+  "ingredients": "ጠጅ ሳር፣ ጠጅ",
+  "expect": "haram"
+ },
+ {
   "name": "AR glucose syrup is not wine",
   "ingredients": "المكونات: سكر، شراب الجلوكوز، شراب الذرة، ماء",
   "expect": "no_forbidden"

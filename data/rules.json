@@ -147,6 +147,17 @@
       }
     },
     {
+      "id": "pork-am",
+      "level": "haram",
+      "pattern": "አሳማ",
+      "explanation": {
+        "en": "Pork meat or fat.",
+        "fr": "Viande ou graisse de porc.",
+        "so": "Hilib ama baruur doofaar.",
+        "am": "የአሳማ ሥጋ ወይም ስብ።"
+      }
+    },
+    {
       "id": "pork-ml",
       "level": "haram",
       "pattern": "(?<![ഀ-ൿ])(?:പന്നി(?:യിറച്ചി|മാംസം)?|പന്നിക്കൊഴുപ്പ്)(?![ഀ-ൿ])",
@@ -388,6 +399,17 @@
       }
     },
     {
+      "id": "alcoholic-drink-am",
+      "level": "haram",
+      "pattern": "ወይን\\s+ጠጅ|(?:ቀይ|ነጭ)\\s+ወይን|ቢራ(?!ቢሮ)|ጠጅ|አረቄ",
+      "explanation": {
+        "en": "Contains an alcoholic drink (wine, beer, spirits…) used as an ingredient: forbidden by consensus.",
+        "fr": "Contient une boisson alcoolisée (vin, bière, alcool fort…) utilisée comme ingrédient : interdit par consensus.",
+        "so": "Waxaa ku jira cabitaan khamri ah (khamri, biir, aalkolo adag…) oo loo isticmaalay maaddo: waa xaaraan iyadoo la isku raacsan yahay.",
+        "am": "አልኮል ያለው መጠጥ (ወይን፣ ቢራ፣ አረቄ) እንደ ግብዓት ተጠቅሷል።"
+      }
+    },
+    {
       "id": "alcoholic-drink-ml",
       "level": "haram",
       "pattern": "(?<![ഀ-ൿ])(?:മദ്യം|വൈൻ|ബിയർ|റം|വിസ്കി|ബ്രാണ്ടി|കള്ള്)(?![ഀ-ൿ])",
@@ -447,6 +469,17 @@
         "fr": "Contient de l’alcool (éthanol) d’origine non précisée. L’alcool de vin ou de datte est interdit ; pour un autre éthanol en petite quantité non enivrante (comme dans les arômes), les avis divergent (école hanafite, MUI, MUIS l’autorisent). Vérifiez l’origine.",
         "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Aalkolada laga sameeyay khamri ama timir waa xaaraan; ethanol kale oo yar oo aan sakhraamin (sida dhadhanka), culimadu way kala duwan yihiin (madh-habka Hanafi, MUI, MUIS way oggol yihiin). Hubi isha.",
         "ps": "الکول."
+      }
+    },
+    {
+      "id": "alcohol-am",
+      "level": "doubtful",
+      "pattern": "አልኮ(?:ሆ)?ል",
+      "explanation": {
+        "en": "Contains alcohol (ethanol) of unstated origin. Alcohol from wine or dates is forbidden; for other ethanol in small, non-intoxicating amounts (as in flavourings), scholars differ (Hanafi school, MUI, MUIS allow it). Check the source.",
+        "fr": "Contient de l’alcool (éthanol) d’origine non précisée. L’alcool de vin ou de datte est interdit ; pour un autre éthanol en petite quantité non enivrante (comme dans les arômes), les avis divergent (école hanafite, MUI, MUIS l’autorisent). Vérifiez l’origine.",
+        "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Aalkolada laga sameeyay khamri ama timir waa xaaraan; ethanol kale oo yar oo aan sakhraamin (sida dhadhanka), culimadu way kala duwan yihiin (madh-habka Hanafi, MUI, MUIS way oggol yihiin). Hubi isha.",
+        "am": "ምንጩ ያልተገለጸ አልኮል (ኤታኖል) አለ።"
       }
     },
     {
@@ -515,7 +548,7 @@
     {
       "id": "gelatin",
       "level": "doubtful",
-      "pattern": "gelatine[a-z]*|\\b(?:gelatin[ae]?|grenetina)\\b|\\b(?:jelatin[a-z]*|j[ae]latiin|zelatyn[a-z]*|liivate[a-z]*|liivatte[a-z]*|(?:e|ins(?: no\\.?)?)[ .\\-–]{0,2}441|gelling agents?\\s?:?\\s?441)\\b|(?<![a-zа-яё])е[ .\\-–]{0,2}441\\b|(?:(?<=\\()|(?<=, )|(?<=,))441(?=\\s*[,)])|جيلاتين|ژلاتین|ژلاتين|(?<![а-яё])желатин[а-яё]*|(?<![α-ω])ζελατιν[α-ω]*|ゼラチン|젤라틴|جیلاتین|\\bj[ae]laa?tiin(?:ka|ku)?\\b|(?<![a-z])[a-z]*(?<!kala)(?<!kalan)liivat+e[a-z]*|জেলাটিন|जिलेट[िी]न|ജെലാറ്റി(?:ൻ|ന്‍|ന്)",
+      "pattern": "gelatine[a-z]*|\\b(?:gelatin[ae]?|grenetina)\\b|\\b(?:jelatin[a-z]*|j[ae]latiin|zelatyn[a-z]*|liivate[a-z]*|liivatte[a-z]*|(?:e|ins(?: no\\.?)?)[ .\\-–]{0,2}441|gelling agents?\\s?:?\\s?441)\\b|(?<![a-zа-яё])е[ .\\-–]{0,2}441\\b|(?:(?<=\\()|(?<=, )|(?<=,))441(?=\\s*[,)])|جيلاتين|ژلاتین|ژلاتين|(?<![а-яё])желатин[а-яё]*|(?<![α-ω])ζελατιν[α-ω]*|ゼラチン|젤라틴|جیلاتین|\\bj[ae]laa?tiin(?:ka|ku)?\\b|(?<![a-z])[a-z]*(?<!kala)(?<!kalan)liivat+e[a-z]*|জেলাটিন|जिलेट[िी]न|ജെലാറ്റി(?:ൻ|ന്‍|ന്)|[ጄጀ][ላል]ቲን",
       "explanation": {
         "en": "Gelatin of unstated origin: often pork in Europe, unless it says halal beef or fish.",
         "fr": "Gélatine d’origine non précisée : souvent de porc en Europe, sauf mention bœuf halal ou poisson.",
@@ -523,7 +556,8 @@
         "ja": "ゼラチンの由来が不明です：ハラールの牛または魚と書かれていない限り、ヨーロッパでは豚のことが多いです。",
         "ps": "جیلاتین چې سرچینه یې نه ده ښودل شوې: په اروپا کې اکثراً د خوګ وي، پرته له دې چې حلال غوا یا کب ووایي.",
         "bn": "জেলাটিনের উৎস উল্লেখ নেই: হালাল গরু বা মাছ বলা না থাকলে উৎস যাচাই করুন।",
-        "hi": "जिलेटिन का स्रोत नहीं बताया गया है: हलाल गाय या मछली न लिखा हो तो स्रोत की जाँच करें।"
+        "hi": "जिलेटिन का स्रोत नहीं बताया गया है: हलाल गाय या मछली न लिखा हो तो स्रोत की जाँच करें।",
+        "am": "ምንጩ ያልተገለጸ ጄላቲን።"
       }
     },
     {
@@ -970,6 +1004,21 @@
       "id": "alcohol-free-ps",
       "pattern": "(?<![\\u0600-\\u06ff])ب[ېی](?:[^\\S\\n\\r]|[|])*(?:(?:الکو?ل|الكول|الکحو?ل)|شراب)[هو]?|(?<![\\u0600-\\u06ff])غ[یي]ر(?:[^\\S\\n\\r]|[|])*الکو?ل[يیى]",
       "why": "Pashto \"alcohol-free\" (bē, without)."
+    },
+    {
+      "id": "am-alcohol-free",
+      "pattern": "(?:ከ)?አልኮ(?:ሆ)?ል\\s+ነ[ፃጻ]",
+      "why": "Amharic \"alcohol-free\" (ከአልኮል ነፃ, free from alcohol). The phrase is matched exactly, so it cannot cross the Ethiopic comma ፣ or full stop ። and hide the next ingredient."
+    },
+    {
+      "id": "amharic-purple",
+      "pattern": "ወይን\\s+ጠጅ\\s+ቀለም",
+      "why": "In Amharic ወይን ጠጅ also means the colour purple; followed by ቀለም (colour) it is a colouring, not wine."
+    },
+    {
+      "id": "amharic-lemongrass",
+      "pattern": "ጠጅ[\\s-]*[ሳሣ]ር",
+      "why": "Amharic ጠጅ ሳር (literally \"tej grass\") is lemongrass, not the honey wine ጠጅ."
     },
     {
       "id": "arabic-syrup",
