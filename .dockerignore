@@ -1,0 +1,7 @@
+.git
+**/__pycache__
+**/.pytest_cache
+**/node_modules
+dart/.dart_tool
+kotlin/.gradle
+kotlin/build
