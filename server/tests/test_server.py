@@ -129,9 +129,9 @@ def test_halal_label_is_passed_on(conn):
         ({"lang": "english please"}, "lang"),
     ],
 )
-def test_bad_fields_are_refused_with_422(conn, payload, fragment):
+def test_bad_fields_are_refused_with_400(conn, payload, fragment):
     status, _, data = post(conn, payload)
-    assert status == 422
+    assert status == 400
     assert fragment in data["error"]
 
 
@@ -220,9 +220,9 @@ def test_bad_barcode_is_400_and_never_looked_up(conn, code):
     assert "digits" in data["error"]
 
 
-def test_bad_language_in_a_lookup_is_422(conn):
+def test_bad_language_in_a_lookup_is_400(conn):
     status, _, _ = call(conn, "GET", "/check/3103220009208?lang=../x")
-    assert status == 422
+    assert status == 400
 
 
 def test_upstream_failure_is_502(conn):
@@ -245,36 +245,23 @@ def test_unexpected_error_is_500_without_details(base, monkeypatch):
     assert data == {"error": "Internal error."}
 
 
-class FakeResponse:
-    def __init__(self, text):
-        self.text = text
+def test_fetch_product_reuses_from_barcode(monkeypatch):
+    seen = []
 
-    def __enter__(self):
-        return self
+    def fake_from_barcode(code):
+        seen.append(code)
+        return {"ingredients_text": "sugar"}
 
-    def __exit__(self, *exc):
-        return False
-
-    def read(self, *args):
-        return self.text.encode("utf-8")
-
-
-def test_fetch_product_returns_the_product(monkeypatch):
-    seen = {}
-
-    def fake_urlopen(request, timeout):
-        seen["url"], seen["timeout"] = request.full_url, timeout
-        return FakeResponse(json.dumps({"status": 1, "product": {"ingredients_text": "sugar"}}))
-
-    monkeypatch.setattr(srv.urllib.request, "urlopen", fake_urlopen)
+    monkeypatch.setattr(srv, "from_barcode", fake_from_barcode)
     assert srv.fetch_product("3017620422003") == {"ingredients_text": "sugar"}
-    assert "/product/3017620422003.json" in seen["url"]
-    assert seen["timeout"] == srv.OFF_TIMEOUT_SECONDS
+    assert seen == ["3017620422003"]
 
 
-@pytest.mark.parametrize("payload", [{"status": 0}, {"status": 1}, {"status": 1, "product": "x"}, [1, 2]])
-def test_fetch_product_without_a_product_is_none(monkeypatch, payload):
-    monkeypatch.setattr(srv.urllib.request, "urlopen", lambda request, timeout: FakeResponse(json.dumps(payload)))
+def test_fetch_product_unknown_product_is_none(monkeypatch):
+    def not_found(code):
+        raise SystemExit(f"Product {code} not found on Open Food Facts.")  # what the command line does
+
+    monkeypatch.setattr(srv, "from_barcode", not_found)
     assert srv.fetch_product("3017620422003") is None
 
 
@@ -285,19 +272,38 @@ def test_fetch_product_without_a_product_is_none(monkeypatch, payload):
         (urllib.error.HTTPError("u", 500, "boom", {}, None), srv.HTTPStatus.BAD_GATEWAY),
         (urllib.error.URLError("no network"), srv.HTTPStatus.BAD_GATEWAY),
         (TimeoutError(), srv.HTTPStatus.BAD_GATEWAY),
+        (json.JSONDecodeError("bad", "x", 0), srv.HTTPStatus.BAD_GATEWAY),
+        (KeyError("product"), srv.HTTPStatus.BAD_GATEWAY),
     ],
 )
 def test_fetch_product_errors(monkeypatch, error, expected):
-    def fail(request, timeout):
+    def fail(code):
         raise error
 
-    monkeypatch.setattr(srv.urllib.request, "urlopen", fail)
+    monkeypatch.setattr(srv, "from_barcode", fail)
     if expected is None:
         assert srv.fetch_product("3017620422003") is None
     else:
         with pytest.raises(srv.ApiError) as raised:
             srv.fetch_product("3017620422003")
         assert raised.value.status == expected
+
+
+def test_default_lookup_never_leaves_the_machine_in_the_tests(monkeypatch):
+    """A route built with the real lookup still ends in from_barcode, which is stubbed here."""
+    monkeypatch.setattr(srv, "from_barcode", lambda code: {"ingredients_text": "pork", "labels_tags": []})
+    server = srv.make_server("127.0.0.1", 0)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    connection = http.client.HTTPConnection("127.0.0.1", server.server_address[1], timeout=10)
+    try:
+        status, _, data = call(connection, "GET", "/check/3017620422003")
+    finally:
+        connection.close()
+        server.shutdown()
+        server.server_close()
+        thread.join(timeout=5)
+    assert status == 200 and data["verdict"] == "haram"
 
 
 def test_server_listens_on_localhost_by_default(monkeypatch):

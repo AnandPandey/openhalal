@@ -48,7 +48,7 @@ Looks the product up on [Open Food Facts](https://world.openfoodfacts.org) and s
 curl -s 'localhost:8000/check/9006403011408'
 ```
 
-This is the only call that leaves the service. The barcode must be 8 to 14 digits.
+This is the only call that leaves the service; it is the same lookup as `openhalal --barcode`. The barcode must be 8 to 14 digits.
 
 ### `GET /health`
 
@@ -76,11 +76,10 @@ Every error is JSON, `{"error": "..."}`.
 
 | Status | When |
 |---|---|
-| 400 | the body is not UTF-8 JSON, or the barcode is not 8 to 14 digits |
+| 400 | the body is not UTF-8 JSON, a field has the wrong type, a list has more than 1,000 items, `lang` is not a language code, or the barcode is not 8 to 14 digits |
 | 404 | unknown route, or the barcode is not on Open Food Facts |
 | 411 | `POST` without `Content-Length` |
 | 413 | the body is larger than 1,000,000 bytes |
-| 422 | a field has the wrong type, a list has more than 1,000 items, or `lang` is not a language code |
 | 502 | Open Food Facts could not be reached |
 | 500 | an unexpected error; the response never contains details |
 

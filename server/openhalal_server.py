@@ -22,7 +22,6 @@ import re
 import sys
 import urllib.error
 import urllib.parse
-import urllib.request
 from collections.abc import Callable
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -35,16 +34,12 @@ except ImportError:  # run from a source checkout: python server/openhalal_serve
 
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "python"))
     from openhalal import __version__, check
+from openhalal.__main__ import from_barcode
 
 MAX_BODY_BYTES = 1_000_000
 MAX_LIST_ITEMS = 1000
-OFF_TIMEOUT_SECONDS = 15
 _BARCODE = re.compile(r"[0-9]{8,14}")
 _LANG = re.compile(r"[A-Za-z]{2,3}(?:-[A-Za-z0-9]{2,8})?")
-_OFF_URL = (
-    "https://world.openfoodfacts.org/api/v2/product/{code}.json"
-    "?fields=product_name,ingredients_text,labels_tags,additives_tags,ingredients_tags"
-)
 
 Fetch = Callable[[str], "dict[str, Any] | None"]
 
@@ -59,29 +54,28 @@ class ApiError(Exception):
 
 
 def fetch_product(code: str) -> dict[str, Any] | None:
-    """Return the Open Food Facts product for ``code``, or ``None`` if there is none."""
-    request = urllib.request.Request(
-        _OFF_URL.format(code=code), headers={"User-Agent": f"openhalal-server/{__version__}"}
-    )
+    """Return the Open Food Facts product for ``code``, or ``None`` if there is none.
+
+    The lookup itself is ``from_barcode`` of the command line, so the two share one URL, one
+    User-Agent and one timeout. ``code`` is checked by the caller before it reaches the URL.
+    """
     try:
-        with urllib.request.urlopen(request, timeout=OFF_TIMEOUT_SECONDS) as response:
-            data = json.load(response)
+        return from_barcode(code)
+    except SystemExit:  # from_barcode exits with a message when Open Food Facts has no such product
+        return None
     except urllib.error.HTTPError as error:
         if error.code == 404:
             return None
         raise ApiError(HTTPStatus.BAD_GATEWAY, "Open Food Facts could not be reached.") from error
-    except (urllib.error.URLError, TimeoutError, ValueError, OSError) as error:
+    except (urllib.error.URLError, TimeoutError, ValueError, OSError, KeyError, AttributeError, TypeError) as error:
         raise ApiError(HTTPStatus.BAD_GATEWAY, "Open Food Facts could not be reached.") from error
-    if not isinstance(data, dict) or data.get("status") != 1 or not isinstance(data.get("product"), dict):
-        return None
-    return data["product"]
 
 
 def _string_list(body: dict, name: str) -> list[str]:
     value = body.get(name, [])
     if not isinstance(value, list) or len(value) > MAX_LIST_ITEMS or not all(isinstance(v, str) for v in value):
         raise ApiError(
-            HTTPStatus.UNPROCESSABLE_ENTITY,
+            HTTPStatus.BAD_REQUEST,
             f'"{name}" must be a list of at most {MAX_LIST_ITEMS} strings.',
         )
     return value
@@ -91,17 +85,17 @@ def _language(value: Any) -> str:
     if value is None:
         return "en"
     if not isinstance(value, str) or not _LANG.fullmatch(value):
-        raise ApiError(HTTPStatus.UNPROCESSABLE_ENTITY, '"lang" must be a language code such as "en" or "fr".')
+        raise ApiError(HTTPStatus.BAD_REQUEST, '"lang" must be a language code such as "en" or "fr".')
     return value.lower()
 
 
 def check_from_body(body: Any) -> dict:
     """Validate a POST /check body and return the result as a dict."""
     if not isinstance(body, dict):
-        raise ApiError(HTTPStatus.UNPROCESSABLE_ENTITY, "The body must be a JSON object.")
+        raise ApiError(HTTPStatus.BAD_REQUEST, "The body must be a JSON object.")
     ingredients = body.get("ingredients", "")
     if not isinstance(ingredients, str):
-        raise ApiError(HTTPStatus.UNPROCESSABLE_ENTITY, '"ingredients" must be a string.')
+        raise ApiError(HTTPStatus.BAD_REQUEST, '"ingredients" must be a string.')
     result = check(
         ingredients,
         labels=_string_list(body, "labels"),
