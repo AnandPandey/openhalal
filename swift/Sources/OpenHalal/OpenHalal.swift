@@ -24,7 +24,7 @@ public final class OpenHalalChecker: @unchecked Sendable {
         pattern: #"gelatin|j[ae]latii?n|جيلاتين|젤라틴|جیلاتین|জেলাটিন|जिलेट[िी]न"#
     )
     private static let blankPattern = try! NSRegularExpression(
-        pattern: #"[\s\x1c-\x1f\x85\u00ad\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]"#
+        pattern: #"[\s\x0b\x1c-\x1f\x85\u00ad\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]"#
     )
     private static let entityPattern = try! NSRegularExpression(
         pattern: #"&(?:#(\d{1,7})|#[xX]([0-9a-fA-F]{1,6})|([a-zA-Z]+));"#

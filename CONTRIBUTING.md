@@ -35,6 +35,7 @@ cd python && pip install pytest && python -m pytest tests     # Python
 cd js && npm test                                             # JavaScript
 cd dart && dart pub get && dart test                          # Dart
 cd kotlin && ./gradlew test                                   # Kotlin / Java
+cd swift && swift test                                        # Swift (macOS)
 ```
 
 Every implementation must pass the same cases.

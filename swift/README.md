@@ -7,6 +7,13 @@ Zero-dependency Swift Package for the [OpenHalal](https://github.com/sTUNTOW/ope
 - Swift 5.9+
 - iOS 16+ / macOS 13+
 
+## Install
+
+Swift Package Manager only reads a `Package.swift` at the root of a repository, so this package is added from a local copy for now:
+
+1. Clone the repository and run `python3 scripts/sync.py` at its root.
+2. In Xcode, choose File > Add Package Dependencies > Add Local, then the `swift/` folder.
+
 ## Syncing rules
 
 `rules.json` is kept in `data/rules.json` as the single source of truth. Run from the repository root before building or testing:

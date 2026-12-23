@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Swift package in `swift/` for iOS and macOS apps (issue #23), thanks to @anjalimishra-0007 (#163).
 - Greek wine in capitals (*ΟΙΝΟΣ*) is found on every platform. The Dart port missed it, because Dart does not write the final sigma (ς) when it lower-cases a word. Found while reviewing the Swift port (#163).
 - Hindi: meat, blood, rennet and carmine are found; microbial or plant rennet and health phrases such as *blood pressure* (रक्तचाप) stay clean (issue #138), thanks to @Anushri488 (#160).
 - Vietnamese: pork cuts, skin, bones, blood and *lạp xưởng*, ham (*giăm bông*), dark and draught beer, *cồn* (alcohol) and meat are found; brewer's yeast (*men bia*), the cake *bánh da lợn*, vegetarian versions and wine vinegar stay clean (issue #72), thanks to @samrudhichattar-blip (#162).
