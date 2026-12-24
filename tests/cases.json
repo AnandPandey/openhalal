@@ -8150,6 +8150,587 @@
   "meat-hi"
  ],
  "expect": "doubtful"
+},
+{
+ "name": "HI boneless meat (हड्डी के बिना मांस) is still meat",
+ "ingredients": "हड्डी के बिना मांस",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI boneless meat wrapped over two lines",
+ "ingredients": "हड्डी के\nबिना मांस",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI boneless chicken pieces keep the chicken",
+ "ingredients": "चिकन के बिना हड्डी वाले टुकड़े",
+ "found": [
+  "चिकन"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI boneless with a hyphen (बिना-हड्डी) keeps the meat",
+ "ingredients": "मांस के बिना-हड्डी टुकड़े",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI nuggets made of boneless chicken",
+ "ingredients": "हड्डी के बिना चिकन के बने नगेट्स",
+ "found": [
+  "चिकन"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI nuggets made of boneless chicken, Windows line break",
+ "ingredients": "हड्डी के\r\nबिना चिकन के बने नगेट्स",
+ "found": [
+  "चिकन"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI boneless pork pieces are pork",
+ "ingredients": "सूअर के बिना हड्डी के टुकड़े",
+ "found": [
+  "सूअर"
+ ],
+ "rules": [
+  "pork-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI alcohol without sugar is still alcohol",
+ "ingredients": "चीनी के बिना शराब",
+ "found": [
+  "शराब"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI bacon without salt is still bacon",
+ "ingredients": "आटा, नमक के बिना बेकन, पानी",
+ "found": [
+  "बेकन"
+ ],
+ "rules": [
+  "pork-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI not made without alcohol (बिना … के नहीं)",
+ "ingredients": "यह सॉस बिना शराब के नहीं बनता",
+ "found": [
+  "शराब"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI not prepared without alcohol (तैयार नहीं)",
+ "ingredients": "यह सॉस बिना शराब के तैयार नहीं किया जाता",
+ "found": [
+  "शराब"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI not without alcohol (के बिना नहीं)",
+ "ingredients": "शराब के बिना नहीं",
+ "found": [
+  "शराब"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI without removing the layer of fat keeps the fat",
+ "ingredients": "बिना चर्बी की परत हटाए दूध",
+ "found": [
+  "चर्बी"
+ ],
+ "rules": [
+  "animal-fat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI this is not halal meat",
+ "ingredients": "यह हलाल मांस नहीं है",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI this is not halal meat, wrapped over two lines",
+ "ingredients": "यह हलाल\nमांस नहीं है",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI not 100% chicken",
+ "ingredients": "100% चिकन नहीं",
+ "found": [
+  "चिकन"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI not cow meat but buffalo meat",
+ "ingredients": "यह गाय का मांस नहीं, भैंस का है",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI no meat other than goat",
+ "ingredients": "बकरे के अलावा कोई मांस नहीं",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI next to no alcohol (नहीं के बराबर)",
+ "ingredients": "शराब नहीं के बराबर",
+ "found": [
+  "शराब"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI do not wash the raw chicken",
+ "ingredients": "कच्चा चिकन नहीं धोएं",
+ "found": [
+  "चिकन"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI the fat was not removed",
+ "ingredients": "चर्बी नहीं हटाई गई",
+ "found": [
+  "चर्बी"
+ ],
+ "rules": [
+  "animal-fat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI no guarantee that it contains no alcohol",
+ "ingredients": "हम गारंटी नहीं देते कि इसमें शराब नहीं है",
+ "found": [
+  "शराब"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI no other meat in it (कोई और)",
+ "ingredients": "इसमें कोई और मांस नहीं है",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI goat and no other meat",
+ "ingredients": "इसमें बकरा है और कोई मांस नहीं है",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI also available without meat",
+ "ingredients": "बिना मांस के भी उपलब्ध",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI bacon and an alcohol-free flavouring keep the bacon",
+ "ingredients": "नमक, बेकन और अल्कोहल रहित फ्लेवर",
+ "found": [
+  "बेकन"
+ ],
+ "rules": [
+  "pork-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI meat and an alcohol-free flavouring keep the meat",
+ "ingredients": "नमक, मांस और अल्कोहल रहित फ्लेवर",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI chicken and an alcohol-free drink keep the chicken",
+ "ingredients": "चिकन और शराब रहित पेय",
+ "found": [
+  "चिकन"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI without gelatin, and chicken pieces",
+ "ingredients": "बिना जिलेटिन और चिकन के टुकड़े",
+ "found": [
+  "जिलेटिन",
+  "चिकन"
+ ],
+ "rules": [
+  "gelatin",
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI gelatin-free nuggets made of chicken",
+ "ingredients": "बिना जिलेटिन और चिकन के बने नगेट्स",
+ "found": [
+  "जिलेटिन",
+  "चिकन"
+ ],
+ "rules": [
+  "gelatin",
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI contains chicken and no alcohol",
+ "ingredients": "इसमें चिकन है और शराब नहीं है",
+ "found": [
+  "चिकन"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI not a meat-free product",
+ "ingredients": "यह मांस रहित उत्पाद नहीं है",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI not an alcohol-free drink",
+ "ingredients": "यह शराब मुक्त पेय नहीं है",
+ "found": [
+  "शराब"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI not an alcohol-free fruit drink",
+ "ingredients": "यह शराब मुक्त फलों का पेय नहीं है",
+ "found": [
+  "शराब"
+ ],
+ "rules": [
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI not a product free of alcohol and pork",
+ "ingredients": "यह शराब और सूअर रहित उत्पाद नहीं है",
+ "found": [
+  "सूअर",
+  "शराब"
+ ],
+ "rules": [
+  "pork-hi",
+  "alcoholic-drink-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI not meat-free and vegetarian",
+ "ingredients": "यह मांस रहित और शाकाहारी नहीं है",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI not meat-free, written नही",
+ "ingredients": "मांस रहित नही है",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI meat-free is not guaranteed",
+ "ingredients": "मांस रहित होने की गारंटी नहीं",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI free-range chicken (मुक्त रेंज) is chicken",
+ "ingredients": "चिकन मुक्त रेंज",
+ "found": [
+  "चिकन"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI cooked with chicken and spices",
+ "ingredients": "चिकन मसाले के साथ पका हुआ",
+ "found": [
+  "चिकन"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI chicken masala curry is a dish",
+ "ingredients": "चिकन मसाला करी, नमक",
+ "found": [
+  "चिकन"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI chicken masala powder is a spice mix",
+ "ingredients": "चिकन मसाला पाउडर, नमक",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI chicken-masala with a hyphen is a spice mix",
+ "ingredients": "नमक, चिकन-मसाला",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI beef with chandrabindu (गोमाँस)",
+ "ingredients": "गोमाँस, नमक",
+ "found": [
+  "गोमाँस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI beef with chandrabindu (गौमाँस)",
+ "ingredients": "गौमाँस, नमक",
+ "found": [
+  "गौमाँस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI blood with a nukta (ख़ून)",
+ "ingredients": "ख़ून, नमक",
+ "found": [
+  "ख़ून"
+ ],
+ "rules": [
+  "blood-hi"
+ ],
+ "expect": "haram"
+},
+{
+ "name": "HI negation: no alcohol was added",
+ "ingredients": "शराब नहीं मिलाई गई",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: without meat and alcohol",
+ "ingredients": "बिना मांस और शराब के",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: this product contains no meat or alcohol",
+ "ingredients": "इस उत्पाद में मांस या शराब नहीं है।",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: contains no egg or meat",
+ "ingredients": "इसमें अंडा या मांस नहीं है",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: paneer (without animal rennet)",
+ "ingredients": "पनीर (बिना पशु रेनेट के), नमक",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: microbial rennet, no animal rennet",
+ "ingredients": "दूध, माइक्रोबियल रेनेट, पशु रेनेट नहीं",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: made without meat",
+ "ingredients": "यह उत्पाद बिना मांस के बना है",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: our products are made without meat and alcohol",
+ "ingredients": "हमारे उत्पाद बिना मांस और शराब के बने हैं।",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: vinegar without alcohol",
+ "ingredients": "बिना शराब का सिरका",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: product free of alcohol and pork",
+ "ingredients": "शराब और सूअर रहित उत्पाद",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation of two words above the ingredient list",
+ "ingredients": "शराब और सूअर रहित\nसामग्री: आटा, चीनी",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI two claims on two lines (alcohol-free, no sugar)",
+ "ingredients": "शराब मुक्त\nचीनी नहीं",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI it is alcohol-free and has no sugar in it",
+ "ingredients": "यह शराब मुक्त है और इसमें चीनी नहीं है",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI no sugar in the alcohol-free drink",
+ "ingredients": "शराब मुक्त पेय में चीनी नहीं है",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation on its own line keeps the list below",
+ "ingredients": "इसमें मांस नहीं है\nसामग्री: आटा, चिकन",
+ "found": [
+  "चिकन"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
 }
  ,
  {

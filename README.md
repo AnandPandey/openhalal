@@ -243,7 +243,7 @@ Thank you to everyone who improved OpenHalal:
 - [@Harini-S-19](https://github.com/Harini-S-19): German *ganzen* (whole) is not Dutch geese (#141)
 - [@agrheanna-cmd](https://github.com/agrheanna-cmd): Malayalam: pork, alcohol and gelatin (#140)
 - [@Ashwandhika-R](https://github.com/Ashwandhika-R): collagen of unstated origin is doubtful, fish collagen stays clean (#143)
-- [@Anushri488](https://github.com/Anushri488): Hindi: more pork and alcohol words, and *free of* negations (#145, #150)
+- [@Anushri488](https://github.com/Anushri488): Hindi: more pork and alcohol words, meat, blood, rennet and carmine, and *free of*, *without* and *contains no* negations (#145, #150, #160, #165)
 - [@AnandPandey](https://github.com/AnandPandey): the HTTP API and Docker image, and E1517 is doubtful like E1518 (#151, #159)
 - [@hemant2186](https://github.com/hemant2186): shareable links and one-click test cases in the web demo (#149)
 - [@Susheyyy](https://github.com/Susheyyy): independent findings are no longer merged (#152)
