@@ -7938,6 +7938,218 @@
   "blood-hi"
  ],
  "expect": "haram"
+},
+{
+ "name": "HI negation: meat-free (रहित)",
+ "ingredients": "मांस रहित",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: without meat (बिना … के)",
+ "ingredients": "बिना मांस के",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: contains no meat (नहीं है)",
+ "ingredients": "इसमें मांस नहीं है",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: rennet-free (रहित)",
+ "ingredients": "रेनेट रहित",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: hyphenated रेनेट-मुक्त",
+ "ingredients": "रेनेट-मुक्त",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: without carmine (बिना)",
+ "ingredients": "बिना कारमाइन",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: without meat (के बिना)",
+ "ingredients": "मांस के बिना",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: without alcohol (बिना … के)",
+ "ingredients": "बिना शराब के",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: contains no alcohol (नहीं है)",
+ "ingredients": "इसमें शराब नहीं है",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI negation: बिना … के before a danda",
+ "ingredients": "चीनी, बिना मांस के।",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI chicken masala stays clean with the new chicken word",
+ "ingredients": "चिकन मसाला, नमक",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI mutton masala (a spice mix) is not meat",
+ "ingredients": "मटन मसाला, नमक",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI मांस रहित नहीं (not meat-free) keeps the meat",
+ "ingredients": "मांस रहित नहीं",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI बिना belongs to the item before the comma",
+ "ingredients": "बिना नमक के, मांस",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI pork meat with chandrabindu is pork, reported once",
+ "ingredients": "सूअर का माँस, नमक",
+ "rules": [
+  "pork-hi"
+ ],
+ "reasons": 1,
+ "expect": "haram"
+},
+{
+ "name": "HI meat with chandrabindu (माँस)",
+ "ingredients": "माँस, नमक",
+ "found": [
+  "माँस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI beef (गौमांस)",
+ "ingredients": "गौमांस, नमक",
+ "found": [
+  "गौमांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI chicken (चिकन)",
+ "ingredients": "चिकन, नमक",
+ "found": [
+  "चिकन"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI mutton (मटन)",
+ "ingredients": "मटन, प्याज़",
+ "found": [
+  "मटन"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI beef (बीफ)",
+ "ingredients": "बीफ, नमक",
+ "found": [
+  "बीफ"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI beef with nukta (बीफ़)",
+ "ingredients": "बीफ़, नमक",
+ "found": [
+  "बीफ़"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI chicken ham is still meat, reported once",
+ "ingredients": "चिकन हैम, ब्रेड",
+ "found": [
+  "चिकन हैम"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "reasons": 1,
+ "expect": "doubtful"
+},
+{
+ "name": "HI fish meat with chandrabindu is not doubtful meat",
+ "ingredients": "मछली का माँस",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI सिर्फ़ X नहीं (not only) is not a negation",
+ "ingredients": "सिर्फ़ मांस नहीं, मसाले भी",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI X नहीं, बल्कि (not X but) is not a negation",
+ "ingredients": "मांस नहीं, बल्कि सोया",
+ "found": [
+  "मांस"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
+},
+{
+ "name": "HI चिकनाई (grease) is not chicken",
+ "ingredients": "चिकनाई",
+ "expect": "no_forbidden"
+},
+{
+ "name": "HI chicken-free then mutton keeps the mutton",
+ "ingredients": "चिकन रहित, मटन",
+ "found": [
+  "मटन"
+ ],
+ "rules": [
+  "meat-hi"
+ ],
+ "expect": "doubtful"
 }
  ,
  {
